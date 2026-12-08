@@ -12,6 +12,7 @@ dependencies = [
     "nltk",
     "networkx",
     "datasketch",
+    "neo4j",
 ]
 
 [project.optional-dependencies]
