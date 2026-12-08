@@ -1,8 +1,8 @@
 """The human sheet's workflow: the labels it shows, and the checks a verdict passes before it is stored (spec 0011.04).
 
-**Blind.** `sheet_cases` hands out the pilot's human part, and the pilot labels
+**Blind.** `sheet_cases` hands out a set's human part, and on the pilot the labels
 the judges route to the human, as the passage and its claims only -- no stratum, group, claim type or rank -- ordered by
-`sha256(case_id)`, because the pilot's stored order is stratum order and
+`sha256(case_id)`, because a set's stored order is stratum order and
 would give the strata away.
 
 **Checked, then stored.** `save` checks a verdict against the case it was
@@ -23,26 +23,27 @@ from typing import Iterable, get_args
 from engine.repositories.dsld.labels import loader as label_sets
 from engine.repositories.dsld.runs import loader as runs_loader
 from engine.repositories.dsld.runs import store as runs_store
-from engine.repositories.dsld.runs.schema import ActualKind, Faithful, HumanVerdict, Kind
+from engine.repositories.dsld.runs.schema import ActualKind, EvalSet, Faithful, HumanVerdict, Kind
 from engine.services.extraction_eval.schema import SheetCase, SheetClaim
 
 
-def sheet_cases(run_dir: str | Path, also: Iterable[str] = ()) -> list[SheetCase]:
-    """The pilot's `in_human` labels, and the pilot labels in `also`, as the sheet shows them, in `sha256(case_id)` order.
+def sheet_cases(run_dir: str | Path, also: Iterable[str] = (), eval_set: EvalSet = "pilot") -> list[SheetCase]:
+    """The set's `in_human` labels, and its labels in `also`, as the sheet shows them, in `sha256(case_id)` order.
 
-    `also` is case ids of pilot labels outside the human part that the human
+    `also` is case ids of the set's labels outside the human part that the human
     judges too: those the judges' verdicts route to them. They are mixed into
     the one hashed order, so nothing shows which label came in which way.
 
-    Raises if the run has no pilot or a stale one (`read_pilot`), if a case id
-    in `also` is not in the pilot, and if the run's label set is not the one
-    the run was made on: its `passages_sha` differs from the run manifest's.
+    Raises if the run has no such set or a stale one (`read_pilot`,
+    `read_evaluation_set`), if a case id in `also` is not in the set, and if the
+    run's label set is not the one the run was made on: its `passages_sha` differs
+    from the run manifest's.
     """
-    pilot = runs_loader.read_pilot(run_dir)
+    sampled = runs_loader.read_pilot(run_dir) if eval_set == "pilot" else runs_loader.read_evaluation_set(run_dir)
     also = set(also)
-    unknown = also - {c.label.case_id for c in pilot}
+    unknown = also - {c.label.case_id for c in sampled}
     if unknown:
-        raise ValueError(f"not pilot labels of {run_dir}: {sorted(unknown)}")
+        raise ValueError(f"not {eval_set} labels of {run_dir}: {sorted(unknown)}")
 
     # The run's label set, the one its manifest names and pins.
     manifest = runs_loader.read_manifest(run_dir)
@@ -53,7 +54,7 @@ def sheet_cases(run_dir: str | Path, also: Iterable[str] = ()) -> list[SheetCase
             f"was made on {manifest['passages_sha']}: the passages are not the ones it saw"
         )
 
-    # The human part of the pilot and the labels in `also`, joined with their passages, blind.
+    # The human part of the set and the labels in `also`, joined with their passages, blind.
     cases = [
         SheetCase(
             case_id=c.label.case_id,
@@ -64,13 +65,13 @@ def sheet_cases(run_dir: str | Path, also: Iterable[str] = ()) -> list[SheetCase
                 *(SheetClaim(x.claim_id, "risk", x.text) for x in c.risk),
             ],
         )
-        for c in pilot
+        for c in sampled
         if c.label.in_human or c.label.case_id in also
     ]
     return sorted(cases, key=lambda c: hashlib.sha256(c.case_id.encode()).hexdigest())
 
 
-def save(run_dir: str | Path, case: SheetCase, verdict: HumanVerdict) -> list[str]:
+def save(run_dir: str | Path, case: SheetCase, verdict: HumanVerdict, eval_set: EvalSet = "pilot") -> list[str]:
     """Check `verdict` against `case`; store it if nothing is wrong. Returns what is wrong, `[]` once stored.
 
     `case` is the one `sheet_cases` handed out, passed back rather than read
@@ -128,5 +129,5 @@ def save(run_dir: str | Path, case: SheetCase, verdict: HumanVerdict) -> list[st
 
     if problems:
         return problems
-    runs_store.save_human_verdict(run_dir, verdict)
+    runs_store.save_human_verdict(run_dir, verdict, eval_set)
     return []

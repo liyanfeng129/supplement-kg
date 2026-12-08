@@ -5,7 +5,7 @@ the labels once at start, then turns `GET /api/labels` into the labels, the
 decisions so far and the rulebook, and `POST /api/decision` into a `reveal.save`
 call, handing its problems back.
 
-Started from notebook 16 with `start(run_dir, cases, judged)`, which serves on a
+Started from notebook 16 or 17 with `start(run_dir, cases, judged)`, which serves on a
 background thread and returns at once. It listens on 127.0.0.1 only; VSCode
 forwards the port from the SSH box.
 """
@@ -19,6 +19,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from engine.repositories.dsld.runs import loader as runs_loader
+from engine.repositories.dsld.runs.schema import EvalSet
 from engine.repositories.prompts import loader as prompts
 from engine.services.extraction_eval import reveal
 from engine.services.extraction_eval.schema import SheetCase
@@ -26,7 +27,13 @@ from engine.services.extraction_eval.schema import SheetCase
 PAGE = Path(__file__).resolve().parent / "index.html"
 
 
-def start(run_dir: str | Path, cases: list[SheetCase], judged: dict[str, dict[str, dict]], port: int = 8766) -> ThreadingHTTPServer:
+def start(
+    run_dir: str | Path,
+    cases: list[SheetCase],
+    judged: dict[str, dict[str, dict]],
+    port: int = 8766,
+    eval_set: EvalSet = "pilot",
+) -> ThreadingHTTPServer:
     """Build the reveal and serve the page on `127.0.0.1:port` from a daemon thread.
 
     `cases` and `judged` are as `reveal_labels` takes them. Returns the server;
@@ -34,7 +41,7 @@ def start(run_dir: str | Path, cases: list[SheetCase], judged: dict[str, dict[st
     an earlier notebook cell started and did not stop.
     """
     run_dir = Path(run_dir)
-    labels = reveal.reveal_labels(run_dir, cases, judged)
+    labels = reveal.reveal_labels(run_dir, cases, judged, eval_set)
     by_id = {x.case_id: x for x in labels}
     rulebook = prompts.load_rulebook("extraction_judge")
 
@@ -63,7 +70,7 @@ def start(run_dir: str | Path, cases: list[SheetCase], judged: dict[str, dict[st
                         "run": run_dir.name,
                         "judges": list(judged),
                         "labels": [asdict(x) for x in labels],
-                        "decided": [asdict(a) for a in runs_loader.read_adjudications(run_dir).values()],
+                        "decided": [asdict(a) for a in runs_loader.read_adjudications(run_dir, eval_set).values()],
                         "rulebook": rulebook,
                     },
                 )
@@ -77,7 +84,7 @@ def start(run_dir: str | Path, cases: list[SheetCase], judged: dict[str, dict[st
             try:
                 body = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))))
                 label = by_id[body["case_id"]]
-                problems = reveal.save(run_dir, label, body["item"], body["final"], body["gap"])
+                problems = reveal.save(run_dir, label, body["item"], body["final"], body["gap"], eval_set)
             except (ValueError, KeyError, TypeError) as exc:
                 self._json(400, {"problems": [f"malformed decision: {exc!r}"]})
                 return

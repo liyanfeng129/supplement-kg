@@ -5,10 +5,10 @@ loads the cases once at start, then turns `GET /api/cases` into the cases,
 their saved verdicts and the rulebook, and `POST /api/verdict` into a
 `human_sheet.save` call, handing its problems back.
 
-Started from notebook 16 with `start(run_dir)`, which serves on a background
+Started from notebook 16 or 17 with `start(run_dir)`, which serves on a background
 thread and returns at once, or from a shell:
 
-    python web/human_sheet/server.py data/dsld/runs/<run> [--port 8765]
+    python web/human_sheet/server.py data/dsld/runs/<run> [--port 8765] [--eval-set evaluation_set]
 
 It listens on 127.0.0.1 only; VSCode forwards the port from the SSH box.
 """
@@ -25,25 +25,28 @@ from pathlib import Path
 from typing import Iterable
 
 from engine.repositories.dsld.runs import loader as runs_loader
-from engine.repositories.dsld.runs.schema import ClaimVerdict, HumanVerdict, MissedClaim
+from engine.repositories.dsld.runs.schema import ClaimVerdict, EvalSet, HumanVerdict, MissedClaim
 from engine.repositories.prompts import loader as prompts
 from engine.services.extraction_eval import human_sheet
 
 PAGE = Path(__file__).resolve().parent / "index.html"
 
 
-def start(run_dir: str | Path, port: int = 8765, also: Iterable[str] = ()) -> ThreadingHTTPServer:
-    """Load the run's sheet cases and serve the page on `127.0.0.1:port` from a daemon thread.
+def start(
+    run_dir: str | Path, port: int = 8765, also: Iterable[str] = (), eval_set: EvalSet = "pilot"
+) -> ThreadingHTTPServer:
+    """Load the set's sheet cases and serve the page on `127.0.0.1:port` from a daemon thread.
 
-    `also` is the pilot labels beyond the human part to show, as
-    `sheet_cases` takes them. Returns the server; `server.shutdown()` stops
+    `also` is the set's labels beyond the human part to show, as
+    `sheet_cases` takes them. Each save records the rulebook shown. Returns the server; `server.shutdown()` stops
     it. Raises if the port is taken, e.g. by a server an earlier notebook cell
     started and did not stop.
     """
     run_dir = Path(run_dir)
-    cases = human_sheet.sheet_cases(run_dir, also)
+    cases = human_sheet.sheet_cases(run_dir, also, eval_set)
     by_id = {c.case_id: c for c in cases}
     rulebook = prompts.load_rulebook("extraction_judge")
+    rulebook_sha = prompts.load_judge("extraction_judge").rulebook_sha
 
     class Handler(BaseHTTPRequestHandler):
         def log_message(self, *args) -> None:
@@ -64,7 +67,7 @@ def start(run_dir: str | Path, port: int = 8765, also: Iterable[str] = ()) -> Th
             if self.path in ("/", "/index.html"):
                 self._send(200, PAGE.read_bytes(), "text/html; charset=utf-8")
             elif self.path == "/api/cases":
-                saved = runs_loader.read_human_verdicts(run_dir)
+                saved = runs_loader.read_human_verdicts(run_dir, eval_set)
                 self._json(
                     200,
                     {
@@ -92,11 +95,12 @@ def start(run_dir: str | Path, port: int = 8765, also: Iterable[str] = ()) -> Th
                     opened_at=body["opened_at"],
                     saved_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),
                     active_seconds=body["active_seconds"],
+                    rulebook_sha=rulebook_sha,
                 )
             except (ValueError, KeyError, TypeError) as exc:
                 self._json(400, {"problems": [f"malformed verdict: {exc!r}"]})
                 return
-            problems = human_sheet.save(run_dir, case, verdict)
+            problems = human_sheet.save(run_dir, case, verdict, eval_set)
             self._json(200, {"problems": problems, "saved_at": None if problems else verdict.saved_at})
 
     server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
@@ -105,11 +109,12 @@ def start(run_dir: str | Path, port: int = 8765, also: Iterable[str] = ()) -> Th
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Serve the human sheet for one run's pilot.")
+    parser = argparse.ArgumentParser(description="Serve the human sheet for one set of one run.")
     parser.add_argument("run_dir")
     parser.add_argument("--port", type=int, default=8765)
+    parser.add_argument("--eval-set", choices=["pilot", "evaluation_set"], default="pilot")
     args = parser.parse_args()
-    server = start(args.run_dir, args.port)
+    server = start(args.run_dir, args.port, eval_set=args.eval_set)
     print(f"human sheet for {Path(args.run_dir).name} on http://127.0.0.1:{args.port}  (Ctrl-C stops)")
     try:
         threading.Event().wait()

@@ -7,13 +7,16 @@ other than once, a field is not one of its values, `actual_kind` is set on an
 invented claim or missing on another, the active time is not a whole number of
 seconds, or a missed quote is not in the passage
 or overlaps a claim. A label saved twice reads back as its last save; a torn
-last line is skipped on read and cut before the next append.
+last line is skipped on read and cut before the next append. The evaluation set's
+human part has its own file, the pilot's files keep their names by default, each
+save through the server records the rulebook, and an old line without it reads.
 """
 
 from __future__ import annotations
 
 import hashlib
 import json
+import urllib.request
 
 import pytest
 
@@ -24,10 +27,12 @@ from engine.repositories.dsld.runs import loader as runs
 from engine.repositories.dsld.runs import paths as run_paths
 from engine.repositories.dsld.runs import store as run_store
 from engine.repositories.dsld.runs.schema import STRATA, ClaimVerdict, HumanVerdict, MissedClaim
+from engine.repositories.prompts import loader as prompts
 from engine.services.extraction_eval.human_sheet import save, sheet_cases
 from engine.services.extraction_eval.profile import build_profile
-from engine.services.extraction_eval.sample import build_pilot
+from engine.services.extraction_eval.sample import build_evaluation_set, build_pilot
 from engine.services.extraction_eval.schema import Quota
+from web.human_sheet import server as human_sheet_server
 
 PASSAGE = "do not take if pregnant\nsupports healthy joints and eases stiffness\nkeep out of reach of children"
 
@@ -179,3 +184,86 @@ def test_a_torn_last_line_is_skipped_then_cut_before_the_next_save(run):
     save(run, case, later)
     assert runs.read_human_verdicts(run)[case.case_id] == later
     assert len(path.read_text().splitlines()) == 2
+
+
+# --- The human set (spec 0011.05) ----------------------------------------------
+
+
+@pytest.fixture
+def run_with_set(tmp_path, monkeypatch):
+    """A run with a pilot and an evaluation set: 3 `both, verbatim` labels, 1 of them for the human, 1 `neither`."""
+    monkeypatch.setattr(label_paths, "LABELS_ROOT", tmp_path / "labels")
+    monkeypatch.setattr(run_paths, "RUNS_ROOT", tmp_path / "runs")
+    label_loader.reset()
+    rows = [
+        *({"dsld_id": i, "status": "ok", "purpose": [{"text": "supports healthy joints"}],
+           "risk": [{"text": "do not take if pregnant"}]} for i in range(1, 6)),
+        *({"dsld_id": i, "status": "ok", "purpose": [], "risk": []} for i in range(6, 9)),
+    ]
+    ids = [r["dsld_id"] for r in rows]
+    sha = label_store.write_label_set(
+        "tiny", [{"dsld_id": i, "name": f"label {i}", "passage": PASSAGE} for i in ids], {}
+    )
+    d = run_store.new_run("tiny", ids, {"label_set": "tiny", "passages_sha": sha, "config_hash": "abc"})
+    run_paths.rows_path(d).write_text("".join(json.dumps(r) + "\n" for r in rows))
+    quotas = {s: Quota(0, 0, 0, 0) for s in STRATA}
+    quotas[("both", "verbatim")] = Quota(1, 1, 3, 1)
+    quotas[("neither", None)] = Quota(1, 0, 1, 1)
+    build_profile(d)
+    build_pilot(d, quotas, 7)
+    build_evaluation_set(d, quotas, 7)
+    yield d
+    label_loader.reset()
+
+
+def test_the_human_set_is_the_sets_flagged_labels_in_hashed_order(run_with_set):
+    flagged = [c.label.case_id for c in runs.read_evaluation_set(run_with_set) if c.label.in_human]
+    cases = sheet_cases(run_with_set, eval_set="evaluation_set")
+    assert sorted(c.case_id for c in cases) == sorted(flagged) and len(cases) == 2
+    assert [c.case_id for c in cases] == sorted(flagged, key=lambda i: hashlib.sha256(i.encode()).hexdigest())
+
+
+def test_a_label_not_in_the_set_is_refused(run_with_set):
+    with pytest.raises(ValueError, match="evaluation_set"):
+        sheet_cases(run_with_set, also=["label:99"], eval_set="evaluation_set")
+
+
+def test_the_human_set_saves_to_its_own_file(run_with_set):
+    case = sheet_cases(run_with_set, eval_set="evaluation_set")[0]
+    assert save(run_with_set, case, _verdict(case), "evaluation_set") == []
+    assert list(runs.read_human_verdicts(run_with_set, "evaluation_set")) == [case.case_id]
+    assert runs.read_human_verdicts(run_with_set) == {}
+    assert not run_paths.eva_path(run_with_set, run_paths.HUMAN_PILOT_NAME).exists()
+
+
+def test_an_old_line_without_a_rulebook_reads(run):
+    case = sheet_cases(run)[0]
+    assert save(run, case, _verdict(case)) == []
+    path = run_paths.eva_path(run, run_paths.HUMAN_PILOT_NAME)
+    line = json.loads(path.read_text())
+    del line["rulebook_sha"]
+    path.write_text(json.dumps(line) + "\n")
+    assert runs.read_human_verdicts(run)[case.case_id].rulebook_sha == ""
+
+
+def test_the_server_serves_the_set_and_records_the_rulebook(run_with_set):
+    server = human_sheet_server.start(run_with_set, port=0, eval_set="evaluation_set")
+    url = f"http://127.0.0.1:{server.server_address[1]}"
+    try:
+        data = json.load(urllib.request.urlopen(url + "/api/cases"))
+        assert len(data["cases"]) == 2 and data["saved"] == {}
+        case = next(c for c in data["cases"] if c["claims"])
+        body = {
+            "case_id": case["case_id"], "dsld_id": case["dsld_id"], "missed": [],
+            "claims": [{"claim_id": c["claim_id"], "faithful": "yes", "actual_kind": c["kind"], "unsure": False, "comment": ""}
+                       for c in case["claims"]],
+            "opened_at": "t0", "active_seconds": 5,
+        }
+        answer = json.load(urllib.request.urlopen(urllib.request.Request(url + "/api/verdict", json.dumps(body).encode())))
+        assert answer["problems"] == []
+        saved = runs.read_human_verdicts(run_with_set, "evaluation_set")[case["case_id"]]
+        assert saved.rulebook_sha == prompts.load_judge("extraction_judge").rulebook_sha != ""
+        assert list(json.load(urllib.request.urlopen(url + "/api/cases"))["saved"]) == [case["case_id"]]
+    finally:
+        server.shutdown()
+        server.server_close()

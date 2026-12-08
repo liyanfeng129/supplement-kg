@@ -25,6 +25,10 @@ existing one; each manifest pins the profile and rows it was drawn from.
 **The human's verdicts are appended, one line per save.** A label saved again
 gets a new line, and the loader takes the last one per label; every earlier
 save stays as history. A torn last line is cut before the next append.
+
+**A judge's verdicts and failed calls are appended the same way**, one file per
+judge and set, one line per finished call (spec 0011.05). Interruption is the
+expected path, so each line is fsynced before the next call settles.
 """
 
 from __future__ import annotations
@@ -40,7 +44,7 @@ from pathlib import Path
 
 from engine import config
 from engine.repositories.dsld.runs import paths
-from engine.repositories.dsld.runs.schema import Adjudication, HumanVerdict, ProfiledLabel, SampledLabel
+from engine.repositories.dsld.runs.schema import Adjudication, EvalSet, HumanVerdict, ProfiledLabel, SampledLabel
 
 # Used when `configs/engine.toml` has no `[store]` value.
 _FALLBACK_FLUSH_EVERY = 64
@@ -348,15 +352,15 @@ def save_evaluation_set(d: str | Path, large: list[SampledLabel], manifest: dict
             tmp.unlink(missing_ok=True)
 
 
-def save_human_verdict(d: str | Path, verdict: HumanVerdict) -> None:
-    """Append one human verdict to the run's `eva/human_pilot.jsonl`.
+def save_human_verdict(d: str | Path, verdict: HumanVerdict, eval_set: EvalSet = "pilot") -> None:
+    """Append one human verdict to the set's file in the run's `eva/`.
 
     The line is the verdict as a dict (`asdict`), written whole and fsynced. A
     tail without its newline is mended first, by `repair`'s rule: one that
     parses gets its newline, anything else was a torn write and is cut off,
     so the new line is never glued onto it.
     """
-    path = paths.eva_path(d, paths.HUMAN_PILOT_NAME)
+    path = paths.eva_path(d, paths.human_name(eval_set))
     path.parent.mkdir(parents=True, exist_ok=True)
 
     # Mend a torn tail: the file is small, so it is read whole.
@@ -381,15 +385,15 @@ def save_human_verdict(d: str | Path, verdict: HumanVerdict) -> None:
         os.fsync(fh.fileno())
 
 
-def save_adjudication(d: str | Path, adjudication: Adjudication) -> None:
-    """Append one decision to the run's `eva/adjudication_pilot.jsonl`.
+def save_adjudication(d: str | Path, adjudication: Adjudication, eval_set: EvalSet = "pilot") -> None:
+    """Append one decision to the set's file in the run's `eva/`.
 
     The line is the decision as a dict (`asdict`), written whole and fsynced. A
     tail without its newline is mended first, by `repair`'s rule: one that
     parses gets its newline, anything else was a torn write and is cut off,
     so the new line is never glued onto it.
     """
-    path = paths.eva_path(d, paths.ADJUDICATION_PILOT_NAME)
+    path = paths.eva_path(d, paths.adjudication_name(eval_set))
     path.parent.mkdir(parents=True, exist_ok=True)
 
     # Mend a torn tail: the file is small, so it is read whole.
@@ -410,5 +414,69 @@ def save_adjudication(d: str | Path, adjudication: Adjudication) -> None:
 
     with path.open("a") as fh:
         fh.write(json.dumps(asdict(adjudication), ensure_ascii=False) + "\n")
+        fh.flush()
+        os.fsync(fh.fileno())
+
+
+def save_judge_verdict(d: str | Path, eval_set: EvalSet, judge: str, record: dict) -> None:
+    """Append one verdict to the run's `eva/judge_<set>_<judge>.jsonl`.
+
+    Written whole and fsynced. A tail without its newline is mended first, by
+    `repair`'s rule, so the new line is never glued onto a torn one.
+    """
+    path = paths.eva_path(d, paths.judge_name(eval_set, judge))
+    path.parent.mkdir(parents=True, exist_ok=True)
+
+    # Mend a torn tail. The file grows with every call, so it is read whole only when the last byte says to.
+    if path.exists() and path.stat().st_size:
+        with path.open("rb") as fh:
+            fh.seek(-1, os.SEEK_END)
+            torn = fh.read(1) != b"\n"
+        if torn:
+            data = path.read_bytes()
+            start = data.rfind(b"\n") + 1
+            try:
+                json.loads(data[start:])
+            except ValueError:
+                data = data[:start]
+            else:
+                data += b"\n"
+            with path.open("wb") as fh:
+                fh.write(data)
+                fh.flush()
+                os.fsync(fh.fileno())
+
+    with path.open("a") as fh:
+        fh.write(json.dumps(record, ensure_ascii=False) + "\n")
+        fh.flush()
+        os.fsync(fh.fileno())
+
+
+def save_judge_failure(d: str | Path, eval_set: EvalSet, judge: str, record: dict) -> None:
+    """Append one failed call to the run's `eva/judge_failures_<set>_<judge>.jsonl`.
+
+    Written whole and fsynced, with a torn tail mended first, as `save_judge_verdict`.
+    """
+    path = paths.eva_path(d, paths.judge_failures_name(eval_set, judge))
+    path.parent.mkdir(parents=True, exist_ok=True)
+
+    # Mend a torn tail: the file is small, so it is read whole.
+    if path.exists():
+        data = path.read_bytes()
+        if data and not data.endswith(b"\n"):
+            start = data.rfind(b"\n") + 1
+            try:
+                json.loads(data[start:])
+            except ValueError:
+                data = data[:start]
+            else:
+                data += b"\n"
+            with path.open("wb") as fh:
+                fh.write(data)
+                fh.flush()
+                os.fsync(fh.fileno())
+
+    with path.open("a") as fh:
+        fh.write(json.dumps(record, ensure_ascii=False) + "\n")
         fh.flush()
         os.fsync(fh.fileno())

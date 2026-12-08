@@ -10,14 +10,18 @@ stop sequences or budget.
 
 A rulebook is `<id>/rulebook.md`: the rules a judge and the human both apply,
 read as text (spec 0011.03).
+
+A judge's prompt is a rulebook folder with `<id>/answer_format.md`, `<id>/checks.py`
+holding `checks_for`, and `<id>/parse.py` holding `parse` (spec 0011.05).
 """
 
 from __future__ import annotations
 
+import hashlib
 import importlib
 from pathlib import Path
 
-from engine.repositories.prompts.schema import PromptSpec
+from engine.repositories.prompts.schema import JudgePrompt, PromptSpec
 
 PROMPTS_DIR = Path(__file__).resolve().parent
 
@@ -57,3 +61,19 @@ def load_rulebook(prompt_id: str) -> str:
         known = sorted(p.parent.name for p in PROMPTS_DIR.glob("*/rulebook.md"))
         raise KeyError(f"no rulebook {prompt_id!r}; known: {known}")
     return path.read_text().rstrip("\n")
+
+
+def load_judge(prompt_id: str) -> JudgePrompt:
+    """The judge's prompt `prompt_id`: the rulebook, then its answer format, with both hashes."""
+    rulebook = load_rulebook(prompt_id)
+    answer_format = (PROMPTS_DIR / prompt_id / "answer_format.md").read_text().rstrip("\n")
+    system = rulebook + "\n\n" + answer_format
+    checks = importlib.import_module(f"engine.repositories.prompts.{prompt_id}.checks")
+    parse = importlib.import_module(f"engine.repositories.prompts.{prompt_id}.parse")
+    return JudgePrompt(
+        system=system,
+        rulebook_sha=hashlib.sha256(rulebook.encode()).hexdigest()[:16],
+        prompt_sha=hashlib.sha256(system.encode()).hexdigest()[:16],
+        checks_for=checks.checks_for,
+        parse=parse.parse,
+    )

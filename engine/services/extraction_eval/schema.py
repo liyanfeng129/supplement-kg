@@ -10,10 +10,12 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 from engine.repositories.dsld.runs.schema import (
+    EvalSet,
     Group,
     Kind,
     ProfiledLabel,
     SampledLabel,
+    Stratum,
     StratumSize,
     Type,
 )
@@ -111,3 +113,126 @@ class RevealLabel:
     prompt_sha: str  # the judges' prompt these verdicts came under
     items: list[RevealItem]
 
+
+@dataclass(frozen=True)
+class JudgeRun:
+    """Where one judge stands on a set after a run of it (spec 0011.05)."""
+
+    judge: str
+    done: int  # labels with a stored verdict, of `total`
+    total: int
+    given_up: list[str]  # case ids with two failure records: not called again
+    stopped: str  # why it stopped early (a quota, sign-in); "" when it reached the end
+
+
+@dataclass(frozen=True)
+class FinalClaim:
+    """One claim's final verdict, per field, since the measures are separate (spec 0011.05)."""
+
+    claim_id: str
+    kind: Kind  # as Qwen extracted it
+    faithful: str  # a Faithful value or "unresolved"
+    actual_kind: str | None  # an ActualKind value, None when invented, or "unresolved"
+    source: str  # "human" or "judges"
+
+
+@dataclass(frozen=True)
+class FinalMissed:
+    """One missed item: a missed claim, or a possible one when `unresolved`."""
+
+    quote: str  # overlapping quotes share an item, sorted and joined with " | " as the reveal does
+    kind: Kind | None  # None when the judges differ on it
+    unresolved: bool
+    source: str  # "human" or "judges"
+
+
+@dataclass(frozen=True)
+class FinalLabel:
+    """One label that counts, with what `score`, `judge_agreement` and `coverage` read of it."""
+
+    case_id: str
+    dsld_id: int
+    stratum: Stratum
+    reviewed: bool  # the human saved it
+    claims: list[FinalClaim]
+    missed: list[FinalMissed]
+
+
+@dataclass(frozen=True)
+class FinalVerdicts:
+    """A set's final verdicts on the labels that count so far."""
+
+    eval_set: EvalSet
+    labels: list[FinalLabel]  # the set's stored order
+    repeats_dropped: int  # judges' missed quotes sitting inside a claim of their label
+
+
+@dataclass(frozen=True)
+class ScoreRow:
+    """One measure of one kind, as a range over `unresolved`, each end with its recount."""
+
+    scope: str  # "large" or "human_set"
+    kind: Kind
+    stratum: Stratum | None  # None: weighted over every stratum with labels
+    measure: str  # "faithfulness", "kind_accuracy", "usable" or "recall"
+    best: float  # nan when there is nothing to rate
+    worst: float
+    best_ci: tuple[float, float]
+    worst_ci: tuple[float, float]
+    labels: int
+    claims: int  # of this kind, on those labels
+    run_share: float  # share of the run these strata cover; 0 for a stratum with no labels
+
+
+@dataclass(frozen=True)
+class JudgeRate:
+    """One rate of Qwen's extraction on one judge's verdicts alone: one number, no range."""
+
+    judge: str
+    kind: Kind
+    stratum: Stratum | None  # None: weighted over every stratum with labels
+    measure: str  # a key of `metrics.JUDGE_RATES`
+    rate: float  # weighted; nan when there is nothing to rate
+    ci: tuple[float, float]
+    hits: int  # the counts above and below the line, unweighted
+    cases: int
+    labels: int  # of the judge's verdicts in these strata
+    run_share: float  # share of the run these strata cover; 0 for a stratum with no labels
+
+
+@dataclass(frozen=True)
+class AgreementRow:
+    """How often two blind verdicts match on one field (spec 0011.05), weighted, with its recount."""
+
+    a: str  # a judge, or "judges": the claims where the two agree on the field
+    b: str  # the other judge, or "human"
+    field: str  # "faithful", "actual_kind" or "both"
+    confidence: str  # a's confidence on the claims compared; "" for all of them
+    rate: float  # nan when there is nothing to compare
+    ci: tuple[float, float]
+    cases: int
+
+
+@dataclass(frozen=True)
+class StratumCoverage:
+    """How far one stratum has got."""
+
+    stratum: Stratum
+    quota: int  # labels of the stratum in the set
+    human_quota: int  # of those, in the human part
+    verdicts: dict[str, int]  # by judge
+    counted: int  # labels that count (`FinalVerdicts.labels`)
+    given_up: int  # labels a judge has given up on
+    human_saved: int
+
+
+@dataclass(frozen=True)
+class Coverage:
+    """How far a set has got, as counts. `reveal_shown` alone follows what was judged, so it waits for the review."""
+
+    strata: list[StratumCoverage]
+    tokens: dict[str, tuple[int, int]]  # by judge: prompt and completion, each verdict's last call
+    failure_records: dict[str, int]  # by judge
+    reveal_shown: int  # items the reveal shows on the labels saved so far
+    reveal_decided: int  # of those
+    repeats_dropped: int

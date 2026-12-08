@@ -31,6 +31,7 @@ from engine.repositories.dsld.runs.schema import (
     Adjudication,
     Claim,
     ClaimVerdict,
+    EvalSet,
     HumanVerdict,
     MissedClaim,
     ProfiledLabel,
@@ -246,13 +247,13 @@ def read_evaluation_set(d: str | Path) -> list[SampledCase]:
     return cases
 
 
-def read_human_verdicts(d: str | Path) -> dict[str, HumanVerdict]:
-    """The human's verdicts on the run's pilot, by `case_id`: the last save of each label.
+def read_human_verdicts(d: str | Path, eval_set: EvalSet = "pilot") -> dict[str, HumanVerdict]:
+    """The human's verdicts on one set, by `case_id`: the last save of each label.
 
     Empty when none is saved. A torn tail is skipped, as `read_rows` skips
     one; a bad line before it raises, naming the line.
     """
-    path = paths.eva_path(d, paths.HUMAN_PILOT_NAME)
+    path = paths.eva_path(d, paths.human_name(eval_set))
     if not path.exists():
         return {}
     *lines, tail = path.read_bytes().split(b"\n")
@@ -281,17 +282,18 @@ def read_human_verdicts(d: str | Path) -> dict[str, HumanVerdict]:
             opened_at=r["opened_at"],
             saved_at=r["saved_at"],
             active_seconds=int(r["active_seconds"]),
+            rulebook_sha=r.get("rulebook_sha", ""),
         )
     return verdicts
 
 
-def read_adjudications(d: str | Path) -> dict[tuple[str, str], Adjudication]:
-    """The human's decisions after the reveal, by `(case_id, item)`: the last decision on each item.
+def read_adjudications(d: str | Path, eval_set: EvalSet = "pilot") -> dict[tuple[str, str], Adjudication]:
+    """The human's decisions after the reveal on one set, by `(case_id, item)`: the last decision on each item.
 
     Empty when none is stored. A torn tail is skipped, as `read_human_verdicts`
     skips one; a bad line before it raises, naming the line.
     """
-    path = paths.eva_path(d, paths.ADJUDICATION_PILOT_NAME)
+    path = paths.eva_path(d, paths.adjudication_name(eval_set))
     if not path.exists():
         return {}
     *lines, tail = path.read_bytes().split(b"\n")
@@ -311,3 +313,58 @@ def read_adjudications(d: str | Path) -> dict[tuple[str, str], Adjudication]:
             return decisions  # torn trailing write; that decision is lost
         decisions[(r["case_id"], r["item"])] = Adjudication(**r)
     return decisions
+
+
+def read_judge_verdicts(d: str | Path, eval_set: EvalSet, judge: str) -> dict[str, dict]:
+    """One judge's stored verdicts on one set, by `case_id`: the last line of each label.
+
+    Empty when none is stored. A torn tail is skipped, as `read_human_verdicts`
+    skips one; a bad line before it raises, naming the line.
+    """
+    path = paths.eva_path(d, paths.judge_name(eval_set, judge))
+    if not path.exists():
+        return {}
+    *lines, tail = path.read_bytes().split(b"\n")
+    verdicts = {}
+    for n, line in enumerate(lines, 1):
+        if not line.strip():
+            continue
+        try:
+            r = json.loads(line)
+        except ValueError as exc:
+            raise ValueError(f"{path}:{n}: {exc}") from exc
+        verdicts[r["case_id"]] = r
+    if tail.strip():
+        try:
+            r = json.loads(tail)
+        except ValueError:
+            pass  # torn trailing write; that label is judged again
+        else:
+            verdicts[r["case_id"]] = r
+    return verdicts
+
+
+def read_judge_failures(d: str | Path, eval_set: EvalSet, judge: str) -> list[dict]:
+    """One judge's failed calls on one set, in the order they failed.
+
+    Empty when none is stored. A torn tail is skipped; a bad line before it
+    raises, naming the line.
+    """
+    path = paths.eva_path(d, paths.judge_failures_name(eval_set, judge))
+    if not path.exists():
+        return []
+    *lines, tail = path.read_bytes().split(b"\n")
+    failures = []
+    for n, line in enumerate(lines, 1):
+        if not line.strip():
+            continue
+        try:
+            failures.append(json.loads(line))
+        except ValueError as exc:
+            raise ValueError(f"{path}:{n}: {exc}") from exc
+    if tail.strip():
+        try:
+            failures.append(json.loads(tail))
+        except ValueError:
+            pass  # torn trailing write; that failure is not counted
+    return failures

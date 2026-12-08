@@ -6,7 +6,8 @@ stored beside them, and its shape lives here, with the store and loader that
 write and read it, not with the service that computes it (ADR 0002 §5). So
 does the evaluation's sample of a run (spec 0011.02): the labels drawn, their
 strata, and the claims a read joins to them; and the human's verdicts on them
-(spec 0011.04).
+(spec 0011.04). A judge's stored verdict stays a plain dict, as `reveal_labels` reads
+it (spec 0011.05).
 """
 
 from __future__ import annotations
@@ -18,6 +19,7 @@ Kind = Literal["purpose", "risk"]
 Type = Literal["verbatim", "stitched", "spread", "invented"]
 Group = Literal["both", "purpose_only", "risk_only", "neither"]
 Rarest = Literal["rare", "stitched", "verbatim"]
+EvalSet = Literal["pilot", "evaluation_set"]
 Stratum = tuple[Group, Rarest | None]
 
 # The 10 strata, in the fixed order every table and manifest uses: each group
@@ -121,6 +123,7 @@ class HumanVerdict:
     opened_at: str  # ISO 8601, UTC
     saved_at: str
     active_seconds: int  # time on the label since its last save, paused time left out
+    rulebook_sha: str = ""  # the rulebook shown at this save; "" on the pilot's earlier lines
 
 
 @dataclass(frozen=True)

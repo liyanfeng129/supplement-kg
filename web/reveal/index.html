@@ -132,7 +132,7 @@ new ResizeObserver(() => document.documentElement.style.setProperty(
   "--head", `${document.querySelector("header").offsetHeight}px`)).observe(document.querySelector("header"));
 
 // Optional: a missed item you did not list and only one judge did, so two of the three say it is no claim.
-const optional = (it) => it.item_kind === "missed" && it.blind === "none" && DATA.judges.some((j) => !it.opinions[j].length);
+const optional = (it) => it.item_kind === "missed" && it.blind === "none" && DATA.judges.some((j) => !(it.opinions[j] || []).length);
 // A decided item stays shown, so a decision can always be seen and changed.
 const shownItems = (label) => label.items.filter((it) => showOptional || !optional(it) || decided[keyOf(label, it)]);
 const undecided = (label) => shownItems(label).filter((it) => !decided[keyOf(label, it)]).length;
@@ -223,7 +223,7 @@ function quoteSpan(q) { return `<span class="quote" data-hl="${esc(q)}">${esc(q)
 
 function opinionsHtml(it) {
   return DATA.judges.map((j) => {
-    const ops = it.opinions[j];
+    const ops = it.opinions[j] || [];  // a judge with no verdict on this label is left out
     if (!ops.length) return `<div class="who"><span class="name">${titled(j)}</span><span class="none">did not list it</span></div>`;
     return `<div class="who"><span class="name">${titled(j)}</span><div>${ops.map((o) => `<div>
       <span class="value">${esc(words(o.value))}</span><span class="meta">${esc(o.confidence)}${o.rule ? " · " + esc(o.rule) : ""}</span>

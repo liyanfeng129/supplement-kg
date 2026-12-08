@@ -138,3 +138,74 @@ def test_server_serves_labels_and_stores_a_decision(run, judged):
     finally:
         server.shutdown()
         server.server_close()
+
+
+# --- The human set (spec 0011.05) ----------------------------------------------
+
+
+@pytest.fixture
+def human_set_run(tmp_path):
+    """Label 1 saved in the human set, with no missed quote and a correct verdict on both claims."""
+    run_store.save_human_verdict(tmp_path, HumanVerdict(
+        "label:1", 1,
+        [ClaimVerdict("claim:1:purpose:0", "yes", "purpose", False, ""),
+         ClaimVerdict("claim:1:risk:0", "yes", "risk", False, "")],
+        [], "t0", "t1", 5,
+    ), "evaluation_set")
+    return tmp_path
+
+
+def test_the_human_set_reads_and_writes_its_own_files(human_set_run):
+    assert run_paths.eva_path(human_set_run, run_paths.HUMAN_SET_NAME).exists()
+    assert reveal_labels(human_set_run, [CASE], {"claude": {"label:1": judge({})}}) == []
+    label = reveal_labels(human_set_run, [CASE], {"claude": {"label:1": {**judge({}), "missed": [
+        {"quote": "eases stiffness", "kind": "purpose", "rule": "", "confidence": "high"},
+    ]}}}, "evaluation_set")[0]
+    assert save(human_set_run, label, "eases stiffness", "purpose", "", "evaluation_set") == []
+    assert list(runs.read_adjudications(human_set_run, "evaluation_set")) == [("label:1", "eases stiffness")]
+    assert runs.read_adjudications(human_set_run) == {}
+
+
+def test_a_judge_with_no_verdict_is_left_out(human_set_run):
+    [label] = reveal_labels(human_set_run, [CASE], {
+        "claude": {"label:1": judge({"actual_kind": "neither"})}, "codex": {},
+    }, "evaluation_set")
+    [item] = label.items
+    assert list(item.opinions) == ["claude"]
+
+
+def test_a_saved_label_no_judge_has_reached_shows_nothing(human_set_run):
+    [label] = reveal_labels(human_set_run, [CASE], {"claude": {}, "codex": {}}, "evaluation_set")
+    assert label.items == [] and label.prompt_sha == ""
+
+
+def test_a_repeat_is_not_shown_on_the_human_set_but_stays_on_the_pilot(human_set_run):
+    verdict = {**judge({}), "missed": [{"quote": "healthy joints", "kind": "purpose", "rule": "", "confidence": "high"}]}
+    [label] = reveal_labels(human_set_run, [CASE], {"claude": {"label:1": verdict}}, "evaluation_set")
+    assert label.items == []
+
+    run_store.save_human_verdict(human_set_run, HumanVerdict(
+        "label:1", 1,
+        [ClaimVerdict("claim:1:purpose:0", "yes", "purpose", False, ""),
+         ClaimVerdict("claim:1:risk:0", "yes", "risk", False, "")],
+        [], "t0", "t1", 5,
+    ))
+    [pilot] = reveal_labels(human_set_run, [CASE], {"claude": {"label:1": verdict}})
+    assert [i.item for i in pilot.items] == ["healthy joints"]
+
+
+def test_the_server_serves_the_human_set_and_stores_its_decisions_there(human_set_run):
+    verdict = {**judge({}), "missed": [{"quote": "eases stiffness", "kind": "purpose", "rule": "", "confidence": "high"}]}
+    server = reveal_server.start(human_set_run, [CASE], {"claude": {"label:1": verdict}, "codex": {}}, port=0, eval_set="evaluation_set")
+    url = f"http://127.0.0.1:{server.server_address[1]}"
+    try:
+        data = json.load(urllib.request.urlopen(url + "/api/labels"))
+        assert [i["item"] for i in data["labels"][0]["items"]] == ["eases stiffness"]
+        assert list(data["labels"][0]["items"][0]["opinions"]) == ["claude"]
+        body = json.dumps({"case_id": "label:1", "item": "eases stiffness", "final": "purpose", "gap": ""}).encode()
+        assert json.load(urllib.request.urlopen(urllib.request.Request(url + "/api/decision", body)))["problems"] == []
+        assert [a["item"] for a in json.load(urllib.request.urlopen(url + "/api/labels"))["decided"]] == ["eases stiffness"]
+        assert runs.read_adjudications(human_set_run) == {}
+    finally:
+        server.shutdown()
+        server.server_close()

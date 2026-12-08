@@ -16,6 +16,8 @@ from __future__ import annotations
 from datetime import datetime, timezone
 from pathlib import Path
 
+from engine.repositories.dsld.runs.schema import EvalSet
+
 REPO_ROOT = Path(__file__).resolve().parents[4]
 
 RUNS_ROOT = REPO_ROOT / "data" / "dsld" / "runs"
@@ -37,6 +39,10 @@ EVALUATION_SET_MANIFEST_NAME = "evaluation_set.json"
 # The human's verdicts on the pilot's human part, appended per save: `eva/human_pilot.jsonl`.
 HUMAN_PILOT_NAME = "human_pilot.jsonl"
 ADJUDICATION_PILOT_NAME = "adjudication_pilot.jsonl"
+
+# The same on the evaluation set's human set (spec 0011.05).
+HUMAN_SET_NAME = "human_set.jsonl"
+ADJUDICATION_HUMAN_SET_NAME = "adjudication_human_set.jsonl"
 
 
 def run_id() -> str:
@@ -62,3 +68,23 @@ def eva_path(d: str | Path, name: str) -> Path:
 def eva_manifest_path(d: str | Path, name: str) -> Path:
     """Where the manifest of one of a run's evaluation files lives."""
     return Path(d) / "eva" / "manifests" / name
+
+
+def human_name(eval_set: EvalSet) -> str:
+    """The file of the human's verdicts on one set, in the run's `eva/`."""
+    return HUMAN_PILOT_NAME if eval_set == "pilot" else HUMAN_SET_NAME
+
+
+def adjudication_name(eval_set: EvalSet) -> str:
+    """The file of the human's decisions after the reveal on one set, in the run's `eva/`."""
+    return ADJUDICATION_PILOT_NAME if eval_set == "pilot" else ADJUDICATION_HUMAN_SET_NAME
+
+
+def judge_name(eval_set: EvalSet, judge: str) -> str:
+    """The file of one judge's verdicts on one set, in the run's `eva/`, e.g. `judge_pilot_claude.jsonl`."""
+    return f"judge_{eval_set}_{judge}.jsonl"
+
+
+def judge_failures_name(eval_set: EvalSet, judge: str) -> str:
+    """The file of one judge's failed calls on one set, in the run's `eva/`."""
+    return f"judge_failures_{eval_set}_{judge}.jsonl"

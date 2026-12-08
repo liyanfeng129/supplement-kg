@@ -28,3 +28,19 @@ class PromptSpec:
     parse: Callable[[str], dict]
     stop: tuple[str, ...]
     max_tokens: int
+
+
+@dataclass(frozen=True)
+class JudgePrompt:
+    """A judge's system prompt, its two hashes, and what its answers are checked and read by.
+
+    `checks_for` takes a map of each prompt's user turn to its label, because the
+    checks judge an answer against the label it was given on. The caller pins
+    `prompt_sha`: which prompt an evaluation uses is the evaluation's decision.
+    """
+
+    system: str
+    rulebook_sha: str  # sha256(rulebook)[:16]
+    prompt_sha: str  # sha256(system)[:16]
+    checks_for: Callable[[dict], tuple[Check, ...]]
+    parse: Callable[[str], dict | None]

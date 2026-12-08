@@ -2,7 +2,7 @@
 
 **After the blind review.** `reveal_labels` shows the judges beside the human's
 blind verdict, so it runs only on what is saved. It never changes that verdict:
-`human_pilot.jsonl` stays the blind record agreement is measured on, and a decision
+the set's human file stays the blind record agreement is measured on, and a decision
 goes to its own file with the blind value beside it.
 
 **Checked, then stored.** `save` stores a decision only when it is one of the
@@ -17,35 +17,47 @@ from typing import get_args
 
 from engine.repositories.dsld.runs import loader as runs_loader
 from engine.repositories.dsld.runs import store as runs_store
-from engine.repositories.dsld.runs.schema import ActualKind, Adjudication, Kind
+from engine.repositories.dsld.runs.schema import ActualKind, Adjudication, EvalSet, Kind
 from engine.services.extraction_eval.schema import RevealItem, RevealLabel, RevealOpinion, SheetCase
 
 
-def reveal_labels(run_dir: str | Path, cases: list[SheetCase], judged: dict[str, dict[str, dict]]) -> list[RevealLabel]:
+def reveal_labels(
+    run_dir: str | Path,
+    cases: list[SheetCase],
+    judged: dict[str, dict[str, dict]],
+    eval_set: EvalSet = "pilot",
+) -> list[RevealLabel]:
     """The labels in `cases` the human has saved, in that order, each with its reveal items.
 
     `judged` is each judge's stored verdict by `case_id`, by judge. A missed item
     is everything anyone listed on one piece of the label: quotes where one
     holds the other share an item. A claim item is a claim on which the human
     and the judges do not all give the same verdict. A label with no such item
-    is still returned, with no items.
+    is still returned, with no items. A judge with no verdict on a label is left
+    out of its items. Outside the pilot, a judge's quote that sits inside one of
+    the label's claims is not listed: it cannot change a result (spec 0011.05).
     """
-    saved = runs_loader.read_human_verdicts(run_dir)
+    saved = runs_loader.read_human_verdicts(run_dir, eval_set)
     out = []
     for c in cases:
         v = saved.get(c.case_id)
         if v is None:
             continue
-        verdicts = {name: by_case[c.case_id] for name, by_case in judged.items()}
+        verdicts = {name: by_case[c.case_id] for name, by_case in judged.items() if c.case_id in by_case}
 
         # Missed: the human's quotes, then each judge's, joining the first item they overlap.
         groups = []
         listed = [("", m.quote, m.kind, m.comment, None) for m in v.missed]
-        listed += [(name, m["quote"], m["kind"], "", m) for name, r in verdicts.items() for m in r["missed"]]
+        listed += [
+            (name, m["quote"], m["kind"], "", m)
+            for name, r in verdicts.items()
+            for m in r["missed"]
+            if eval_set == "pilot" or not any(m["quote"] in x.text for x in c.claims)
+        ]
         for who, quote, kind, comment, m in listed:
             g = next((g for g in groups if any(quote in q or q in quote for q in g["all"])), None)
             if g is None:
-                g = {"all": [], "blind": "none", "quotes": [], "comment": "", "opinions": {name: [] for name in judged}}
+                g = {"all": [], "blind": "none", "quotes": [], "comment": "", "opinions": {name: [] for name in verdicts}}
                 groups.append(g)
             g["all"].append(quote)
             if not who:
@@ -67,15 +79,15 @@ def reveal_labels(run_dir: str | Path, cases: list[SheetCase], judged: dict[str,
                 y = next(y for y in r["claims"] if y["claim_id"] == x.claim_id)
                 value = "invented" if y["faithful"] == "invented" else f"{y['faithful']}/{y['actual_kind']}"
                 opinions[name] = [RevealOpinion(value, y["confidence"], y["rule"], y["evidence"], y["reason"])]
-            if {o[0].value for o in opinions.values()} != {mine}:
+            if opinions and {o[0].value for o in opinions.values()} != {mine}:
                 items.append(RevealItem("claim", x.claim_id, mine, claims[x.claim_id], [], x.comment, opinions))
 
-        prompt_sha = next(iter(verdicts.values()))["prompt_sha"]
+        prompt_sha = next((r["prompt_sha"] for r in verdicts.values()), "")
         out.append(RevealLabel(c.case_id, c.dsld_id, c.passage, prompt_sha, items))
     return out
 
 
-def save(run_dir: str | Path, label: RevealLabel, item: str, final: str, gap: str) -> list[str]:
+def save(run_dir: str | Path, label: RevealLabel, item: str, final: str, gap: str, eval_set: EvalSet = "pilot") -> list[str]:
     """Check one decision on one item of `label`; store it if nothing is wrong. Returns what is wrong, `[]` once stored."""
     found = next((x for x in label.items if x.item == item), None)
     if found is None:
@@ -105,5 +117,6 @@ def save(run_dir: str | Path, label: RevealLabel, item: str, final: str, gap: st
             prompt_sha=label.prompt_sha,
             decided_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),
         ),
+        eval_set,
     )
     return []
