@@ -28,6 +28,10 @@ Questions keep their session numbers (Q1–Q29) so the transcript can be followe
 the large set: see [03](03-rules.md#who-judges-and-how-verdicts-become-final). Where this overview
 says otherwise, notably steps 7 and 8 of the process, 03 and 04 win.
 
+**The large run is specified in [05](05-large-run.md) (2026-11-03):** the judge service, final
+verdicts and metrics, including what replaces the Wilson intervals and the 95% audit below. Where
+this overview's process, Metrics or Architecture sections differ, 05 wins.
+
 ## Terms
 
 | term | meaning |

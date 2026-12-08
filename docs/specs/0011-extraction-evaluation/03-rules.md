@@ -105,11 +105,20 @@ later prompt, not yet reviewed as prompt changes; the rulebook stays frozen.
 | comfort or the absence of a problem: "you don t have to worry about cramping or dehydration" purpose; but "gentle on the stomach" neither | mixed | open, with the side-effect row above |
 | general replenishment and beauty copy: "replenish those nutritional reserves which the body loses through time" neither; "cosmetic coverups cannot ... support your inner beauty" not a claim; but "for optimal health" purpose | mixed | open, with the vague-wording row above |
 
-Two decisions go against the frozen rulebook as written, both kept against both judges. They
+Two decisions differ from the frozen rulebook as written, both kept against both judges. They
 are the human's to keep, and if the human set repeats them they are a rulebook question, not a
 judge error: "never consume more than in a hour period" as `neither` (def.risk gives this very
 line as a limit on dose), and "gently detoxifies" as `invented` from the label's "gentle
 detoxifier" (D1: a rewording with the meaning kept is `yes`).
+
+The second has a reason the verdict does not show, as its comment was left empty (given
+2026-11-03). On `label:54029`, "detoxifier" names what the product is, and the effect is already
+its own claim, "safely removes toxic heavy metals chemicals and pesticides". That is a reading of
+the label, and a fair one. Under the rules it maps to `faithful yes`, `actual_kind neither` (a
+product type is not a purpose; a repeat in other words is not an error). The claim is not usable
+either way, but the error then falls under kind rather than faithfulness. The saved verdict stays
+as it is. On the human set, the reading is the human's and the values follow the definitions, with
+a comment saying why ([05](05-large-run.md#the-human-set)).
 
 ## The verdict
 
@@ -240,6 +249,8 @@ human all hesitate on the same case, the prompt is unclear there: both are logge
 - **Unresolved [agreed 2026-11-03]:** outside the human set, whatever the routing rule above
   catches gets no human verdict. It is reported as `unresolved`, and the metrics give the range
   from best to worst case over it, rather than picking a judge or dropping the case.
+  **Reporting changed [agreed 2026-11-04]:** the large set's result is now one number per judge, with no range; see
+  [05](05-large-run.md#metrics).
 - **Blind adjudication [agreed, Q15]:** on a routed case the human gives their own verdict
   first; only then are the judges' verdicts and reasons shown, to log a rulebook gap.
 - **Final verdict [agreed 2026-11-03]:** on a label the human reviewed, the human's decision
@@ -500,9 +511,10 @@ the repo writes and reads back is the fallback. Built in step 4: the web page, s
 
 ## Not in this spec
 
-- The judge service, its storage under `eva/`, and the metrics: the verdict format here is
-  what they consume.
-- The sizes of the large and human sets: spec 02's quotas, fixed after the pilot.
+- The judge service, its storage under `eva/`, and how the metrics are computed: the verdict format
+  here is what they consume. See [05](05-large-run.md).
+- The sizes of the large and human sets: spec 02's quotas, fixed after the pilot. The human may stop
+  short of 150, and the shortfall is reported ([05](05-large-run.md#the-human-set)).
 
 ## Open questions
 
