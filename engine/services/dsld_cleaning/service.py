@@ -437,3 +437,12 @@ def flatten(cleaned):
 def cluster(flattened, threshold=0.9, shingle=5, num_perm=128):
     """Group near-duplicate labels. See `DsldCleaningService.cluster`."""
     return _service.cluster(flattened, threshold, shingle, num_perm)
+
+
+def normalise(text: str) -> str:
+    """The renderer's own text normalisation. See `DsldCleaningService._normalise`.
+
+    Exposed so that matching against a passage (spec 0009's attribution) uses the
+    function that rendered it, not a copy.
+    """
+    return DsldCleaningService._normalise(text)

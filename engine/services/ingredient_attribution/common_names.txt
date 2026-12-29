@@ -1,0 +1,91 @@
+# Spec 0019, L1: names Canadian licences use for a DSI whose iDISK names lack them. <name>\t<iDISK id>
+# Found by docs/spec-0019-nhp-cleaning-check.py --names (3+ products, 90%+ hold the ingredient), read by Claude,
+# accepted by the user 2026-12-27.
+aloe	DSI000080	# Aloe vera; 12 of 12 products
+american ginseng	DSI000043	# Panax quinquefolius; 73 of 73 products
+amla	DSI000425	# Phyllanthus emblica; 4 of 4 products
+angelica	DSI000345	# Angelica archangelica; 19 of 20 products
+arnica	DSI000380	# Arnica montana; 9 of 9 products
+ashwagandha	DSI000077	# Withania somnifera; 96 of 96 products
+ashwagantha	DSI000077	# Withania somnifera; 3 of 3 products
+asian ginseng	DSI000074	# Panax ginseng; 4 of 4 products
+astragalus	DSI000324	# Astragalus membranaceus; 24 of 24 products
+astralagus	DSI000324	# Astragalus membranaceus; 8 of 8 products
+avens	DSI001315	# Geum urbanum; 3 of 3 products
+bacopa	DSI000156	# Bacopa monnieri; 9 of 9 products
+bilberry	DSI000196	# Vaccinium myrtillus; 8 of 8 products
+blessed thistle	DSI000495	# Cnicus benedictus; 18 of 18 products
+burdock	DSI000029	# Arctium lappa; 64 of 64 products
+burdock root	DSI000029	# Arctium lappa; 9 of 9 products
+calendula	DSI000307	# Calendula officinalis; 22 of 22 products
+caraway	DSI001333	# Carum carvi; 19 of 19 products
+cassia cinnamon	DSI000234	# Cinnamomum aromaticum; 3 of 3 products
+catnip	DSI000764	# Nepeta cataria; 8 of 8 products
+cayenne	DSI000060	# Capsicum annuum; 133 of 136 products
+cayenne pepper	DSI000060	# Capsicum annuum; 4 of 4 products
+chaste berry	DSI000528	# Vitex agnus-castus; 4 of 4 products
+chaste tree	DSI000528	# Vitex agnus-castus; 7 of 7 products
+chasteberry	DSI000528	# Vitex agnus-castus; 4 of 4 products
+cordyceps	DSI000385	# Ophiocordyceps sinensis; 6 of 6 products
+cranberry	DSI000471	# Vaccinium macrocarpon; 14 of 14 products
+curcumin	DSI000620	# 1,7-bis(4-hydroxy-3-methoxyphenyl)-1,6-heptadiene-3,5-dione; 4 of 4 products
+dandelion	DSI000038	# Taraxacum officinale; 49 of 49 products
+dandelion root	DSI000038	# Taraxacum officinale; 3 of 3 products
+devil s claw	DSI000622	# Harpagophytum procumbens; 16 of 16 products
+dong quai	DSI000069	# Angelica sinensis; 3 of 3 products
+echinacea angustfolia	DSI000081	# Echinacea angustifolia; 3 of 3 products
+eleuthero	DSI000170	# Eleutherococcus senticosus; 32 of 32 products
+epimedium	DSI000087	# Epimedium brevicornu; 5 of 5 products
+eucalyptus	DSI000101	# Eucalyptus globulus; 3 of 3 products
+feverfew	DSI000980	# Tanacetum parthenium; 25 of 25 products
+figwort	DSI000091	# Scrophularia nodosa; 15 of 15 products
+gaba	DSI000586	# Gamma-Aminobutyric Acid; 9 of 9 products
+ganoderma	DSI000341	# Ganoderma lucidum; 12 of 12 products
+gentian	DSI000347	# Gentiana lutea; 32 of 32 products
+ginger	DSI000042	# Zingiber officinale; 149 of 150 products
+ginkgo	DSI000073	# Ginkgo biloba; 16 of 16 products
+goldenseal	DSI000113	# Hydrastis canadensis; 26 of 26 products
+gotu kola	DSI000157	# Centella asiatica; 3 of 3 products
+gou qi zi	DSI000212	# Lycium barbarum; 7 of 7 products
+ground ivy	DSI001625	# Glechoma hederacea; 6 of 6 products
+heal all	DSI000393	# Prunella vulgaris; 6 of 6 products
+holy basil	DSI000406	# Ocimum tenuiflorum; 5 of 5 products
+hops	DSI000297	# Humulus lupulus; 24 of 24 products
+horny goat weed	DSI000087	# Epimedium brevicornu; 4 of 4 products
+horse chestnut	DSI000089	# Aesculus hippocastanum; 14 of 14 products
+huang qi	DSI000324	# Astragalus membranaceus; 9 of 9 products
+korean ginseng	DSI000074	# Panax ginseng; 5 of 5 products
+lavender essential oil	DSI001022	# Lavandula angustifolia; 5 of 5 products
+lemon balm	DSI000092	# Melissa officinali; 23 of 23 products
+licorice	DSI000084	# Glycyrrhiza glabra; 48 of 50 products
+lungwort	DSI001202	# Pulmonaria officinalis; 5 of 5 products
+maca	DSI000264	# Lepidium meyenii; 26 of 26 products
+marshmallow	DSI000028	# Althaea officinalis; 4 of 4 products
+milk thistle	DSI000036	# Silybum marianum; 93 of 94 products
+msm	DSI000403	# Dimethyl sulfone; 5 of 5 products
+mugwort	DSI000023	# Artemisia vulgaris; 4 of 4 products
+neem	DSI000718	# Azadirachta indica; 3 of 3 products
+pantothenic acid	DSI000174	# D-Pantothenic acid; 3 of 3 products
+passion flower	DSI000094	# Passiflora incarnata; 3 of 3 products
+passionflower	DSI000094	# Passiflora incarnata; 41 of 41 products
+peppermint	DSI000097	# Mentha x piperita; 24 of 24 products
+propolis	DSI000228	# Propolis; 3 of 3 products
+psyllium	DSI000690	# Plantago ovata; 11 of 11 products
+red clover	DSI000151	# Trifolium pratense; 5 of 5 products
+red pepper	DSI000060	# Capsicum annuum; 4 of 4 products
+reishi	DSI000341	# Ganoderma lucidum; 25 of 25 products
+rhodiola	DSI000095	# Rhodiola rosea; 15 of 16 products
+rosemary	DSI000578	# Rosmarinus officinalis; 22 of 22 products
+schisandra	DSI000237	# Schisandra chinensis; 4 of 4 products
+skullcap	DSI000108	# Scutellaria lateriflora; 14 of 14 products
+soy isoflavones	DSI000534	# Glycine max; 5 of 5 products
+thyme	DSI000086	# Thymus vulgaris; 16 of 16 products
+tongkat ali	DSI000304	# Eurycoma longifolia; 3 of 3 products
+tribulus	DSI000067	# Tribulus terrestris; 35 of 35 products
+tumeric	DSI000082	# Curcuma longa; 5 of 5 products
+turmeric	DSI000082	# Curcuma longa; 79 of 79 products
+uva ursi	DSI000244	# Arctostaphylos uva-ursi; 9 of 9 products
+white willow	DSI000327	# Salix alba; 11 of 11 products
+white willow bark	DSI000327	# Salix alba; 4 of 4 products
+willow bark	DSI000327	# Salix alba; 6 of 6 products
+wormwood	DSI000100	# Artemisia absinthium; 8 of 8 products

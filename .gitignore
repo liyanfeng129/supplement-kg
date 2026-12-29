@@ -52,3 +52,22 @@ logs/
 # Converted third-party papers (reading copies) and LaTeX build outputs.
 docs/papers_md/
 docs/reports/*.pdf
+
+# Spec 0017: the EU register as single claims. The .tsv files are hand-made and tracked; the .jsonl
+# files are rebuilt by docs/spec-0017-eu-claims.py and docs/spec-0017-eu-split.py.
+!data/eu_register/
+data/eu_register/split/*.jsonl
+
+# Notebook 22: 3,000 claim texts labelled by hand for the target NER. The sample and labels/ are tracked;
+# the merged texts table, the joined dataset, the scores and the model are rebuilt.
+!data/claim_targets/
+data/claim_targets/*
+!data/claim_targets/ner3000/
+data/claim_targets/ner3000/*
+!data/claim_targets/ner3000/sample.jsonl
+!data/claim_targets/ner3000/labels/
+
+# Spec 0014's bulk: run logs, the prompts as sent (rebuilt by the script), and Qwen's answers for the full run.
+data/dsld/runs/*/attribution_check/**/*.log
+data/dsld/runs/*/attribution_check/**/cases.jsonl
+data/dsld/runs/*/attribution_check/full/

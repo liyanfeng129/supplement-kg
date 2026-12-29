@@ -1,11 +1,11 @@
-"""The attribution check's prompt for the local model (spec 0014): `prompt.md`, its rules in `checks.py`.
+"""The attribution check's prompt (spec 0014): is a label spec 0009 leaves `open = "label"` its one ingredient's product?
 
-One case per prompt, answered with one closed line. The rules text is the judge's rulebook
-(`attribution_check_judge/rulebook.md`) with a one-line answer format, so the local model and the
-judge decide by the same rules. The answer is one line; `MAX_TOKENS` keeps a runaway short.
+`prompt.md` is that question, answered with one closed
+line. It is the text measured in spec 0014's round 2 (sha acfe5e6b2115f26a); round 1's two-question
+prompt is in git at f3edd2a. `MAX_TOKENS` keeps a runaway short.
 """
 
 STOP = ("<|im_end|>",)
 
-# "about: ingredient" is 4 tokens; the rest is room for a stray space or prefix.
+# "answer: unsure" is 4 tokens; the rest is room for a stray space or prefix.
 MAX_TOKENS = 16
