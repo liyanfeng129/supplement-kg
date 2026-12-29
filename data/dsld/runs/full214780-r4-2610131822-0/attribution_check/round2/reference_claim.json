@@ -1,0 +1,806 @@
+{
+ "by": "Claude in conversation 2026-12-08, reading each case blind to any model answer",
+ "rule": "yes: the claim presents the candidate as what the product provides or as what acts; no: only the object of another's action, a body part, or context",
+ "cases": {
+  "claim:239252:purpose:2:Gamma Linolenic Acid": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:338218:purpose:1:Vitamin E": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:10993:purpose:4:Calcium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:25308:purpose:1:Thyroid": {
+   "answer": "no",
+   "note": "thyroid function: the organ"
+  },
+  "claim:216764:purpose:8:Potassium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:214462:purpose:1:Bamboo": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:47128:purpose:2:Psyllium fiber": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:32107:purpose:1:Calcium": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:29953:purpose:3:Vitamin C": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:259077:purpose:1:Iron": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:9151:purpose:0:Apple Cider Vinegar": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:239017:purpose:1:Apoaequorin": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:304073:purpose:2:Caffeine": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:275296:purpose:3:Vitamin D": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:313696:purpose:1:Vitamin D": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:53954:purpose:1:Vitamin C": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:188777:purpose:1:Vitamin D": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:251402:purpose:2:Vitamin C": {
+   "answer": "no",
+   "note": "claim is about the bioflavonoids"
+  },
+  "claim:24914:purpose:0:Vitamin E": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:71579:purpose:9:Folate": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:217514:purpose:3:Calcium": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:32075:purpose:0:Calcium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:316355:purpose:4:Calcium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:6872:purpose:0:Gamma Linolenic Acid": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:313637:purpose:1:Vitamin C": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:229169:purpose:0:Biotin": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:233685:purpose:1:Cat's Claw": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:58974:purpose:0:EPA (Eicosapentaenoic Acid)": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:267624:purpose:2:Zinc": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:311389:purpose:2:Zinc": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:19900:purpose:3:Folate": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:179420:purpose:1:Vitamin A": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:181134:purpose:2:Vitamin B9 (folic acid) ": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:26650:purpose:2:Vitamin E": {
+   "answer": "unsure",
+   "note": "selenium works with vitamin e: partner or context"
+  },
+  "claim:248442:purpose:2:Biotin": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:40908:purpose:0:Thiamin": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:33344:purpose:2:Lutein": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:235613:purpose:0:Adrenals": {
+   "answer": "no",
+   "note": "adrenal function: the organ"
+  },
+  "claim:303840:purpose:1:GABA": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:297255:purpose:0:Magnesium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:178277:purpose:0:Calcium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:248494:purpose:16:Vitamin C": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:248818:purpose:0:Vitamin C (Calcium Ascorbate)": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:176844:purpose:0:Biotin": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:176181:purpose:2:cranberry": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:313632:purpose:5:Vitamin C": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:42223:purpose:6:Caffeine": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:36594:purpose:0:Omega-3": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:208709:purpose:3:Vitamin E": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:18660:purpose:5:Lipase": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:214684:purpose:0:Malic Acid": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:275286:purpose:0:Resveratrol": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:781:purpose:4:Vitamin D": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:23227:purpose:3:Niacin": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:743:purpose:8:Calcium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:78666:purpose:0:Beta Sitosterol": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:331481:purpose:1:Vitamin D (cholecalciferol)": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:23821:purpose:0:Silicon": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:320260:purpose:1:Pomegranate": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:81733:purpose:0:Milk Thistle": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:204726:purpose:2:Lutein": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:23103:purpose:1:Linoleic Acid": {
+   "answer": "no",
+   "note": "linoleic acid is converted: object"
+  },
+  "claim:71279:purpose:2:METHIONINE": {
+   "answer": "no",
+   "note": "methionine is a reaction product"
+  },
+  "claim:2771:purpose:7:Alpha Lipoic Acid": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:26278:purpose:1:Vitamin D": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:220414:purpose:2:Biotin": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:43496:purpose:0:Papaya": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:258859:purpose:3:Calcium": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:183780:purpose:0:Acetyl L-Carnitine": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:917:purpose:1:Arginine": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:10046:purpose:2:Vitamin C (unspecified)": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:26510:purpose:0:Vitamin C": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:208347:purpose:2:DHEA": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:296375:purpose:2:Vitamin D (unspecified)": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:7008:purpose:0:Vitamin C": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:257014:purpose:0:Iron": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:68910:purpose:3:Calcium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:180367:purpose:6:Biotin": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:81324:purpose:0:Vitamin C": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:60143:purpose:1:Calcium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:23715:purpose:1:Vitamin K (menaquinone)": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:66507:purpose:2:Cartilage": {
+   "answer": "no",
+   "note": "joint and cartilage health: body cartilage"
+  },
+  "claim:14234:purpose:1:Zinc": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:203480:purpose:6:Calcium": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:58737:purpose:0:Omega-3": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:69334:purpose:11:Creatine": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:317121:purpose:1:Zinc": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:260856:purpose:2:Chromium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:69911:purpose:1:Quercetin": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:3443:purpose:2:Collagen": {
+   "answer": "no",
+   "note": "body collagen formed"
+  },
+  "claim:327664:purpose:1:GABA": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:320286:purpose:1:bilberry ": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:66618:purpose:3:Magnesium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:278425:purpose:0:Spinach": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:328045:purpose:2:Zinc": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:271093:purpose:3:Choline": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:74213:purpose:3:Omega-3": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:273193:purpose:0:Vitamin C": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:265695:purpose:1:Calcium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:320301:purpose:1:Vitamin C": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:269938:purpose:2:Vitamin C": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:306755:purpose:0:DHA (Docosahexaenoic Acid)": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:237978:purpose:4:Collagen": {
+   "answer": "unsure",
+   "note": "body collagen; product is collagen"
+  },
+  "claim:335214:purpose:7:Vitamin C": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:243737:purpose:3:Calcium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:323669:purpose:5:Phosphorus": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:40089:purpose:1:Vitamin A": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:319244:purpose:0:Collagen": {
+   "answer": "unsure",
+   "note": "body collagen; product is collagen"
+  },
+  "claim:249470:purpose:4:Magnesium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:41289:purpose:1:Zinc": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:2770:purpose:7:Pomegranate": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:33282:purpose:0:Isoleucine": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:72750:purpose:1:Folate": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:271084:purpose:1:Vitamin C": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:177023:purpose:0:Calcium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:296114:purpose:0:Taurine": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:75118:purpose:0:Calcium": {
+   "answer": "no",
+   "note": "other pills, product convenience"
+  },
+  "claim:11992:purpose:0:Chromium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:46349:purpose:3:Vitamin E (unspecified)": {
+   "answer": "unsure",
+   "note": "vitamin E's ability enhanced by others"
+  },
+  "claim:25624:purpose:4:Leucine": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:44184:purpose:2:Calcium": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:30739:purpose:8:Grape ": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:254685:purpose:2:Calcium": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:228429:purpose:2:Calcium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:29395:purpose:0:Calcium": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:2156:purpose:4:Calcium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:45760:purpose:0:EPA (Eicosapentaenoic Acid)": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:65665:purpose:0:Ashwagandha": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:185315:purpose:2:Selenium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:238561:purpose:1:Lutein": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:32110:purpose:2:Flavonoid (mixture)": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:42649:purpose:7:Vitamin C": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:78666:purpose:0:Pumpkinseed Oil": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:68760:purpose:4:Calcium": {
+   "answer": "no",
+   "note": "calcium blood levels"
+  },
+  "claim:43388:purpose:2:Iron": {
+   "answer": "unsure",
+   "note": "body iron management on a heme iron product"
+  },
+  "claim:68945:purpose:1:Methylsulfonylmethane": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:66239:purpose:3:Calcium": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:38652:purpose:3:Zinc": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:251169:purpose:4:Lactobacillus rhamnosus": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:82201:purpose:1:Vitamin D": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:315330:purpose:2:Choline": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:78050:purpose:1:Thyroid": {
+   "answer": "no",
+   "note": "thyroid health: the organ"
+  },
+  "claim:246212:purpose:2:Zinc": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:335227:purpose:1:Zinc": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:211728:purpose:5:Calcium": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:176241:purpose:0:Guggul": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:18617:purpose:1:DHA (Docosahexaenoic Acid)": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:270940:purpose:2:Acai": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:213986:purpose:0:Creatine": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:41709:purpose:1:Manganese": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:330844:purpose:1:Betaine": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:59734:purpose:4:Cartilage": {
+   "answer": "no",
+   "note": "body cartilage"
+  },
+  "claim:74226:purpose:1:Chitosan": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:257121:purpose:2:Lutein": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:30760:purpose:2:Magnesium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:31063:purpose:2:Chromium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:5402:purpose:0:Calcium": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:4722:purpose:7:Vitamin D": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:220674:purpose:15:Vitamin C": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:69493:purpose:0:Calcium": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:207146:purpose:4:Lutein": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:263075:purpose:0:Collagen": {
+   "answer": "unsure",
+   "note": "body collagen; vitamin C may be the subject"
+  },
+  "claim:203184:purpose:6:Black Pepper": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:15351:purpose:4:Lactobacillus acidophilus": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:275253:purpose:3:Zeaxanthin": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:251319:purpose:6:Zinc": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:26320:purpose:0:DHA (Docosahexaenoic Acid)": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:4784:purpose:3:Cabbage": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:243586:purpose:6:Silicon": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:275296:purpose:3:Lycopene": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:295567:purpose:0:DHA (Docosahexaenoic Acid)": {
+   "answer": "no",
+   "note": "absorption of the product's own DHA: object (Q-E)"
+  },
+  "claim:273475:purpose:2:Zinc": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:27002:purpose:5:Calcium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:231614:purpose:0:Potassium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:57854:purpose:0:Green Tea": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:205835:purpose:1:Vitamin C": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:59738:purpose:5:Cartilage": {
+   "answer": "no",
+   "note": "body cartilage"
+  },
+  "claim:80558:purpose:4:Vitamin D": {
+   "answer": "no",
+   "note": "serum vitamin d: a level"
+  },
+  "claim:314277:purpose:0:EPA (Eicosapentaenoic Acid)": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:296374:purpose:2:Vitamin D": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:14934:purpose:2:Vitamin C": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:39869:purpose:0:Vitamin D": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:174667:purpose:0:Vitamin C": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:287465:purpose:2:Magnesium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:4655:purpose:2:Potassium": {
+   "answer": "no",
+   "note": "cell concentrations: a level"
+  },
+  "claim:235544:purpose:0:Vitamin B12 (unspecified)": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:60912:purpose:0:Magnesium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:27808:purpose:0:Arginine": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:63103:purpose:1:Vitamin C": {
+   "answer": "no",
+   "note": ""
+  },
+  "claim:239578:purpose:2:Iodine": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:304354:purpose:0:Magnesium": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:62368:purpose:7:Lutein": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:255783:purpose:2:Biotin": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:302212:purpose:1:Niacin": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:266267:purpose:0:Vitamin C": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:275274:purpose:18:Apple": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:256744:purpose:1:Biotin": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:205772:purpose:1:Vitamin C": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:256971:purpose:1:Iron": {
+   "answer": "yes",
+   "note": ""
+  },
+  "claim:317859:purpose:11:Coconut": {
+   "answer": "yes",
+   "note": ""
+  }
+ }
+}

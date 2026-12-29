@@ -24,7 +24,7 @@ Steps:
    `… 6 months` are separate lines.
 3. **Count** each sentence (occurrences, and distinct products) and keep the top 300 of each kind.
 
-## Pre-ticked by Claude (2026-11-25), to be reviewed
+## Pre-ticked by Claude (2026-11-25), reviewed by the user (Purpose 2026-11-26, Risk accepted as pre-ticked 2026-12-09)
 
 Ticks and flags were made by reading each line, not by a script; the user reviews them. The code after a line says why:
 
@@ -56,6 +56,17 @@ Also fixed while checking: "there is enough iron in this package to seriously ha
 "there is enough drug in this package…".
 
 ## Open cases
+
+**Decided 2026-12-09** (spec 0010 grilling, Q5, Q6, Q14):
+
+- `absorption`: the 4 lines are **kept** (unticked); dropping absorption of the product's own ingredient is the
+  relation step's, as in spec 0009 Q-E.
+- `role`: the 8 lines are **kept**; the role names a function (`supports` → `Function`, spec 0013 round 2).
+- `French`: left out of `nhp_screen.txt`. French licences have no English twin; French sentences skip the list and
+  are kept with `screen = "check"`.
+- `split`: left out of `nhp_screen.txt`; the cutter's `e. g.` / `St.` exception no longer makes these fragments.
+
+The flags below are kept as the record of what was asked.
 
 Flagged `⚑`, left unticked until decided:
 
@@ -90,7 +101,7 @@ Flagged `⚑`, left unticked until decided:
 - [ ] 2,168 · 2,162 · calcium intake when combined with sufficient vitamin d a healthy diet and regular exercise may reduce the risk of developing osteoporosis · DSP000036 (here the purpose should be reduce the risk of osteor) 
 - [ ] 2,073 · 2,067 · source of omega 3 fatty acids for the maintenance of good health · DSP000021 · `U1 keep`
 - [ ] 2,040 · 1,998 · helps to maintain immune function · DSP000007
-- [x] 1,976 · 1,973 · helps in the absorption and use of calcium and phosphorus · DSP000036 · ⚑ `absorption`  (this type is excluded in dsld claims when ingredients are these and claims just says helps the absorption of these.) 
+- [ ] 1,976 · 1,973 · helps in the absorption and use of calcium and phosphorus · DSP000036 · ⚑ `absorption`  (this type is excluded in dsld claims when ingredients are these and claims just says helps the absorption of these.) 
 - [ ] 1,833 · 1,822 · helps to maintain proper muscle function · DSP000072
 - [ ] 1,812 · 1,810 · helps in the development and maintenance of bones cartilage teeth and gums · DSP000044
 - [ ] 1,653 · 1,647 · helps normal growth and development · DSP000113
@@ -147,7 +158,7 @@ Flagged `⚑`, left unticked until decided:
 - [ ] 373 · 373 · used in herbal medicine as supportive therapy for the promotion of healthy glucose levels · DSP000018
 - [x] 361 · 361 · vitamin mineral supplement · DSP000135 · `R4c`
 - [ ] 361 · 361 · helps in the development and maintenance of cartilage · DSP000589
-- [x] 354 · 353 · helps in the absorption and use of calcium · DSP000015 · ⚑ `absorption`
+- [ ] 354 · 353 · helps in the absorption and use of calcium · DSP000015 · ⚑ `absorption`
 - [ ] 354 · 338 · source of an antioxidant for the maintenance of good health · DSP001195 · `U1 keep`
 - [x] 350 · 350 · source of antioxidant s provides antioxidant s · DSP002818 · `U1`
 - [x] 343 · 343 · product manufactured based on traditional chinese medicine theory · DSP000147 · `R4c`

@@ -1,0 +1,18 @@
+# Spec 0019: iDISK ingredients that merge different substances, so their name is wrong for many products. <iDISK id>
+# Found by Claude reading 6,264 NHP claims on 2026-12-19; there are more. Not reviewed.
+DSI000110	# Oil
+DSI000360	# 2-Hydroxy-1,2,3-propanetricarboxylic Acid
+DSI000371	# essential oil
+DSI000419	# 4-Aminobenzoic acid
+DSI000483	# oil
+DSI000618	# 2-mercaptopropionic acid
+DSI001132	# d-galactose
+DSI001349	# Sulfate
+DSI001416	# 1-ethenyl-2-pyrrolidinone homopolymer
+DSI001436	# 1,4-Benzenediol
+DSI001439	# Sulfuric acid
+DSI002238	# ψ-ephedrine
+DSI002239	# hydrochloride
+DSI002354	# Benzenemethanol
+DSI002735	# Oleum
+DSI003977	# Benzenemethanol, a-[1-(methylamino)ethyl]-, [S-(R*, R*)]-, hydrochloride. (+)-Pseudoephedrine hydrochloride

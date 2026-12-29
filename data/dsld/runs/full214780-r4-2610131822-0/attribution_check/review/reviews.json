@@ -1,0 +1,386 @@
+{
+ "label:45378": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 45378,
+  "saved_at": "2026-12-09T10:24:52+00:00"
+ },
+ "label:286726": {
+  "answer": "unsure",
+  "note": "i think here only the claim about vitamin d is for about vitamin d, the rest in associated to the product",
+  "dsld_id": 286726,
+  "saved_at": "2026-12-09T10:26:23+00:00"
+ },
+ "label:229940": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 229940,
+  "saved_at": "2026-12-09T10:28:20+00:00"
+ },
+ "label:312790": {
+  "answer": "no",
+  "note": "i mean, the a blend is not single ingredient",
+  "dsld_id": 312790,
+  "saved_at": "2026-12-09T10:29:19+00:00"
+ },
+ "label:188768": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 188768,
+  "saved_at": "2026-12-09T10:33:15+00:00"
+ },
+ "label:253568": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 253568,
+  "saved_at": "2026-12-09T10:34:06+00:00"
+ },
+ "label:285722": {
+  "answer": "no",
+  "note": "i said no, because this product doesnt provide any useful information\n",
+  "dsld_id": 285722,
+  "saved_at": "2026-12-09T10:36:38+00:00"
+ },
+ "label:324316": {
+  "answer": "no",
+  "note": "this product or ingredient only has a general warning\n",
+  "dsld_id": 324316,
+  "saved_at": "2026-12-09T10:37:29+00:00"
+ },
+ "label:201543": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 201543,
+  "saved_at": "2026-12-09T10:37:44+00:00"
+ },
+ "label:25794": {
+  "answer": "yes",
+  "note": "here i think the ingredient is trubulus no?",
+  "dsld_id": 25794,
+  "saved_at": "2026-12-09T10:39:03+00:00"
+ },
+ "label:63016": {
+  "answer": "yes",
+  "note": "Bacillus Coagulans, isnt this the ingredient?",
+  "dsld_id": 63016,
+  "saved_at": "2026-12-09T10:40:27+00:00"
+ },
+ "label:75033": {
+  "answer": "yes",
+  "note": "i think the group: always indicate the correct ingredient",
+  "dsld_id": 75033,
+  "saved_at": "2026-12-09T10:41:00+00:00"
+ },
+ "label:266448": {
+  "answer": "yes",
+  "note": "Glucosamine Sulfate, the group is correct again",
+  "dsld_id": 266448,
+  "saved_at": "2026-12-09T10:41:38+00:00"
+ },
+ "label:66081": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 66081,
+  "saved_at": "2026-12-09T10:42:10+00:00"
+ },
+ "label:313092": {
+  "answer": "yes",
+  "note": "spearmint oil is the ingredient and flavor at same time",
+  "dsld_id": 313092,
+  "saved_at": "2026-12-09T10:50:37+00:00"
+ },
+ "label:315665": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 315665,
+  "saved_at": "2026-12-09T10:56:05+00:00"
+ },
+ "label:211335": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 211335,
+  "saved_at": "2026-12-09T10:56:54+00:00"
+ },
+ "label:78438": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 78438,
+  "saved_at": "2026-12-09T10:57:14+00:00"
+ },
+ "label:301635": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 301635,
+  "saved_at": "2026-12-09T10:57:44+00:00"
+ },
+ "label:43323": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 43323,
+  "saved_at": "2026-12-09T10:58:09+00:00"
+ },
+ "label:74719": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 74719,
+  "saved_at": "2026-12-09T10:58:30+00:00"
+ },
+ "label:247230": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 247230,
+  "saved_at": "2026-12-09T10:59:03+00:00"
+ },
+ "label:241595": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 241595,
+  "saved_at": "2026-12-09T10:59:14+00:00"
+ },
+ "label:211078": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 211078,
+  "saved_at": "2026-12-09T10:59:28+00:00"
+ },
+ "label:207408": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 207408,
+  "saved_at": "2026-12-09T11:01:03+00:00"
+ },
+ "label:183229": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 183229,
+  "saved_at": "2026-12-09T11:01:14+00:00"
+ },
+ "label:31715": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 31715,
+  "saved_at": "2026-12-09T11:02:48+00:00"
+ },
+ "label:41687": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 41687,
+  "saved_at": "2026-12-09T11:03:00+00:00"
+ },
+ "label:193342": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 193342,
+  "saved_at": "2026-12-09T11:03:08+00:00"
+ },
+ "label:202450": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 202450,
+  "saved_at": "2026-12-09T11:04:21+00:00"
+ },
+ "label:193293": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 193293,
+  "saved_at": "2026-12-09T11:04:42+00:00"
+ },
+ "label:63456": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 63456,
+  "saved_at": "2026-12-09T11:04:54+00:00"
+ },
+ "label:232587": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 232587,
+  "saved_at": "2026-12-09T11:05:18+00:00"
+ },
+ "label:209294": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 209294,
+  "saved_at": "2026-12-09T11:05:39+00:00"
+ },
+ "label:267869": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 267869,
+  "saved_at": "2026-12-09T11:05:51+00:00"
+ },
+ "label:274240": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 274240,
+  "saved_at": "2026-12-09T11:33:59+00:00"
+ },
+ "label:11376": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 11376,
+  "saved_at": "2026-12-09T11:34:07+00:00"
+ },
+ "label:268580": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 268580,
+  "saved_at": "2026-12-09T11:34:54+00:00"
+ },
+ "label:19325": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 19325,
+  "saved_at": "2026-12-09T11:35:00+00:00"
+ },
+ "label:264744": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 264744,
+  "saved_at": "2026-12-09T11:35:08+00:00"
+ },
+ "label:250160": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 250160,
+  "saved_at": "2026-12-09T11:36:43+00:00"
+ },
+ "label:18992": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 18992,
+  "saved_at": "2026-12-09T11:38:50+00:00"
+ },
+ "label:242872": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 242872,
+  "saved_at": "2026-12-09T11:39:39+00:00"
+ },
+ "label:13539": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 13539,
+  "saved_at": "2026-12-09T11:39:48+00:00"
+ },
+ "label:79025": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 79025,
+  "saved_at": "2026-12-09T11:42:00+00:00"
+ },
+ "label:271441": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 271441,
+  "saved_at": "2026-12-09T11:42:26+00:00"
+ },
+ "label:304106": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 304106,
+  "saved_at": "2026-12-09T11:44:10+00:00"
+ },
+ "label:232258": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 232258,
+  "saved_at": "2026-12-09T11:44:25+00:00"
+ },
+ "label:199632": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 199632,
+  "saved_at": "2026-12-09T11:45:44+00:00"
+ },
+ "label:264560": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 264560,
+  "saved_at": "2026-12-09T11:47:27+00:00"
+ },
+ "label:1251": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 1251,
+  "saved_at": "2026-12-09T11:47:44+00:00"
+ },
+ "label:294112": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 294112,
+  "saved_at": "2026-12-09T11:47:56+00:00"
+ },
+ "label:211074": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 211074,
+  "saved_at": "2026-12-09T11:48:52+00:00"
+ },
+ "label:258061": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 258061,
+  "saved_at": "2026-12-09T11:49:03+00:00"
+ },
+ "label:265925": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 265925,
+  "saved_at": "2026-12-09T11:49:53+00:00"
+ },
+ "label:242628": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 242628,
+  "saved_at": "2026-12-09T12:26:50+00:00"
+ },
+ "label:38952": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 38952,
+  "saved_at": "2026-12-09T12:27:06+00:00"
+ },
+ "label:324358": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 324358,
+  "saved_at": "2026-12-09T12:27:20+00:00"
+ },
+ "label:60425": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 60425,
+  "saved_at": "2026-12-09T12:27:38+00:00"
+ },
+ "label:325550": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 325550,
+  "saved_at": "2026-12-09T12:27:46+00:00"
+ },
+ "label:212876": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 212876,
+  "saved_at": "2026-12-09T12:27:56+00:00"
+ },
+ "label:332665": {
+  "answer": "no",
+  "note": "",
+  "dsld_id": 332665,
+  "saved_at": "2026-12-09T12:28:45+00:00"
+ },
+ "label:183390": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 183390,
+  "saved_at": "2026-12-09T12:30:40+00:00"
+ },
+ "label:214999": {
+  "answer": "yes",
+  "note": "",
+  "dsld_id": 214999,
+  "saved_at": "2026-12-09T12:30:49+00:00"
+ }
+}

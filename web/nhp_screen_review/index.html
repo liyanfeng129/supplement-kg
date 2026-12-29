@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NHP screen review</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --panel: #ffffff; --ink: #1d2420; --muted: #66706a; --line: #d9ddd8;
+    --accent: #3d6fa8; --ok: #2f7d4f; --ok-soft: #e1f1e7; --warn: #a35a00; --warn-soft: #fbecd9;
+    --bad: #b3261e; --gen: #6b5ca5; --hl: #fff3c4; --cand: #e8e3f6; --purpose: #3d6fa8; --risk: #a3402e;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161a18; --panel: #1f2421; --ink: #e6e9e7; --muted: #9aa39e; --line: #353c38;
+      --accent: #7fa8d8; --ok: #6cc290; --ok-soft: #1d3326; --warn: #e0a050; --warn-soft: #3a2c18;
+      --bad: #f08a80; --gen: #b0a2e8; --hl: #3a3418; --cand: #2c2840; --purpose: #7fa8d8; --risk: #e08a78;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { position: sticky; top: 0; z-index: 2; background: var(--panel); border-bottom: 1px solid var(--line);
+           padding: 8px 16px; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+  header h1 { font-size: 15px; margin: 0; font-weight: 600; }
+  .count { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .dots { display: flex; gap: 2px; flex-wrap: wrap; max-width: 100%; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; border: 1px solid var(--line); background: var(--bg); cursor: pointer; }
+  .dot.gap { margin-left: 6px; }
+  .dot.agree { background: var(--ok-soft); border-color: var(--ok); }
+  .dot.differ { background: var(--warn-soft); border-color: var(--warn); }
+  .dot.current { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .spacer { flex: 1; }
+  button { font: inherit; border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+           border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 16px; padding: 16px;
+         align-items: start; max-width: 1400px; margin: 0 auto; }
+  @media (max-width: 900px) { main { grid-template-columns: minmax(0, 1fr); } }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; min-width: 0; }
+  h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 14px 0 6px; }
+  h2:first-child { margin-top: 0; }
+  .product { font-size: 17px; font-weight: 600; }
+  .meta { color: var(--muted); font-size: 12px; }
+  .ingr { display: flex; flex-wrap: wrap; gap: 4px; font-size: 13px; max-height: 140px; overflow: auto; }
+  .ingr span { border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; }
+  .section { white-space: pre-wrap; word-break: break-word; font-size: 13px; color: var(--muted); max-height: 55vh; overflow: auto; }
+  .section mark { background: var(--hl); color: var(--ink); font-weight: 600; padding: 1px 0; }
+  .kind { font-weight: 700; text-transform: uppercase; font-size: 12px; }
+  .kind.purpose { color: var(--purpose); } .kind.risk { color: var(--risk); }
+  .sentence { font-size: 17px; background: var(--hl); padding: 10px 12px; border-radius: 6px; margin: 4px 0 6px; word-break: break-word; }
+  .weight { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+  .weight b { color: var(--ink); }
+  .ask { font-size: 15px; font-weight: 600; margin: 10px 0 4px; }
+  .answers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 8px 0; }
+  .answers button { padding: 10px 4px; font-size: 15px; font-weight: 600; }
+  .answers button.on.claim { background: var(--ok); border-color: var(--ok); color: #fff; }
+  .answers button.on.not_claim { background: var(--bad); border-color: var(--bad); color: #fff; }
+  .answers button.on.badly_cut { background: var(--gen); border-color: var(--gen); color: #fff; }
+  .answers button.on.unsure { background: var(--warn); border-color: var(--warn); color: #fff; }
+  .legend { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+  .legend b { color: var(--ink); }
+  textarea { width: 100%; min-height: 56px; font: inherit; padding: 6px 8px; border: 1px solid var(--line);
+             border-radius: 6px; background: var(--bg); color: var(--ink); resize: vertical; }
+  .noterow { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+  .status { color: var(--muted); font-size: 12px; }
+  .reveal { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
+  .who { display: grid; grid-template-columns: 70px minmax(0, 1fr); gap: 2px 8px; padding: 4px 0; }
+  .who .name { color: var(--muted); font-size: 12px; padding-top: 2px; }
+  .who .val { font-weight: 600; }
+  .who .val.match { color: var(--ok); } .who .val.diff { color: var(--warn); }
+  .who .note { grid-column: 2; color: var(--muted); font-size: 13px; }
+  .hidden { display: none; }
+  .keys { color: var(--muted); font-size: 12px; margin-top: 10px; }
+  kbd { font-family: var(--mono); font-size: 11px; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; }
+  table { border-collapse: collapse; font-size: 13px; width: 100%; }
+  td, th { border-bottom: 1px solid var(--line); padding: 3px 6px; text-align: left; vertical-align: top; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  #summary { grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+<header>
+  <h1>NHP claims: is it a claim?</h1>
+  <span class="count" id="count"></span>
+  <span class="spacer"></span>
+  <button id="prev" title="previous (←)">←</button>
+  <button id="next" title="next (→)">→</button>
+  <button id="nextOpen" title="next unanswered">next open</button>
+  <button id="summaryBtn">summary</button>
+  <div class="dots" id="dots"></div>
+</header>
+<main id="main">
+  <section id="source"></section>
+  <section id="question">
+    <div id="head"></div>
+    <div class="ask">Is this a claim?</div>
+    <div class="answers" id="answers"></div>
+    <div class="legend"><b>claim</b>: says something about health: an effect, a use, a risk, a side effect, an
+      interaction, who should not take it, a content note that matters for health ·
+      <b>not a claim</b>: directions, storage, handling, packaging, a bare description, boilerplate ·
+      <b>cut badly</b>: a claim, but a fragment or several claims in one.
+      The answer holds for every claim with exactly this text.</div>
+    <textarea id="note" placeholder="note (optional)"></textarea>
+    <div class="noterow"><button id="saveNote">save note</button><span class="status" id="status"></span></div>
+    <div class="reveal hidden" id="reveal"></div>
+    <div class="keys"><kbd>c</kbd> claim · <kbd>n</kbd> not a claim · <kbd>b</kbd> cut badly · <kbd>u</kbd> unsure ·
+      <kbd>←</kbd> <kbd>→</kbd> move · answers save at once and can be changed · Claude's reading and Qwen's
+      answer show once you answer.</div>
+  </section>
+  <section id="summary" class="hidden"></section>
+</main>
+<script>
+let cases = [], saved = {}, i = 0;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const ANSWERS = [["claim", "claim", "c"], ["not_claim", "not a claim", "n"], ["badly_cut", "cut badly", "b"], ["unsure", "unsure", "u"]];
+const LABEL = Object.fromEntries(ANSWERS.map(([a, t]) => [a, t]));
+const SET = {
+  kept_not_claim: "kept: not a claim", kept_arguable: "kept: arguable", kept_badly_cut: "kept: cut badly",
+  warning: "dropped: a warning", content_note: "dropped: a content note", specific_purpose: "dropped: a specific purpose",
+  good_health: "dropped: a general purpose (good health)", irritation_persists: "dropped: irritation persists",
+  skin_use: "dropped: where not to apply it", bare_label: "dropped: a bare label that names an action", other: "dropped: other arguable",
+  check_decided: "check: a case Claude decided alone", check_agreed: "check: Claude agreed with Qwen"};
+const ORDER = Object.keys(SET);
+const kept = c => c.side === "kept";
+
+function agreeClass(c) {
+  const s = saved[c.case_id];
+  return !s ? "" : s.answer === c.claude ? "agree" : "differ";
+}
+
+function renderDots() {
+  $("dots").innerHTML = cases.map((c, k) =>
+    `<div class="dot ${agreeClass(c)} ${k === i ? "current" : ""}"
+      data-k="${k}" title="${k + 1}"></div>`).join("");
+  $("count").textContent = `${cases.filter(c => saved[c.case_id]).length} / ${cases.length} answered`;
+}
+
+// The sentence inside its section, with line breaks repaired as attribute_nhp does, spaces collapsed, case ignored.
+function sectionHtml(section, text) {
+  const flat = section.replace(/([a-z])\n([a-z])/g, "$1$2").replace(/\s+/g, " ").trim();
+  const at = flat.toLowerCase().indexOf(text.toLowerCase());
+  if (at < 0) return esc(flat) + `<div class="meta">(the sentence was cut or joined, so it is not found as it stands)</div>`;
+  return esc(flat.slice(0, at)) + `<mark>${esc(flat.slice(at, at + text.length))}</mark>` + esc(flat.slice(at + text.length));
+}
+
+function render() {
+  const c = cases[i], s = saved[c.case_id];
+  const more = c.n_products - 1;
+  $("source").innerHTML = `<h2>Product (one of ${c.n_products} with this text)</h2><div class="product">${esc(c.product)}</div>
+    <div class="meta">${esc(c.example)}</div>
+    <h2>NHP ingredients</h2><div class="ingr">${c.ingredients.map(x => `<span>${esc(x)}</span>`).join("") || "<span>none</span>"}</div>
+    <h2>The whole ${c.kind === "purpose" ? "Purpose" : "Risk"} text</h2><div class="section">${sectionHtml(c.section_text, c.text)}</div>`;
+  $("head").innerHTML = `<div class="meta">case ${i + 1} of ${cases.length} · listed under
+      <span class="kind ${c.kind}">${c.kind}</span></div>
+    <div class="sentence">${esc(c.text)}</div>
+    <div class="weight">this exact text: <b>${c.n_claims}</b> claim${c.n_claims === 1 ? "" : "s"} in
+      <b>${c.n_products}</b> product${c.n_products === 1 ? "" : "s"}</div>`;
+  $("answers").innerHTML = ANSWERS.map(([a, text, key]) =>
+    `<button class="${a} ${s && s.answer === a ? "on" : ""}" data-a="${a}">${text} <kbd>${key}</kbd></button>`).join("");
+  $("note").value = s ? s.note : "";
+  $("status").textContent = s ? `saved ${s.saved_at}` : "";
+  renderReveal();
+  renderDots();
+}
+
+function renderReveal() {
+  const c = cases[i], s = saved[c.case_id], r = $("reveal");
+  r.classList.toggle("hidden", !s);
+  if (!s) { r.innerHTML = ""; return; }
+  const row = (name, val, note, cls = "") => `<div class="who"><span class="name">${name}</span>
+    <span class="val ${cls}">${esc(val)}</span>${note ? `<span class="note">${esc(note)}</span>` : ""}</div>`;
+  r.innerHTML = row("you", LABEL[s.answer])
+    + row("Claude", LABEL[c.claude], c.claude_note, c.claude === s.answer ? "match" : "diff")
+    + row("Qwen", c.qwen === "not_claim" ? "not a claim: dropped" : "claim: kept",
+          c.qwen ? "" : "on the reviewed list, not asked")
+    + row("set", SET[c.set], "");
+}
+
+async function save(answer) {
+  const c = cases[i];
+  answer = answer ?? saved[c.case_id]?.answer;
+  if (!answer) { $("status").textContent = "pick an answer first"; return; }
+  $("status").textContent = "saving…";
+  try {
+    const res = await fetch("/api/review", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({case_id: c.case_id, answer, note: $("note").value})});
+    const data = await res.json();
+    if (!res.ok) { $("status").textContent = data.error || "save failed"; return; }
+    saved[c.case_id] = data.saved;
+    if (cases[i] === c) render(); else renderDots();
+  } catch (err) { $("status").textContent = "not saved: the server does not answer"; }
+}
+
+function go(k) {
+  if (k < 0 || k >= cases.length) return;
+  i = k; show(false); render(); history.replaceState(null, "", `#${i + 1}`);
+}
+
+function show(summary) {
+  $("source").classList.toggle("hidden", summary);
+  $("question").classList.toggle("hidden", summary);
+  $("summary").classList.toggle("hidden", !summary);
+}
+
+function summary() {
+  const tally = xs => ANSWERS.map(([a, t]) => [t, xs.filter(c => saved[c.case_id].answer === a)])
+    .filter(([, x]) => x.length).map(([t, x]) => `${t}: ${x.length} (${x.reduce((n, c) => n + c.n_claims, 0)} claims)`).join(" · ") || "–";
+  const rows = ORDER.map(set => {
+    const all = cases.filter(c => c.set === set), done = all.filter(c => saved[c.case_id]);
+    return `<tr><td>${esc(SET[set])}</td><td class="n">${done.length}/${all.length}</td><td>${tally(done)}</td>
+      <td class="n">${done.filter(c => saved[c.case_id].answer === c.claude).length}</td></tr>`; }).join("");
+  const sum = xs => xs.reduce((n, c) => n + c.n_claims, 0);
+  const keptDone = cases.filter(c => kept(c) && saved[c.case_id]), dropDone = cases.filter(c => !kept(c) && saved[c.case_id]);
+  const keptNot = keptDone.filter(c => saved[c.case_id].answer === "not_claim");
+  const dropReal = dropDone.filter(c => ["claim", "badly_cut"].includes(saved[c.case_id].answer));
+  const differ = cases.map((c, k) => [c, k]).filter(([c]) => saved[c.case_id] && saved[c.case_id].answer !== c.claude);
+  $("summary").innerHTML = `<h2>By set</h2><table><tr><th>set</th><th class="n">answered</th><th>your answers</th>
+      <th class="n">same as Claude</th></tr>${rows}</table>
+    <h2>What it means</h2>
+    <div>Kept by Qwen, but not a claim for you: <b>${keptNot.length}</b> of ${keptDone.length} answered texts (${sum(keptNot)} claims).</div>
+    <div>Dropped by Qwen, but a claim for you: <b>${dropReal.length}</b> of ${dropDone.length} answered texts (${sum(dropReal)} claims).</div>
+    <h2>You differ from Claude on</h2>
+    ${differ.map(([c, k]) => `<div><a href="#" data-k="${k}">case ${k + 1}</a> · ${esc(c.text.slice(0, 90))}:
+      you ${esc(LABEL[saved[c.case_id].answer])}, Claude ${esc(LABEL[c.claude])}</div>`).join("") || "<div class='meta'>none yet</div>"}`;
+  show(true);
+}
+
+document.addEventListener("click", e => {
+  const dot = e.target.closest("[data-k]");
+  if (dot) { e.preventDefault(); go(+dot.dataset.k); return; }
+  const a = e.target.closest("[data-a]");
+  if (a) save(a.dataset.a);
+});
+$("prev").onclick = () => go(i - 1);
+$("next").onclick = () => go(i + 1);
+$("nextOpen").onclick = () => {
+  const k = cases.findIndex((c, k) => k > i && !saved[c.case_id]);
+  const any = k >= 0 ? k : cases.findIndex(c => !saved[c.case_id]);
+  if (any >= 0) go(any); else summary();
+};
+$("saveNote").onclick = () => save();
+$("summaryBtn").onclick = () => $("summary").classList.contains("hidden") ? summary() : show(false);
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA") { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) save(); return; }
+  if (e.ctrlKey || e.metaKey || e.altKey || !cases.length) return;
+  if (e.key === "ArrowLeft") return go(i - 1);
+  if (e.key === "ArrowRight") return go(i + 1);
+  if (!$("summary").classList.contains("hidden")) return;
+  const hit = ANSWERS.find(x => x[2] === e.key);
+  if (hit) save(hit[0]);
+});
+
+fetch("/api/cases").then(r => r.json()).then(data => {
+  cases = data.cases; saved = data.saved;
+  const fromHash = parseInt(location.hash.slice(1), 10) - 1;
+  const first = cases.findIndex(c => !saved[c.case_id]);
+  go(Number.isInteger(fromHash) && fromHash >= 0 && fromHash < cases.length ? fromHash : Math.max(first, 0));
+});
+</script>
+</body>
+</html>

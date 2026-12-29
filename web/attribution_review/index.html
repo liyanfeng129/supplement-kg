@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attribution review</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --panel: #ffffff; --ink: #1d2420; --muted: #66706a; --line: #d9ddd8;
+    --accent: #3d6fa8; --accent-soft: #e3ecf7; --ok: #2f7d4f; --ok-soft: #e1f1e7;
+    --warn: #a35a00; --warn-soft: #fbecd9; --bad: #b3261e; --bad-soft: #fbe3e1;
+    --hl: #fff3c4; --purpose: #3d6fa8; --risk: #a3402e;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161a18; --panel: #1f2421; --ink: #e6e9e7; --muted: #9aa39e; --line: #353c38;
+      --accent: #7fa8d8; --accent-soft: #24344a; --ok: #6cc290; --ok-soft: #1d3326;
+      --warn: #e0a050; --warn-soft: #3a2c18; --bad: #f08a80; --bad-soft: #3d2220;
+      --hl: #3a3418; --purpose: #7fa8d8; --risk: #e08a78;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { position: sticky; top: 0; z-index: 2; background: var(--panel); border-bottom: 1px solid var(--line);
+           padding: 8px 16px; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+  header h1 { font-size: 15px; margin: 0; font-weight: 600; }
+  .count { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .dots { display: flex; gap: 3px; flex-wrap: wrap; }
+  .dot { width: 20px; height: 20px; border-radius: 4px; border: 1px solid var(--line); background: var(--bg);
+         font-size: 10px; display: grid; place-items: center; cursor: pointer; color: var(--muted); }
+  .dot.agree { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .dot.differ { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); }
+  .dot.current { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .spacer { flex: 1; }
+  button { font: inherit; border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+           border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  main { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 16px; padding: 16px;
+         align-items: start; max-width: 1400px; margin: 0 auto; }
+  @media (max-width: 900px) { main { grid-template-columns: minmax(0, 1fr); } }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; min-width: 0; }
+  h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 14px 0 6px; }
+  h2:first-child { margin-top: 0; }
+  .product { font-size: 18px; font-weight: 600; margin-bottom: 2px; }
+  .meta { color: var(--muted); font-size: 12px; }
+  .meta a { color: var(--accent); }
+  .rows { font-family: var(--mono); font-size: 13px; }
+  .rows div { padding: 1px 4px; white-space: pre-wrap; word-break: break-word; }
+  .rows .nf { color: var(--muted); }
+  .rows .active { background: var(--hl); border-radius: 3px; font-weight: 600; }
+  .others { font-size: 13px; }
+  .plain { background: var(--hl); border-radius: 6px; padding: 6px 10px; font-size: 16px; font-weight: 600; }
+  .raw { color: var(--muted); font-size: 12px; margin-top: 4px; overflow-wrap: anywhere; }
+  .claims div { padding: 2px 0; }
+  ul.claims { margin: 0; padding-left: 18px; } ul.claims li { padding: 2px 0; }
+  .tag { display: inline-block; font-weight: 700; width: 16px; }
+  .tag.P { color: var(--purpose); } .tag.R { color: var(--risk); }
+  .ask { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+  .askwhat { background: var(--hl); padding: 6px 10px; border-radius: 6px; margin-bottom: 12px; font-weight: 600; }
+  .answers { display: flex; gap: 8px; margin-bottom: 10px; }
+  .answers button { flex: 1; padding: 10px; font-size: 15px; font-weight: 600; }
+  .answers button.on.yes { background: var(--ok); border-color: var(--ok); color: #fff; }
+  .answers button.on.no { background: var(--bad); border-color: var(--bad); color: #fff; }
+  .answers button.on.unsure { background: var(--warn); border-color: var(--warn); color: #fff; }
+  textarea { width: 100%; min-height: 60px; font: inherit; padding: 6px 8px; border: 1px solid var(--line);
+             border-radius: 6px; background: var(--bg); color: var(--ink); resize: vertical; }
+  .noterow { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+  .status { color: var(--muted); font-size: 12px; }
+  .reveal { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
+  .who { display: grid; grid-template-columns: 70px minmax(0, 1fr); gap: 2px 8px; padding: 4px 0; }
+  .who .name { color: var(--muted); font-size: 12px; padding-top: 2px; }
+  .who .val { font-weight: 600; }
+  .who .val.match { color: var(--ok); } .who .val.diff { color: var(--warn); }
+  .who .note { grid-column: 2; color: var(--muted); font-size: 13px; }
+  .hidden { display: none; }
+  .keys { color: var(--muted); font-size: 12px; margin-top: 10px; }
+  kbd { font-family: var(--mono); font-size: 11px; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; }
+  .rules { white-space: pre-wrap; font-size: 13px; max-height: 70vh; overflow: auto; }
+  table { border-collapse: collapse; font-size: 13px; width: 100%; }
+  td, th { border-bottom: 1px solid var(--line); padding: 3px 6px; text-align: left; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Is the product this ingredient?</h1>
+  <span class="count" id="count"></span>
+  <div class="dots" id="dots"></div>
+  <span class="spacer"></span>
+  <button id="prev" title="previous (←)">←</button>
+  <button id="next" title="next (→)">→</button>
+  <button id="nextOpen" title="next unanswered">next open</button>
+  <button id="rulesBtn">rules</button>
+  <button id="summaryBtn">summary</button>
+</header>
+<main id="main">
+  <section id="label"></section>
+  <section id="side">
+    <div id="question">
+      <div class="ask">Is the product this ingredient, so that every claim is about it?</div>
+      <div class="askwhat" id="askwhat"></div>
+      <div class="answers">
+        <button class="yes" data-a="yes">yes <kbd>y</kbd></button>
+        <button class="no" data-a="no">no <kbd>n</kbd></button>
+        <button class="unsure" data-a="unsure">unsure <kbd>u</kbd></button>
+      </div>
+      <textarea id="note" placeholder="note (optional): why, or what the label is"></textarea>
+      <div class="noterow"><button id="saveNote">save note</button><span class="status" id="status"></span></div>
+      <div class="reveal hidden" id="reveal"></div>
+      <div class="keys"><kbd>y</kbd> <kbd>n</kbd> <kbd>u</kbd> answer and save · <kbd>←</kbd> <kbd>→</kbd> move ·
+        Qwen's answer and Claude's reading show once you answer.</div>
+    </div>
+    <div id="rules" class="hidden"><h2>The model's rules (prompt.md)</h2><div class="rules" id="rulesText"></div></div>
+    <div id="summary" class="hidden"></div>
+  </section>
+</main>
+<script>
+let cases = [], saved = {}, i = 0, rules = "";
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const SET = {full_yes: "full run, Qwen said yes (random 30)", full_notyes: "full run, Qwen did not say yes (random 100)",
+             full_cluster: "full run, Qwen did not say yes (a miss cluster)", round2: "round 2, reference not yes or Qwen differs",
+             nhp_yes: "NHP sample, Qwen said yes (random 30)", nhp_notyes: "NHP sample, Qwen did not say yes (all 18)",
+             nhp_rule: "NHP, confirmed by the product-name rule (no model)"};
+
+function parse(body) {
+  const out = {product: "", rows: [], others: "", claims: [], active: "", group: ""};
+  let part = null;
+  for (const line of body.split("\n")) {
+    if (line.startsWith("Product name: ")) out.product = line.slice(14);
+    else if (line === "Ingredient rows:") part = "rows";
+    else if (line.startsWith("Other ingredients: ")) { out.others = line.slice(19); part = null; }
+    else if (line === "Claims:") part = "claims";
+    else if (line.startsWith("Active ingredient: ")) {
+      const m = line.slice(19).match(/^(.*) \(group: (.*)\)$/);
+      out.active = m ? m[1] : line.slice(19); out.group = m ? m[2] : "";
+      part = null;
+    }
+    else if (part === "rows") out.rows.push(line);
+    else if (part === "claims") { const m = line.match(/^\s*- ([PR]): (.*)$/); if (m) out.claims.push([m[1], m[2]]); }
+  }
+  return out;
+}
+
+function agreeClass(c) {
+  const s = saved[c.case_id];
+  if (!s) return "";
+  return s.answer === c.claude ? "agree" : "differ";
+}
+
+function renderDots() {
+  $("dots").innerHTML = cases.map((c, k) =>
+    `<div class="dot ${agreeClass(c)} ${k === i ? "current" : ""}" data-k="${k}">${k + 1}</div>`).join("");
+  const n = cases.filter(c => saved[c.case_id]).length;
+  $("count").textContent = `${n} / ${cases.length} answered`;
+}
+
+function render() {
+  const c = cases[i], p = parse(c.body), s = saved[c.case_id];
+  // An NHP case (spec 0010 Q21) carries its one ingredient with a plain name; a DSLD case is shown as its label reads.
+  const ing = c.ingredient;
+  if (ing) $("label").innerHTML = `
+    <h2>Product</h2>
+    <div class="product">${esc(p.product)}</div>
+    <div class="meta">case ${i + 1} · ${esc(c.company)} · Canadian product, iDISK ${esc(c.dsld_id)}</div>
+    <h2>Its one ingredient in iDISK</h2>
+    <div class="plain">${esc(ing.plain)}</div>
+    <div class="raw">iDISK's name: ${esc(ing.name)}</div>
+    ${ing.also.length ? `<div class="raw">iDISK's other names: ${esc(ing.also.join(" · "))}</div>` : ""}
+    ${[["P", "What it is for"], ["R", "Warnings"]].map(([kind, title]) => {
+      const texts = p.claims.filter(([k]) => k === kind).map(([, t]) => `<li>${esc(t)}</li>`);
+      return texts.length ? `<h2>${title}</h2><ul class="claims">${texts.join("")}</ul>` : "";
+    }).join("")}`;
+  else $("label").innerHTML = `
+    <div class="product">${esc(p.product)}</div>
+    <div class="meta">case ${i + 1} · DSLD ${c.dsld_id} ·
+      <a href="https://dsld.od.nih.gov/label/${c.dsld_id}" target="_blank" rel="noopener">open the label on DSLD ↗</a></div>
+    <h2>Ingredient rows</h2>
+    <div class="rows">${p.rows.map(r => {
+      const nf = r.includes("[Nutrition Facts line]");
+      const act = p.group && r.endsWith(`; group: ${p.group})`);
+      return `<div class="${nf ? "nf" : ""} ${act ? "active" : ""}">${esc(r)}</div>`;
+    }).join("")}</div>
+    <h2>Other ingredients</h2><div class="others">${esc(p.others)}</div>
+    <h2>Claims (up to 3 purpose, then risk, 5 in all)</h2>
+    <div class="claims">${p.claims.map(([k, t]) => `<div><span class="tag ${k}">${k}</span>${esc(t)}</div>`).join("") || "<div class='meta'>none shown</div>"}</div>`;
+  $("askwhat").textContent = ing ? `${p.product}  →  ${ing.plain}` : `${p.active}  (group: ${p.group || "none"})`;
+  document.querySelectorAll(".answers button").forEach(b => b.classList.toggle("on", !!s && s.answer === b.dataset.a));
+  $("note").value = s ? s.note : "";
+  $("status").textContent = s ? `saved ${s.saved_at}` : "";
+  renderReveal();
+  renderDots();
+}
+
+function renderReveal() {
+  const c = cases[i], s = saved[c.case_id], r = $("reveal");
+  if (!s) { r.classList.add("hidden"); r.innerHTML = ""; return; }
+  const cls = v => v === s.answer ? "match" : "diff";
+  const qwenCls = c.qwen === "not yes" ? (s.answer === "yes" ? "diff" : "match") : cls(c.qwen);
+  r.classList.remove("hidden");
+  r.innerHTML = `
+    <div class="who"><span class="name">you</span><span class="val">${esc(s.answer)}</span></div>
+    <div class="who"><span class="name">Claude</span><span class="val ${cls(c.claude)}">${esc(c.claude)}</span>
+      ${c.claude_note ? `<span class="note">${esc(c.claude_note)}</span>` : ""}</div>
+    <div class="who"><span class="name">Qwen</span><span class="val ${qwenCls}">${esc(c.qwen ?? (c.set === "nhp_rule" ? "not asked" : "no answer"))}</span>
+      ${c.qwen === "not yes" ? `<span class="note">the full run records only yes / not yes</span>` : ""}</div>
+    <div class="who"><span class="name">from</span><span class="note" style="grid-column:2">${esc(SET[c.set] || c.set)}</span></div>`;
+}
+
+async function save(answer) {
+  const c = cases[i];
+  answer = answer ?? saved[c.case_id]?.answer;
+  if (!answer) { $("status").textContent = "pick yes, no or unsure first"; return; }
+  $("status").textContent = "saving…";
+  const res = await fetch("/api/review", {method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({case_id: c.case_id, answer, note: $("note").value})});
+  const data = await res.json();
+  if (!res.ok) { $("status").textContent = data.error || "save failed"; return; }
+  saved[c.case_id] = data.saved;
+  render();
+}
+
+function go(k) {
+  if (k < 0 || k >= cases.length) return;
+  i = k; show("question"); render(); history.replaceState(null, "", `#${i + 1}`);
+}
+
+function show(which) {
+  for (const id of ["question", "rules", "summary"]) $(id).classList.toggle("hidden", id !== which);
+}
+
+function summary() {
+  const sets = Object.keys(SET), rowsHtml = [];
+  for (const set of sets) {
+    if (!cases.some(c => c.set === set)) continue;
+    const cs = cases.filter(c => c.set === set), done = cs.filter(c => saved[c.case_id]);
+    const vsClaude = done.filter(c => saved[c.case_id].answer === c.claude).length;
+    const vsQwen = done.filter(c => c.qwen === "not yes" ? saved[c.case_id].answer !== "yes"
+                                                         : saved[c.case_id].answer === c.qwen).length;
+    rowsHtml.push(`<tr><td>${esc(SET[set])}</td><td class="n">${done.length}/${cs.length}</td>
+      <td class="n">${vsClaude}</td><td class="n">${vsQwen}</td></tr>`);
+  }
+  const differ = cases.map((c, k) => [c, k]).filter(([c]) => saved[c.case_id] && saved[c.case_id].answer !== c.claude);
+  $("summary").innerHTML = `<h2>Summary</h2>
+    <table><tr><th>set</th><th>answered</th><th>= Claude</th><th>= Qwen</th></tr>${rowsHtml.join("")}</table>
+    <h2>You differ from Claude on</h2>
+    ${differ.map(([c, k]) => `<div><a href="#" data-k="${k}">case ${k + 1}</a> · ${esc(parse(c.body).product)}:
+      you ${esc(saved[c.case_id].answer)}, Claude ${esc(c.claude)}</div>`).join("") || "<div class='meta'>none yet</div>"}`;
+  show("summary");
+}
+
+document.addEventListener("click", e => {
+  const dot = e.target.closest("[data-k]");
+  if (dot) { e.preventDefault(); go(+dot.dataset.k); return; }
+  const a = e.target.closest(".answers button");
+  if (a) save(a.dataset.a);
+});
+$("prev").onclick = () => go(i - 1);
+$("next").onclick = () => go(i + 1);
+$("nextOpen").onclick = () => {
+  const k = cases.findIndex((c, k) => k > i && !saved[c.case_id]);
+  const any = k >= 0 ? k : cases.findIndex(c => !saved[c.case_id]);
+  if (any >= 0) go(any); else summary();
+};
+$("saveNote").onclick = () => save();
+$("rulesBtn").onclick = () => { $("rulesText").textContent = rules; show($("rules").classList.contains("hidden") ? "rules" : "question"); };
+$("summaryBtn").onclick = () => $("summary").classList.contains("hidden") ? summary() : show("question");
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA") { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) save(); return; }
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === "y") save("yes");
+  else if (e.key === "n") save("no");
+  else if (e.key === "u") save("unsure");
+  else if (e.key === "ArrowLeft") go(i - 1);
+  else if (e.key === "ArrowRight") go(i + 1);
+});
+
+fetch("/api/cases").then(r => r.json()).then(data => {
+  cases = data.cases; saved = data.saved; rules = data.rules;
+  const fromHash = parseInt(location.hash.slice(1), 10) - 1;
+  const first = cases.findIndex(c => !saved[c.case_id]);
+  go(Number.isInteger(fromHash) && fromHash >= 0 && fromHash < cases.length ? fromHash : Math.max(first, 0));
+});
+</script>
+</body>
+</html>

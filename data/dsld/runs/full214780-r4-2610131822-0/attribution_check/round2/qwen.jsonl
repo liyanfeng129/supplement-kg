@@ -1,0 +1,800 @@
+{"case_id": "label:232415", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:37+00:00"}
+{"case_id": "label:11978", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:37+00:00"}
+{"case_id": "label:318662", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:37+00:00"}
+{"case_id": "label:245902", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:37+00:00"}
+{"case_id": "label:216493", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:39+00:00"}
+{"case_id": "label:214364", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:39+00:00"}
+{"case_id": "label:336580", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:41+00:00"}
+{"case_id": "label:304412", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:41+00:00"}
+{"case_id": "label:288578", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:42+00:00"}
+{"case_id": "label:253568", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:42+00:00"}
+{"case_id": "label:232258", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:44+00:00"}
+{"case_id": "label:75257", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:44+00:00"}
+{"case_id": "label:294821", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:45+00:00"}
+{"case_id": "label:269350", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:45+00:00"}
+{"case_id": "label:300927", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:46+00:00"}
+{"case_id": "label:39980", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:46+00:00"}
+{"case_id": "label:199749", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:48+00:00"}
+{"case_id": "label:245014", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:48+00:00"}
+{"case_id": "label:244030", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:48+00:00"}
+{"case_id": "label:60425", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:48+00:00"}
+{"case_id": "label:216922", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:49+00:00"}
+{"case_id": "label:304106", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:49+00:00"}
+{"case_id": "label:301621", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:50+00:00"}
+{"case_id": "label:54915", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:50+00:00"}
+{"case_id": "label:300874", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:51+00:00"}
+{"case_id": "label:225800", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:51+00:00"}
+{"case_id": "label:230127", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:53+00:00"}
+{"case_id": "label:45743", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:53+00:00"}
+{"case_id": "label:264005", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:53+00:00"}
+{"case_id": "label:80736", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:53+00:00"}
+{"case_id": "label:300814", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:55+00:00"}
+{"case_id": "label:201958", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:55+00:00"}
+{"case_id": "label:182529", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:55+00:00"}
+{"case_id": "label:184197", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:55+00:00"}
+{"case_id": "label:242628", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:56+00:00"}
+{"case_id": "label:262706", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:57+00:00"}
+{"case_id": "label:324811", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:57+00:00"}
+{"case_id": "label:313984", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:57+00:00"}
+{"case_id": "label:231305", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:58+00:00"}
+{"case_id": "label:294737", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:58+00:00"}
+{"case_id": "label:285385", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:59+00:00"}
+{"case_id": "label:180514", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:39:59+00:00"}
+{"case_id": "label:242869", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:00+00:00"}
+{"case_id": "label:243475", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:00+00:00"}
+{"case_id": "label:179076", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:01+00:00"}
+{"case_id": "label:178637", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:01+00:00"}
+{"case_id": "label:300871", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:02+00:00"}
+{"case_id": "label:326199", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:02+00:00"}
+{"case_id": "label:321017", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:03+00:00"}
+{"case_id": "label:210452", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:03+00:00"}
+{"case_id": "label:19642", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:04+00:00"}
+{"case_id": "label:214442", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:04+00:00"}
+{"case_id": "label:268580", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:05+00:00"}
+{"case_id": "label:69500", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:05+00:00"}
+{"case_id": "label:229715", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:06+00:00"}
+{"case_id": "label:63905", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:06+00:00"}
+{"case_id": "label:70136", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:07+00:00"}
+{"case_id": "label:309752", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:07+00:00"}
+{"case_id": "label:231791", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:08+00:00"}
+{"case_id": "label:303772", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:08+00:00"}
+{"case_id": "label:73565", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:09+00:00"}
+{"case_id": "label:205582", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:09+00:00"}
+{"case_id": "label:229161", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:10+00:00"}
+{"case_id": "label:60115", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:10+00:00"}
+{"case_id": "label:271694", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:11+00:00"}
+{"case_id": "label:258001", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:11+00:00"}
+{"case_id": "label:219310", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:12+00:00"}
+{"case_id": "label:330393", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:12+00:00"}
+{"case_id": "label:252309", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:13+00:00"}
+{"case_id": "label:187530", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:13+00:00"}
+{"case_id": "label:75260", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:14+00:00"}
+{"case_id": "label:1056", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:14+00:00"}
+{"case_id": "label:260650", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:15+00:00"}
+{"case_id": "label:209964", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:15+00:00"}
+{"case_id": "label:285244", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:16+00:00"}
+{"case_id": "label:57556", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:16+00:00"}
+{"case_id": "label:5512", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:17+00:00"}
+{"case_id": "label:250461", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:17+00:00"}
+{"case_id": "label:183395", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:18+00:00"}
+{"case_id": "label:73252", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:18+00:00"}
+{"case_id": "label:46417", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:19+00:00"}
+{"case_id": "label:231557", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:19+00:00"}
+{"case_id": "label:53848", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:20+00:00"}
+{"case_id": "label:16335", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:20+00:00"}
+{"case_id": "label:45378", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:20+00:00"}
+{"case_id": "label:204880", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:21+00:00"}
+{"case_id": "label:55406", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:22+00:00"}
+{"case_id": "label:301867", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:22+00:00"}
+{"case_id": "label:255873", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:22+00:00"}
+{"case_id": "label:56680", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:23+00:00"}
+{"case_id": "label:319017", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:23+00:00"}
+{"case_id": "label:307646", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:24+00:00"}
+{"case_id": "label:303784", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:24+00:00"}
+{"case_id": "label:54122", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:25+00:00"}
+{"case_id": "label:272968", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:25+00:00"}
+{"case_id": "label:308010", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:26+00:00"}
+{"case_id": "label:266305", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:26+00:00"}
+{"case_id": "label:6375", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:26+00:00"}
+{"case_id": "label:267110", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:27+00:00"}
+{"case_id": "label:261647", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:28+00:00"}
+{"case_id": "label:303811", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:28+00:00"}
+{"case_id": "label:265609", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:28+00:00"}
+{"case_id": "label:29787", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:29+00:00"}
+{"case_id": "label:231760", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:29+00:00"}
+{"case_id": "label:316581", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:30+00:00"}
+{"case_id": "label:240652", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:30+00:00"}
+{"case_id": "label:305756", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:31+00:00"}
+{"case_id": "label:324398", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:31+00:00"}
+{"case_id": "label:302527", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:32+00:00"}
+{"case_id": "label:244120", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:32+00:00"}
+{"case_id": "label:32533", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:32+00:00"}
+{"case_id": "label:271490", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:33+00:00"}
+{"case_id": "label:313092", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:33+00:00"}
+{"case_id": "label:6131", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:33+00:00"}
+{"case_id": "label:79930", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:33+00:00"}
+{"case_id": "label:266302", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:35+00:00"}
+{"case_id": "label:179234", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:35+00:00"}
+{"case_id": "label:284978", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:36+00:00"}
+{"case_id": "label:65064", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:36+00:00"}
+{"case_id": "label:13539", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:36+00:00"}
+{"case_id": "label:334975", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:37+00:00"}
+{"case_id": "label:249105", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:37+00:00"}
+{"case_id": "label:331806", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:37+00:00"}
+{"case_id": "label:298173", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:38+00:00"}
+{"case_id": "label:247065", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:38+00:00"}
+{"case_id": "label:281210", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:39+00:00"}
+{"case_id": "label:223368", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:39+00:00"}
+{"case_id": "label:21519", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:40+00:00"}
+{"case_id": "label:333918", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:40+00:00"}
+{"case_id": "label:193293", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:41+00:00"}
+{"case_id": "label:52850", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:41+00:00"}
+{"case_id": "label:231895", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:42+00:00"}
+{"case_id": "label:304416", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:42+00:00"}
+{"case_id": "label:326921", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:43+00:00"}
+{"case_id": "label:76729", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:43+00:00"}
+{"case_id": "label:70200", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:43+00:00"}
+{"case_id": "label:5496", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:44+00:00"}
+{"case_id": "label:329696", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:45+00:00"}
+{"case_id": "label:55197", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:45+00:00"}
+{"case_id": "label:53445", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:45+00:00"}
+{"case_id": "label:32406", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:46+00:00"}
+{"case_id": "label:244865", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:47+00:00"}
+{"case_id": "label:7438", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:47+00:00"}
+{"case_id": "label:301445", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:47+00:00"}
+{"case_id": "label:69228", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:48+00:00"}
+{"case_id": "label:8441", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:48+00:00"}
+{"case_id": "label:241573", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:48+00:00"}
+{"case_id": "label:316711", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:48+00:00"}
+{"case_id": "label:212830", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:50+00:00"}
+{"case_id": "label:19571", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:50+00:00"}
+{"case_id": "label:178793", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:51+00:00"}
+{"case_id": "label:81120", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:51+00:00"}
+{"case_id": "label:266294", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:52+00:00"}
+{"case_id": "label:214222", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:52+00:00"}
+{"case_id": "label:325551", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:53+00:00"}
+{"case_id": "label:309301", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:53+00:00"}
+{"case_id": "label:6376", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:54+00:00"}
+{"case_id": "label:46321", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:54+00:00"}
+{"case_id": "label:250870", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:54+00:00"}
+{"case_id": "label:298513", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:55+00:00"}
+{"case_id": "label:300751", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:56+00:00"}
+{"case_id": "label:40051", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:56+00:00"}
+{"case_id": "label:337592", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:56+00:00"}
+{"case_id": "label:219726", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:56+00:00"}
+{"case_id": "label:209051", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:57+00:00"}
+{"case_id": "label:55509", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:58+00:00"}
+{"case_id": "label:258616", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:58+00:00"}
+{"case_id": "label:204573", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:58+00:00"}
+{"case_id": "label:174782", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:59+00:00"}
+{"case_id": "label:268175", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:40:59+00:00"}
+{"case_id": "label:244967", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:00+00:00"}
+{"case_id": "label:259104", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:00+00:00"}
+{"case_id": "label:340560", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:01+00:00"}
+{"case_id": "label:240505", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:01+00:00"}
+{"case_id": "label:269222", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:02+00:00"}
+{"case_id": "label:9394", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:02+00:00"}
+{"case_id": "label:283511", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:03+00:00"}
+{"case_id": "label:267214", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:03+00:00"}
+{"case_id": "label:229588", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:03+00:00"}
+{"case_id": "label:265789", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:05+00:00"}
+{"case_id": "label:44334", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:05+00:00"}
+{"case_id": "label:207467", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:05+00:00"}
+{"case_id": "label:46401", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:05+00:00"}
+{"case_id": "label:72578", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:06+00:00"}
+{"case_id": "label:301240", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:07+00:00"}
+{"case_id": "label:285242", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:07+00:00"}
+{"case_id": "label:171965", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:07+00:00"}
+{"case_id": "label:324290", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:08+00:00"}
+{"case_id": "label:178221", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:09+00:00"}
+{"case_id": "label:276912", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:09+00:00"}
+{"case_id": "label:335390", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:09+00:00"}
+{"case_id": "label:231298", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:10+00:00"}
+{"case_id": "label:46661", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:10+00:00"}
+{"case_id": "label:27279", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:11+00:00"}
+{"case_id": "label:49216", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:11+00:00"}
+{"case_id": "label:233099", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:12+00:00"}
+{"case_id": "label:47351", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:12+00:00"}
+{"case_id": "label:295359", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:12+00:00"}
+{"case_id": "label:248390", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:12+00:00"}
+{"case_id": "label:29194", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T16:41:15+00:00"}
+{"case_id": "claim:338218:purpose:1:Vitamin E", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:15+00:00"}
+{"case_id": "claim:239252:purpose:2:Gamma Linolenic Acid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:15+00:00"}
+{"case_id": "claim:10993:purpose:4:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:15+00:00"}
+{"case_id": "claim:25308:purpose:1:Thyroid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:17+00:00"}
+{"case_id": "claim:216764:purpose:8:Potassium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:17+00:00"}
+{"case_id": "claim:47128:purpose:2:Psyllium fiber", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:17+00:00"}
+{"case_id": "claim:214462:purpose:1:Bamboo", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:17+00:00"}
+{"case_id": "claim:32107:purpose:1:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:20+00:00"}
+{"case_id": "claim:259077:purpose:1:Iron", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:21+00:00"}
+{"case_id": "claim:29953:purpose:3:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:21+00:00"}
+{"case_id": "claim:9151:purpose:0:Apple Cider Vinegar", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:21+00:00"}
+{"case_id": "claim:239017:purpose:1:Apoaequorin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:23+00:00"}
+{"case_id": "claim:275296:purpose:3:Vitamin D", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:23+00:00"}
+{"case_id": "claim:304073:purpose:2:Caffeine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:25+00:00"}
+{"case_id": "claim:313696:purpose:1:Vitamin D", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:25+00:00"}
+{"case_id": "claim:53954:purpose:1:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:26+00:00"}
+{"case_id": "claim:188777:purpose:1:Vitamin D", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:26+00:00"}
+{"case_id": "claim:251402:purpose:2:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:27+00:00"}
+{"case_id": "claim:24914:purpose:0:Vitamin E", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:27+00:00"}
+{"case_id": "claim:217514:purpose:3:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:28+00:00"}
+{"case_id": "claim:71579:purpose:9:Folate", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:28+00:00"}
+{"case_id": "claim:32075:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:30+00:00"}
+{"case_id": "claim:316355:purpose:4:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:30+00:00"}
+{"case_id": "claim:6872:purpose:0:Gamma Linolenic Acid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:31+00:00"}
+{"case_id": "claim:313637:purpose:1:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:31+00:00"}
+{"case_id": "claim:229169:purpose:0:Biotin", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:33+00:00"}
+{"case_id": "claim:233685:purpose:1:Cat's Claw", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:33+00:00"}
+{"case_id": "claim:58974:purpose:0:EPA (Eicosapentaenoic Acid)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:35+00:00"}
+{"case_id": "claim:267624:purpose:2:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:35+00:00"}
+{"case_id": "claim:311389:purpose:2:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:36+00:00"}
+{"case_id": "claim:19900:purpose:3:Folate", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:36+00:00"}
+{"case_id": "claim:179420:purpose:1:Vitamin A", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:38+00:00"}
+{"case_id": "claim:181134:purpose:2:Vitamin B9 (folic acid) ", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:38+00:00"}
+{"case_id": "claim:26650:purpose:2:Vitamin E", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:40+00:00"}
+{"case_id": "claim:248442:purpose:2:Biotin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:40+00:00"}
+{"case_id": "claim:40908:purpose:0:Thiamin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:41+00:00"}
+{"case_id": "claim:33344:purpose:2:Lutein", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:41+00:00"}
+{"case_id": "claim:303840:purpose:1:GABA", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:43+00:00"}
+{"case_id": "claim:235613:purpose:0:Adrenals", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:43+00:00"}
+{"case_id": "claim:297255:purpose:0:Magnesium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:45+00:00"}
+{"case_id": "claim:178277:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:45+00:00"}
+{"case_id": "claim:248818:purpose:0:Vitamin C (Calcium Ascorbate)", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:47+00:00"}
+{"case_id": "claim:248494:purpose:16:Vitamin C", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:47+00:00"}
+{"case_id": "claim:176844:purpose:0:Biotin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:48+00:00"}
+{"case_id": "claim:176181:purpose:2:cranberry", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:48+00:00"}
+{"case_id": "claim:313632:purpose:5:Vitamin C", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:50+00:00"}
+{"case_id": "claim:42223:purpose:6:Caffeine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:50+00:00"}
+{"case_id": "claim:36594:purpose:0:Omega-3", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:51+00:00"}
+{"case_id": "claim:208709:purpose:3:Vitamin E", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:51+00:00"}
+{"case_id": "claim:18660:purpose:5:Lipase", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:53+00:00"}
+{"case_id": "claim:214684:purpose:0:Malic Acid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:53+00:00"}
+{"case_id": "claim:275286:purpose:0:Resveratrol", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:55+00:00"}
+{"case_id": "claim:781:purpose:4:Vitamin D", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:55+00:00"}
+{"case_id": "claim:23227:purpose:3:Niacin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:57+00:00"}
+{"case_id": "claim:743:purpose:8:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:57+00:00"}
+{"case_id": "claim:78666:purpose:0:Beta Sitosterol", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:58+00:00"}
+{"case_id": "claim:331481:purpose:1:Vitamin D (cholecalciferol)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:41:58+00:00"}
+{"case_id": "claim:23821:purpose:0:Silicon", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:00+00:00"}
+{"case_id": "claim:320260:purpose:1:Pomegranate", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:00+00:00"}
+{"case_id": "claim:81733:purpose:0:Milk Thistle", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:01+00:00"}
+{"case_id": "claim:204726:purpose:2:Lutein", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:01+00:00"}
+{"case_id": "claim:23103:purpose:1:Linoleic Acid", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:03+00:00"}
+{"case_id": "claim:71279:purpose:2:METHIONINE", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:03+00:00"}
+{"case_id": "claim:26278:purpose:1:Vitamin D", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:04+00:00"}
+{"case_id": "claim:2771:purpose:7:Alpha Lipoic Acid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:04+00:00"}
+{"case_id": "claim:43496:purpose:0:Papaya", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:06+00:00"}
+{"case_id": "claim:220414:purpose:2:Biotin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:06+00:00"}
+{"case_id": "claim:258859:purpose:3:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:07+00:00"}
+{"case_id": "claim:183780:purpose:0:Acetyl L-Carnitine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:07+00:00"}
+{"case_id": "claim:917:purpose:1:Arginine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:09+00:00"}
+{"case_id": "claim:10046:purpose:2:Vitamin C (unspecified)", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:09+00:00"}
+{"case_id": "claim:26510:purpose:0:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:10+00:00"}
+{"case_id": "claim:208347:purpose:2:DHEA", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:10+00:00"}
+{"case_id": "claim:7008:purpose:0:Vitamin C", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:11+00:00"}
+{"case_id": "claim:296375:purpose:2:Vitamin D (unspecified)", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:11+00:00"}
+{"case_id": "claim:257014:purpose:0:Iron", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:12+00:00"}
+{"case_id": "claim:68910:purpose:3:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:13+00:00"}
+{"case_id": "claim:81324:purpose:0:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:14+00:00"}
+{"case_id": "claim:180367:purpose:6:Biotin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:14+00:00"}
+{"case_id": "claim:23715:purpose:1:Vitamin K (menaquinone)", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:14+00:00"}
+{"case_id": "claim:60143:purpose:1:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:16+00:00"}
+{"case_id": "claim:66507:purpose:2:Cartilage", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:16+00:00"}
+{"case_id": "claim:14234:purpose:1:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:16+00:00"}
+{"case_id": "claim:203480:purpose:6:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:16+00:00"}
+{"case_id": "claim:58737:purpose:0:Omega-3", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:18+00:00"}
+{"case_id": "claim:317121:purpose:1:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:19+00:00"}
+{"case_id": "claim:69334:purpose:11:Creatine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:20+00:00"}
+{"case_id": "claim:260856:purpose:2:Chromium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:20+00:00"}
+{"case_id": "claim:69911:purpose:1:Quercetin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:21+00:00"}
+{"case_id": "claim:3443:purpose:2:Collagen", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:22+00:00"}
+{"case_id": "claim:327664:purpose:1:GABA", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:22+00:00"}
+{"case_id": "claim:320286:purpose:1:bilberry ", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:22+00:00"}
+{"case_id": "claim:66618:purpose:3:Magnesium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:24+00:00"}
+{"case_id": "claim:278425:purpose:0:Spinach", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:25+00:00"}
+{"case_id": "claim:328045:purpose:2:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:25+00:00"}
+{"case_id": "claim:271093:purpose:3:Choline", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:25+00:00"}
+{"case_id": "claim:74213:purpose:3:Omega-3", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:27+00:00"}
+{"case_id": "claim:320301:purpose:1:Vitamin C", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:27+00:00"}
+{"case_id": "claim:265695:purpose:1:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:28+00:00"}
+{"case_id": "claim:273193:purpose:0:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:28+00:00"}
+{"case_id": "claim:269938:purpose:2:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:29+00:00"}
+{"case_id": "claim:306755:purpose:0:DHA (Docosahexaenoic Acid)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:29+00:00"}
+{"case_id": "claim:237978:purpose:4:Collagen", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:31+00:00"}
+{"case_id": "claim:335214:purpose:7:Vitamin C", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:31+00:00"}
+{"case_id": "claim:243737:purpose:3:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:32+00:00"}
+{"case_id": "claim:323669:purpose:5:Phosphorus", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:33+00:00"}
+{"case_id": "claim:40089:purpose:1:Vitamin A", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:34+00:00"}
+{"case_id": "claim:319244:purpose:0:Collagen", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:34+00:00"}
+{"case_id": "claim:249470:purpose:4:Magnesium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:36+00:00"}
+{"case_id": "claim:41289:purpose:1:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:36+00:00"}
+{"case_id": "claim:2770:purpose:7:Pomegranate", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:38+00:00"}
+{"case_id": "claim:33282:purpose:0:Isoleucine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:38+00:00"}
+{"case_id": "claim:271084:purpose:1:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:39+00:00"}
+{"case_id": "claim:72750:purpose:1:Folate", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:39+00:00"}
+{"case_id": "claim:177023:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:41+00:00"}
+{"case_id": "claim:296114:purpose:0:Taurine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:41+00:00"}
+{"case_id": "claim:11992:purpose:0:Chromium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:42+00:00"}
+{"case_id": "claim:75118:purpose:0:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:42+00:00"}
+{"case_id": "claim:46349:purpose:3:Vitamin E (unspecified)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:44+00:00"}
+{"case_id": "claim:44184:purpose:2:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:44+00:00"}
+{"case_id": "claim:25624:purpose:4:Leucine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:44+00:00"}
+{"case_id": "claim:30739:purpose:8:Grape ", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:46+00:00"}
+{"case_id": "claim:254685:purpose:2:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:47+00:00"}
+{"case_id": "claim:29395:purpose:0:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:47+00:00"}
+{"case_id": "claim:228429:purpose:2:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:49+00:00"}
+{"case_id": "claim:2156:purpose:4:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:49+00:00"}
+{"case_id": "claim:45760:purpose:0:EPA (Eicosapentaenoic Acid)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:51+00:00"}
+{"case_id": "claim:65665:purpose:0:Ashwagandha", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:51+00:00"}
+{"case_id": "claim:185315:purpose:2:Selenium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:52+00:00"}
+{"case_id": "claim:238561:purpose:1:Lutein", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:52+00:00"}
+{"case_id": "claim:32110:purpose:2:Flavonoid (mixture)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:53+00:00"}
+{"case_id": "claim:42649:purpose:7:Vitamin C", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:53+00:00"}
+{"case_id": "claim:68760:purpose:4:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:54+00:00"}
+{"case_id": "claim:78666:purpose:0:Pumpkinseed Oil", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:55+00:00"}
+{"case_id": "claim:43388:purpose:2:Iron", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:56+00:00"}
+{"case_id": "claim:68945:purpose:1:Methylsulfonylmethane", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:56+00:00"}
+{"case_id": "claim:66239:purpose:3:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:57+00:00"}
+{"case_id": "claim:38652:purpose:3:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:57+00:00"}
+{"case_id": "claim:251169:purpose:4:Lactobacillus rhamnosus", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:59+00:00"}
+{"case_id": "claim:82201:purpose:1:Vitamin D", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:42:59+00:00"}
+{"case_id": "claim:315330:purpose:2:Choline", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:00+00:00"}
+{"case_id": "claim:78050:purpose:1:Thyroid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:01+00:00"}
+{"case_id": "claim:246212:purpose:2:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:01+00:00"}
+{"case_id": "claim:335227:purpose:1:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:01+00:00"}
+{"case_id": "claim:211728:purpose:5:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:03+00:00"}
+{"case_id": "claim:18617:purpose:1:DHA (Docosahexaenoic Acid)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:03+00:00"}
+{"case_id": "claim:176241:purpose:0:Guggul", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:04+00:00"}
+{"case_id": "claim:270940:purpose:2:Acai", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:04+00:00"}
+{"case_id": "claim:41709:purpose:1:Manganese", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:06+00:00"}
+{"case_id": "claim:213986:purpose:0:Creatine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:06+00:00"}
+{"case_id": "claim:59734:purpose:4:Cartilage", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:07+00:00"}
+{"case_id": "claim:330844:purpose:1:Betaine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:07+00:00"}
+{"case_id": "claim:74226:purpose:1:Chitosan", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:10+00:00"}
+{"case_id": "claim:257121:purpose:2:Lutein", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:10+00:00"}
+{"case_id": "claim:30760:purpose:2:Magnesium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:11+00:00"}
+{"case_id": "claim:31063:purpose:2:Chromium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:11+00:00"}
+{"case_id": "claim:5402:purpose:0:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:13+00:00"}
+{"case_id": "claim:4722:purpose:7:Vitamin D", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:13+00:00"}
+{"case_id": "claim:220674:purpose:15:Vitamin C", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:14+00:00"}
+{"case_id": "claim:69493:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:14+00:00"}
+{"case_id": "claim:263075:purpose:0:Collagen", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:16+00:00"}
+{"case_id": "claim:207146:purpose:4:Lutein", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:16+00:00"}
+{"case_id": "claim:203184:purpose:6:Black Pepper", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:17+00:00"}
+{"case_id": "claim:15351:purpose:4:Lactobacillus acidophilus", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:17+00:00"}
+{"case_id": "claim:275253:purpose:3:Zeaxanthin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:19+00:00"}
+{"case_id": "claim:251319:purpose:6:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:19+00:00"}
+{"case_id": "claim:26320:purpose:0:DHA (Docosahexaenoic Acid)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:20+00:00"}
+{"case_id": "claim:4784:purpose:3:Cabbage", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:20+00:00"}
+{"case_id": "claim:243586:purpose:6:Silicon", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:22+00:00"}
+{"case_id": "claim:275296:purpose:3:Lycopene", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:22+00:00"}
+{"case_id": "claim:295567:purpose:0:DHA (Docosahexaenoic Acid)", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:24+00:00"}
+{"case_id": "claim:273475:purpose:2:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:24+00:00"}
+{"case_id": "claim:27002:purpose:5:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:26+00:00"}
+{"case_id": "claim:231614:purpose:0:Potassium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:26+00:00"}
+{"case_id": "claim:57854:purpose:0:Green Tea", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:27+00:00"}
+{"case_id": "claim:205835:purpose:1:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:27+00:00"}
+{"case_id": "claim:59738:purpose:5:Cartilage", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:29+00:00"}
+{"case_id": "claim:80558:purpose:4:Vitamin D", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:29+00:00"}
+{"case_id": "claim:296374:purpose:2:Vitamin D", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:29+00:00"}
+{"case_id": "claim:314277:purpose:0:EPA (Eicosapentaenoic Acid)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:31+00:00"}
+{"case_id": "claim:14934:purpose:2:Vitamin C", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:32+00:00"}
+{"case_id": "claim:39869:purpose:0:Vitamin D", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:32+00:00"}
+{"case_id": "claim:174667:purpose:0:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:32+00:00"}
+{"case_id": "claim:287465:purpose:2:Magnesium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:34+00:00"}
+{"case_id": "claim:4655:purpose:2:Potassium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:35+00:00"}
+{"case_id": "claim:235544:purpose:0:Vitamin B12 (unspecified)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:35+00:00"}
+{"case_id": "claim:60912:purpose:0:Magnesium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:35+00:00"}
+{"case_id": "claim:27808:purpose:0:Arginine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:37+00:00"}
+{"case_id": "claim:63103:purpose:1:Vitamin C", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:37+00:00"}
+{"case_id": "claim:239578:purpose:2:Iodine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:39+00:00"}
+{"case_id": "claim:304354:purpose:0:Magnesium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:39+00:00"}
+{"case_id": "claim:62368:purpose:7:Lutein", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:40+00:00"}
+{"case_id": "claim:255783:purpose:2:Biotin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:41+00:00"}
+{"case_id": "claim:302212:purpose:1:Niacin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:42+00:00"}
+{"case_id": "claim:266267:purpose:0:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:42+00:00"}
+{"case_id": "claim:275274:purpose:18:Apple", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:44+00:00"}
+{"case_id": "claim:256744:purpose:1:Biotin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:44+00:00"}
+{"case_id": "claim:205772:purpose:1:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:45+00:00"}
+{"case_id": "claim:256971:purpose:1:Iron", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:45+00:00"}
+{"case_id": "claim:317859:purpose:11:Coconut", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T16:43:45+00:00"}
+{"case_id": "label:266442", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:41+00:00"}
+{"case_id": "label:304499", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:41+00:00"}
+{"case_id": "label:25301", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:41+00:00"}
+{"case_id": "label:28716", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:41+00:00"}
+{"case_id": "label:15157", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:42+00:00"}
+{"case_id": "label:283360", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:43+00:00"}
+{"case_id": "label:54626", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:43+00:00"}
+{"case_id": "label:262244", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:43+00:00"}
+{"case_id": "label:298781", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:44+00:00"}
+{"case_id": "label:201358", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:44+00:00"}
+{"case_id": "label:331719", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:44+00:00"}
+{"case_id": "label:28474", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:44+00:00"}
+{"case_id": "label:78385", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:46+00:00"}
+{"case_id": "label:36357", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:46+00:00"}
+{"case_id": "label:328944", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:46+00:00"}
+{"case_id": "label:315225", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:46+00:00"}
+{"case_id": "label:206397", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:48+00:00"}
+{"case_id": "label:267174", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:48+00:00"}
+{"case_id": "label:324704", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:49+00:00"}
+{"case_id": "label:7978", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:49+00:00"}
+{"case_id": "label:20427", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:49+00:00"}
+{"case_id": "label:44962", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:50+00:00"}
+{"case_id": "label:286726", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:50+00:00"}
+{"case_id": "label:328326", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:50+00:00"}
+{"case_id": "label:80349", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:51+00:00"}
+{"case_id": "label:227839", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:51+00:00"}
+{"case_id": "label:202529", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:52+00:00"}
+{"case_id": "label:25271", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:52+00:00"}
+{"case_id": "label:256864", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:52+00:00"}
+{"case_id": "label:328568", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:52+00:00"}
+{"case_id": "label:241383", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:54+00:00"}
+{"case_id": "label:240251", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:54+00:00"}
+{"case_id": "label:231147", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:54+00:00"}
+{"case_id": "label:296732", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:54+00:00"}
+{"case_id": "label:179906", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:56+00:00"}
+{"case_id": "label:224612", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:56+00:00"}
+{"case_id": "label:283502", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:56+00:00"}
+{"case_id": "label:313373", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:56+00:00"}
+{"case_id": "label:25227", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:58+00:00"}
+{"case_id": "label:76448", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:58+00:00"}
+{"case_id": "label:75247", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:58+00:00"}
+{"case_id": "label:11217", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:58+00:00"}
+{"case_id": "label:322200", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:49:59+00:00"}
+{"case_id": "label:7957", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:00+00:00"}
+{"case_id": "label:219365", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:00+00:00"}
+{"case_id": "label:181409", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:00+00:00"}
+{"case_id": "label:265783", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:01+00:00"}
+{"case_id": "label:302883", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:01+00:00"}
+{"case_id": "label:266716", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:02+00:00"}
+{"case_id": "label:301622", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:02+00:00"}
+{"case_id": "label:212876", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:03+00:00"}
+{"case_id": "label:298178", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:03+00:00"}
+{"case_id": "label:57787", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:03+00:00"}
+{"case_id": "label:244862", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:04+00:00"}
+{"case_id": "label:70821", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:05+00:00"}
+{"case_id": "label:264560", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:05+00:00"}
+{"case_id": "label:63938", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:05+00:00"}
+{"case_id": "label:326242", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:06+00:00"}
+{"case_id": "label:301423", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:06+00:00"}
+{"case_id": "label:303792", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:07+00:00"}
+{"case_id": "label:243756", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:07+00:00"}
+{"case_id": "label:20703", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:08+00:00"}
+{"case_id": "label:231430", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:08+00:00"}
+{"case_id": "label:285388", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:09+00:00"}
+{"case_id": "label:44733", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:09+00:00"}
+{"case_id": "label:32182", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:10+00:00"}
+{"case_id": "label:70459", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:10+00:00"}
+{"case_id": "label:250160", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:11+00:00"}
+{"case_id": "label:229940", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:11+00:00"}
+{"case_id": "label:177756", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:12+00:00"}
+{"case_id": "label:329227", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:12+00:00"}
+{"case_id": "label:280035", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:13+00:00"}
+{"case_id": "label:71238", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:13+00:00"}
+{"case_id": "label:244841", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:14+00:00"}
+{"case_id": "label:70820", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:14+00:00"}
+{"case_id": "label:298953", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:15+00:00"}
+{"case_id": "label:56877", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:15+00:00"}
+{"case_id": "label:317316", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:16+00:00"}
+{"case_id": "label:277452", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:16+00:00"}
+{"case_id": "label:314719", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:17+00:00"}
+{"case_id": "label:218804", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:17+00:00"}
+{"case_id": "label:178571", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:18+00:00"}
+{"case_id": "label:65615", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:18+00:00"}
+{"case_id": "label:334371", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:18+00:00"}
+{"case_id": "label:276828", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:19+00:00"}
+{"case_id": "label:319005", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:19+00:00"}
+{"case_id": "label:269888", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:20+00:00"}
+{"case_id": "label:297710", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:20+00:00"}
+{"case_id": "label:64588", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:21+00:00"}
+{"case_id": "label:74646", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:21+00:00"}
+{"case_id": "label:51494", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:21+00:00"}
+{"case_id": "label:242872", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:22+00:00"}
+{"case_id": "label:37440", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:22+00:00"}
+{"case_id": "label:244333", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:23+00:00"}
+{"case_id": "label:258007", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:23+00:00"}
+{"case_id": "label:7328", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:24+00:00"}
+{"case_id": "label:231005", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:24+00:00"}
+{"case_id": "label:182234", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:25+00:00"}
+{"case_id": "label:32251", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:25+00:00"}
+{"case_id": "label:183195", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:26+00:00"}
+{"case_id": "label:37629", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:26+00:00"}
+{"case_id": "label:186333", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:27+00:00"}
+{"case_id": "label:51517", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:27+00:00"}
+{"case_id": "label:288327", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:28+00:00"}
+{"case_id": "label:245435", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:28+00:00"}
+{"case_id": "label:293424", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:29+00:00"}
+{"case_id": "label:310326", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:29+00:00"}
+{"case_id": "label:244734", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:30+00:00"}
+{"case_id": "label:267277", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:30+00:00"}
+{"case_id": "label:6147", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:31+00:00"}
+{"case_id": "label:315630", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:31+00:00"}
+{"case_id": "label:278085", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:32+00:00"}
+{"case_id": "label:291669", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:32+00:00"}
+{"case_id": "label:70723", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:32+00:00"}
+{"case_id": "label:331769", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:33+00:00"}
+{"case_id": "label:229335", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:33+00:00"}
+{"case_id": "label:277192", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:34+00:00"}
+{"case_id": "label:304515", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:34+00:00"}
+{"case_id": "label:182318", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:34+00:00"}
+{"case_id": "label:320547", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:35+00:00"}
+{"case_id": "label:203920", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:35+00:00"}
+{"case_id": "label:318913", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:36+00:00"}
+{"case_id": "label:70463", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:36+00:00"}
+{"case_id": "label:275116", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:37+00:00"}
+{"case_id": "label:10550", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:37+00:00"}
+{"case_id": "label:250255", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:38+00:00"}
+{"case_id": "label:273662", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:38+00:00"}
+{"case_id": "label:1251", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:39+00:00"}
+{"case_id": "label:45082", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:39+00:00"}
+{"case_id": "label:45278", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:40+00:00"}
+{"case_id": "label:7950", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:40+00:00"}
+{"case_id": "label:39105", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:41+00:00"}
+{"case_id": "label:331576", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:41+00:00"}
+{"case_id": "label:187492", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:42+00:00"}
+{"case_id": "label:291848", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:42+00:00"}
+{"case_id": "label:38834", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:43+00:00"}
+{"case_id": "label:17134", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:43+00:00"}
+{"case_id": "label:15708", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:44+00:00"}
+{"case_id": "label:36389", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:44+00:00"}
+{"case_id": "label:250917", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:45+00:00"}
+{"case_id": "label:186368", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:45+00:00"}
+{"case_id": "label:74272", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:46+00:00"}
+{"case_id": "label:218055", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:46+00:00"}
+{"case_id": "label:70795", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:46+00:00"}
+{"case_id": "label:302261", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:47+00:00"}
+{"case_id": "label:49581", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:47+00:00"}
+{"case_id": "label:300632", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:48+00:00"}
+{"case_id": "label:5745", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:48+00:00"}
+{"case_id": "label:219885", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:49+00:00"}
+{"case_id": "label:74350", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:49+00:00"}
+{"case_id": "label:258247", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:49+00:00"}
+{"case_id": "label:5591", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:50+00:00"}
+{"case_id": "label:16612", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:50+00:00"}
+{"case_id": "label:45874", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:51+00:00"}
+{"case_id": "label:243994", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:51+00:00"}
+{"case_id": "label:54210", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:52+00:00"}
+{"case_id": "label:3129", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:52+00:00"}
+{"case_id": "label:54471", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:53+00:00"}
+{"case_id": "label:223175", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:53+00:00"}
+{"case_id": "label:319412", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:54+00:00"}
+{"case_id": "label:80490", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:54+00:00"}
+{"case_id": "label:298502", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:55+00:00"}
+{"case_id": "label:324208", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:55+00:00"}
+{"case_id": "label:65493", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:56+00:00"}
+{"case_id": "label:314936", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:56+00:00"}
+{"case_id": "label:24913", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:56+00:00"}
+{"case_id": "label:291862", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:57+00:00"}
+{"case_id": "label:288247", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:58+00:00"}
+{"case_id": "label:81336", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:58+00:00"}
+{"case_id": "label:184637", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:58+00:00"}
+{"case_id": "label:265097", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:59+00:00"}
+{"case_id": "label:211763", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:50:59+00:00"}
+{"case_id": "label:71486", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:00+00:00"}
+{"case_id": "label:285002", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:00+00:00"}
+{"case_id": "label:9564", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:01+00:00"}
+{"case_id": "label:283384", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:01+00:00"}
+{"case_id": "label:34473", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:01+00:00"}
+{"case_id": "label:301307", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:02+00:00"}
+{"case_id": "label:16070", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:02+00:00"}
+{"case_id": "label:72036", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:02+00:00"}
+{"case_id": "label:37351", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:02+00:00"}
+{"case_id": "label:41687", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:02+00:00"}
+{"case_id": "label:81382", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:04+00:00"}
+{"case_id": "label:243365", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:04+00:00"}
+{"case_id": "label:228679", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:04+00:00"}
+{"case_id": "label:26134", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:04+00:00"}
+{"case_id": "label:211335", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:06+00:00"}
+{"case_id": "label:324682", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:06+00:00"}
+{"case_id": "label:67163", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:06+00:00"}
+{"case_id": "label:216851", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:06+00:00"}
+{"case_id": "label:272326", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:08+00:00"}
+{"case_id": "label:294112", "answer": "no", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:08+00:00"}
+{"case_id": "label:284250", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:08+00:00"}
+{"case_id": "label:66502", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:08+00:00"}
+{"case_id": "label:10204", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:10+00:00"}
+{"case_id": "label:56926", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:10+00:00"}
+{"case_id": "label:25302", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:11+00:00"}
+{"case_id": "label:58661", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:11+00:00"}
+{"case_id": "label:338398", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:12+00:00"}
+{"case_id": "label:250730", "answer": "yes", "attempts": 1, "prompt_sha": "acfe5e6b2115f26a", "answered_at": "2026-12-08T17:51:12+00:00"}
+{"case_id": "claim:271459:purpose:0:Adrenal", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:14+00:00"}
+{"case_id": "claim:321493:purpose:2:Biotin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:14+00:00"}
+{"case_id": "claim:258953:purpose:0:Vitamin A", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:15+00:00"}
+{"case_id": "claim:299085:purpose:0:Iron", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:15+00:00"}
+{"case_id": "claim:13073:purpose:9:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:17+00:00"}
+{"case_id": "claim:29522:purpose:4:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:17+00:00"}
+{"case_id": "claim:67643:purpose:2:Collagen", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:18+00:00"}
+{"case_id": "claim:2662:purpose:1:Proteolytic Enzymes (Proteases)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:18+00:00"}
+{"case_id": "claim:307705:purpose:3:Acetyl-L-Carnitine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:20+00:00"}
+{"case_id": "claim:19487:purpose:0:Omega-3", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:20+00:00"}
+{"case_id": "claim:44166:purpose:0:Vitamin A (unspecified)", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:20+00:00"}
+{"case_id": "claim:296139:purpose:11:Biotin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:21+00:00"}
+{"case_id": "claim:43186:purpose:0:DHA (Docosahexaenoic Acid)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:22+00:00"}
+{"case_id": "claim:334646:purpose:0:Caffeine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:22+00:00"}
+{"case_id": "claim:49536:purpose:0:Vitamin A (unspecified)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:22+00:00"}
+{"case_id": "claim:205028:purpose:1:Green Tea", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:24+00:00"}
+{"case_id": "claim:273450:purpose:0:Selenium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:25+00:00"}
+{"case_id": "claim:40852:purpose:1:Copper", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:25+00:00"}
+{"case_id": "claim:20261:purpose:0:Pantothenic Acid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:25+00:00"}
+{"case_id": "claim:58160:purpose:0:Omega-3", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:27+00:00"}
+{"case_id": "claim:298701:purpose:1:Cat's Claw", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:29+00:00"}
+{"case_id": "claim:4287:purpose:4:Leucine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:29+00:00"}
+{"case_id": "claim:229419:purpose:0:Magnesium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:30+00:00"}
+{"case_id": "claim:201441:purpose:9:Glutamine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:30+00:00"}
+{"case_id": "claim:25891:purpose:0:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:31+00:00"}
+{"case_id": "claim:261366:purpose:0:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:32+00:00"}
+{"case_id": "claim:43144:purpose:2:Holy Basil", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:33+00:00"}
+{"case_id": "claim:245854:purpose:1:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:34+00:00"}
+{"case_id": "claim:305952:purpose:0:GABA", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:35+00:00"}
+{"case_id": "claim:235315:purpose:1:Theanine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:36+00:00"}
+{"case_id": "claim:242760:purpose:1:Folate", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:36+00:00"}
+{"case_id": "claim:177828:purpose:0:Guarana ", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:36+00:00"}
+{"case_id": "claim:22897:purpose:0:Chromium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:38+00:00"}
+{"case_id": "claim:258859:purpose:1:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:38+00:00"}
+{"case_id": "claim:295607:purpose:0:Broccoli", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:39+00:00"}
+{"case_id": "claim:333192:purpose:1:Iron", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:39+00:00"}
+{"case_id": "claim:1062:purpose:13:Magnesium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:41+00:00"}
+{"case_id": "claim:9244:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:41+00:00"}
+{"case_id": "claim:37524:purpose:2:DHA (Docosahexaenoic Acid)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:42+00:00"}
+{"case_id": "claim:220414:purpose:2:Lycopene", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:42+00:00"}
+{"case_id": "claim:179038:purpose:1:Magnesium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:43+00:00"}
+{"case_id": "claim:270120:purpose:0:Grape ", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:43+00:00"}
+{"case_id": "claim:272266:purpose:0:Vitamin C (unspecified)", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:45+00:00"}
+{"case_id": "claim:31959:purpose:0:Collagen", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:45+00:00"}
+{"case_id": "claim:316387:purpose:0:lemon balm", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:46+00:00"}
+{"case_id": "claim:211820:purpose:1:Zeaxanthin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:46+00:00"}
+{"case_id": "claim:30760:purpose:0:Iron", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:48+00:00"}
+{"case_id": "claim:70255:purpose:2:Collagen", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:48+00:00"}
+{"case_id": "claim:251244:purpose:1:Iron", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:49+00:00"}
+{"case_id": "claim:79588:purpose:5:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:49+00:00"}
+{"case_id": "claim:268426:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:50+00:00"}
+{"case_id": "claim:74533:purpose:1:Magnesium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:50+00:00"}
+{"case_id": "claim:42319:purpose:7:Creatine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:52+00:00"}
+{"case_id": "claim:31533:purpose:0:Chromium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:52+00:00"}
+{"case_id": "claim:320286:purpose:4:Grape ", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:54+00:00"}
+{"case_id": "claim:248907:purpose:0:Vitamin C (Calcium Ascorbate)", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:54+00:00"}
+{"case_id": "claim:205737:purpose:1:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:56+00:00"}
+{"case_id": "claim:23644:purpose:0:Saw Palmetto", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:56+00:00"}
+{"case_id": "claim:29779:purpose:1:Resveratrol", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:56+00:00"}
+{"case_id": "claim:58007:purpose:2:Green Coffee", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:58+00:00"}
+{"case_id": "claim:37174:purpose:10:Creatine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:58+00:00"}
+{"case_id": "claim:79118:purpose:6:Zeaxanthin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:58+00:00"}
+{"case_id": "claim:256945:purpose:0:Iron", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:51:58+00:00"}
+{"case_id": "claim:17281:purpose:0:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:01+00:00"}
+{"case_id": "claim:43358:purpose:2:Yohimbine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:01+00:00"}
+{"case_id": "claim:29360:purpose:0:Thyroid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:01+00:00"}
+{"case_id": "claim:79825:purpose:1:Vitamin B12", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:04+00:00"}
+{"case_id": "claim:251073:purpose:7:Molybdenum", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:05+00:00"}
+{"case_id": "claim:79588:purpose:4:Alpha-Linolenic Acid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:05+00:00"}
+{"case_id": "claim:30790:purpose:3:Beta-Alanine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:05+00:00"}
+{"case_id": "claim:69992:purpose:3:Lutein", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:08+00:00"}
+{"case_id": "claim:336627:purpose:1:Omega-3", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:08+00:00"}
+{"case_id": "claim:288766:purpose:0:Coenzyme Q-10", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:08+00:00"}
+{"case_id": "claim:333934:purpose:2:elderberry", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:11+00:00"}
+{"case_id": "claim:220217:purpose:3:Zeaxanthin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:11+00:00"}
+{"case_id": "claim:175736:purpose:0:Cartilage", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:11+00:00"}
+{"case_id": "claim:75293:purpose:6:Folate", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:11+00:00"}
+{"case_id": "claim:233209:purpose:7:Collagen", "answer": "yes", "attempts": 3, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:14+00:00"}
+{"case_id": "claim:287465:purpose:3:Selenium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:16+00:00"}
+{"case_id": "claim:46259:purpose:6:Folate", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:16+00:00"}
+{"case_id": "claim:35057:purpose:0:Magnesium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:16+00:00"}
+{"case_id": "claim:275997:purpose:3:Selenium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:19+00:00"}
+{"case_id": "claim:74832:purpose:2:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:20+00:00"}
+{"case_id": "claim:306756:purpose:1:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:20+00:00"}
+{"case_id": "claim:82697:purpose:2:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:20+00:00"}
+{"case_id": "claim:249642:purpose:5:Thyroid", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:22+00:00"}
+{"case_id": "claim:50035:purpose:1:Lutein", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:24+00:00"}
+{"case_id": "claim:248494:purpose:17:Grape ", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:24+00:00"}
+{"case_id": "claim:262929:purpose:2:Berberine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:25+00:00"}
+{"case_id": "claim:81485:purpose:0:Colostrum", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:25+00:00"}
+{"case_id": "claim:23524:purpose:9:Magnesium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:26+00:00"}
+{"case_id": "claim:179302:purpose:1:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:27+00:00"}
+{"case_id": "claim:65366:purpose:0:EPA (Eicosapentaenoic Acid)", "answer": "yes", "attempts": 2, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:28+00:00"}
+{"case_id": "claim:38017:purpose:8:Biotin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:28+00:00"}
+{"case_id": "claim:180255:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:28+00:00"}
+{"case_id": "claim:51187:purpose:1:GABA", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:30+00:00"}
+{"case_id": "claim:183084:purpose:0:5-HTP", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:31+00:00"}
+{"case_id": "claim:65443:purpose:4:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:31+00:00"}
+{"case_id": "claim:29949:purpose:2:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:31+00:00"}
+{"case_id": "claim:303274:purpose:3:Dehydrocholic acid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:34+00:00"}
+{"case_id": "claim:331605:purpose:2:Kale", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:34+00:00"}
+{"case_id": "claim:252181:purpose:1:Panax Ginseng", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:34+00:00"}
+{"case_id": "claim:251002:purpose:0:Selenium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:35+00:00"}
+{"case_id": "claim:273820:purpose:1:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:37+00:00"}
+{"case_id": "claim:73000:purpose:1:Vitamin K", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:37+00:00"}
+{"case_id": "claim:334985:purpose:1:Curcumin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:37+00:00"}
+{"case_id": "claim:44183:purpose:2:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:39+00:00"}
+{"case_id": "claim:79458:purpose:1:Collagen", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:40+00:00"}
+{"case_id": "claim:3019:purpose:3:Thyroid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:40+00:00"}
+{"case_id": "claim:231193:purpose:1:Nutmeg", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:42+00:00"}
+{"case_id": "claim:288248:purpose:2:Resveratrol", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:42+00:00"}
+{"case_id": "claim:321494:purpose:2:Biotin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:43+00:00"}
+{"case_id": "claim:179330:purpose:15:Blueberry", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:43+00:00"}
+{"case_id": "claim:36205:purpose:0:Oleic Acid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:44+00:00"}
+{"case_id": "claim:291852:purpose:1:Omega-3", "answer": "yes", "attempts": 2, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:45+00:00"}
+{"case_id": "claim:202303:purpose:0:Rose (unspecified)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:47+00:00"}
+{"case_id": "claim:34715:purpose:9:Psyllium fiber", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:47+00:00"}
+{"case_id": "claim:79132:purpose:1:Biotin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:48+00:00"}
+{"case_id": "claim:285668:purpose:1:Lycopene", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:48+00:00"}
+{"case_id": "claim:10044:purpose:6:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:50+00:00"}
+{"case_id": "claim:256986:purpose:1:Vitamin A", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:50+00:00"}
+{"case_id": "claim:281145:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:51+00:00"}
+{"case_id": "claim:58633:purpose:0:Lignan (unspecified)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:51+00:00"}
+{"case_id": "claim:58741:purpose:0:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:53+00:00"}
+{"case_id": "claim:11133:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:53+00:00"}
+{"case_id": "claim:43959:purpose:1:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:54+00:00"}
+{"case_id": "claim:5378:purpose:0:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:54+00:00"}
+{"case_id": "claim:183699:purpose:0:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:56+00:00"}
+{"case_id": "claim:302231:purpose:0:Folate", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:56+00:00"}
+{"case_id": "claim:53466:purpose:1:Whey Protein", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:57+00:00"}
+{"case_id": "claim:14655:purpose:7:Leucine", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:57+00:00"}
+{"case_id": "claim:49538:purpose:1:Vitamin A (unspecified)", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:58+00:00"}
+{"case_id": "claim:13652:purpose:1:Liver", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:58+00:00"}
+{"case_id": "claim:257222:purpose:0:Lycopene", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:59+00:00"}
+{"case_id": "claim:183139:purpose:0:Malic Acid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:52:59+00:00"}
+{"case_id": "claim:82144:purpose:0:Zinc", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:00+00:00"}
+{"case_id": "claim:219350:purpose:2:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:00+00:00"}
+{"case_id": "claim:63539:purpose:1:Vitamin C (Calcium Ascorbate)", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:02+00:00"}
+{"case_id": "claim:79539:purpose:0:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:02+00:00"}
+{"case_id": "claim:319138:purpose:1:Methylsulfonylmethane", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:02+00:00"}
+{"case_id": "claim:310533:purpose:5:Uva Ursi", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:04+00:00"}
+{"case_id": "claim:70131:purpose:11:L-Carnitine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:05+00:00"}
+{"case_id": "claim:220695:purpose:19:Vitamin C", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:05+00:00"}
+{"case_id": "claim:82176:purpose:2:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:05+00:00"}
+{"case_id": "claim:262981:purpose:2:Berberine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:07+00:00"}
+{"case_id": "claim:69583:purpose:0:Pomegranate", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:08+00:00"}
+{"case_id": "claim:14478:purpose:5:Vitamin C", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:08+00:00"}
+{"case_id": "claim:59627:purpose:5:Cartilage", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:08+00:00"}
+{"case_id": "claim:248978:purpose:0:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:08+00:00"}
+{"case_id": "claim:66877:purpose:4:Magnesium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:11+00:00"}
+{"case_id": "claim:332442:purpose:1:Magnesium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:12+00:00"}
+{"case_id": "claim:67579:purpose:0:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:12+00:00"}
+{"case_id": "claim:22826:purpose:1:Serratiopeptidase", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:12+00:00"}
+{"case_id": "claim:35369:purpose:0:EPA (Eicosapentaenoic Acid)", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:14+00:00"}
+{"case_id": "claim:3961:purpose:0:Resveratrol", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:15+00:00"}
+{"case_id": "claim:30768:purpose:1:Alpha Lipoic Acid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:15+00:00"}
+{"case_id": "claim:75274:purpose:3:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:15+00:00"}
+{"case_id": "claim:333937:purpose:2:elderberry", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:17+00:00"}
+{"case_id": "claim:256307:purpose:5:Ginger ", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:17+00:00"}
+{"case_id": "claim:302298:purpose:3:Quercetin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:18+00:00"}
+{"case_id": "claim:29946:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:18+00:00"}
+{"case_id": "claim:181589:purpose:4:Iron", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:20+00:00"}
+{"case_id": "claim:26928:purpose:29:Manganese", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:20+00:00"}
+{"case_id": "claim:210470:purpose:0:Iron", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:21+00:00"}
+{"case_id": "claim:79963:purpose:2:Folate", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:21+00:00"}
+{"case_id": "claim:296351:purpose:1:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:23+00:00"}
+{"case_id": "claim:295459:purpose:1:Resveratrol", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:23+00:00"}
+{"case_id": "claim:4789:purpose:3:Calcium", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:24+00:00"}
+{"case_id": "claim:31528:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:24+00:00"}
+{"case_id": "claim:13906:purpose:2:Gamma Linolenic Acid", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:26+00:00"}
+{"case_id": "claim:80171:purpose:0:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:26+00:00"}
+{"case_id": "claim:49989:purpose:4:Blue-Green Algae", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:27+00:00"}
+{"case_id": "claim:5576:purpose:0:Methylsulfonylmethane", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:27+00:00"}
+{"case_id": "claim:248663:purpose:3:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:29+00:00"}
+{"case_id": "claim:230643:purpose:2:Resveratrol", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:29+00:00"}
+{"case_id": "claim:265534:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:30+00:00"}
+{"case_id": "claim:40848:purpose:2:Folate", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:30+00:00"}
+{"case_id": "claim:209692:purpose:2:Melatonin", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:32+00:00"}
+{"case_id": "claim:7695:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:32+00:00"}
+{"case_id": "claim:217503:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:33+00:00"}
+{"case_id": "claim:303629:purpose:1:Selenium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:33+00:00"}
+{"case_id": "claim:76308:purpose:1:Selenium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:35+00:00"}
+{"case_id": "claim:277886:purpose:1:Magnesium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:35+00:00"}
+{"case_id": "claim:1000:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:35+00:00"}
+{"case_id": "claim:69992:purpose:3:Vitamin C", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:37+00:00"}
+{"case_id": "claim:258953:purpose:0:Vitamin D", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:37+00:00"}
+{"case_id": "claim:70383:purpose:6:Vitamin D", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:38+00:00"}
+{"case_id": "claim:47643:purpose:1:Leucine", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:38+00:00"}
+{"case_id": "claim:295816:purpose:1:Thiamin", "answer": "yes", "attempts": 2, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:40+00:00"}
+{"case_id": "claim:257117:purpose:0:Lycopene", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:40+00:00"}
+{"case_id": "claim:275221:purpose:2:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:40+00:00"}
+{"case_id": "claim:220221:purpose:3:Green Tea", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:42+00:00"}
+{"case_id": "claim:277269:purpose:0:Vitamin C (Calcium Ascorbate)", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:43+00:00"}
+{"case_id": "claim:274045:purpose:0:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:43+00:00"}
+{"case_id": "claim:218396:purpose:3:Rutin", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:44+00:00"}
+{"case_id": "claim:265131:purpose:3:Zinc", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:44+00:00"}
+{"case_id": "claim:209006:purpose:3:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:46+00:00"}
+{"case_id": "claim:64064:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:46+00:00"}
+{"case_id": "claim:28511:purpose:0:Vitamin C", "answer": "no", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:46+00:00"}
+{"case_id": "claim:286454:purpose:0:Calcium", "answer": "yes", "attempts": 1, "prompt_sha": "b821ec8da428af93", "answered_at": "2026-12-08T17:53:46+00:00"}
