@@ -1,0 +1,1760 @@
+T1	F:brain development; P:foetus; P:breastfed infants
+T2	C:loss of bone mineral; P:post-menopausal women
+T3	C:osteoporotic bone fractures
+T4	C:destruction process of cartilage; C:osteoarthritis
+T5	F:microcirculation; C:chronic venous insufficiency
+T6	F:regularity; F:intestinal well-being
+T7	-mechanism
+T8	F:level of ScIgA on mucous membranes
+T9	C:common cold; C:influenza
+T10	F:level of ScIgA on mucous membranes
+T11	C:common cold with sore throat; C:sore throat
+T12	F:blood cholesterol
+T13	C:coronary heart disease
+T14	C:bad breath
+T15	F:defence against intestinal pathogens
+T16	F:joint health; P:physically active people
+T17	F:gut health; F:intestinal flora
+T18	F:formation of dopamine
+T19	F:blood glucose concentration
+T20	F:calcium absorption
+T21	F:adipocytes size at the abdominal level
+T22	F:blood pressure
+T23	C:falling; C:postural instability; C:muscle weakness
+T24	C:bone fractures; P:men and women 60 years of age and older
+T25	F:glycaemic response; P:women
+T26	F:DNA integrity
+T27	F:joint cartilage; F:range of motion in joints
+T28	F:body weight
+T29	F:growing phase (anagen) of the hair cycle
+T30	C:intestinal discomfort
+T31	F:blood cholesterol
+T32	C:coronary heart disease
+T33	F:visual development; P:infants up to 12 months of age
+T34	F:brain development; P:infants; P:young children
+T35	F:brain development; P:infants; P:young children
+T36	F:adenosine triphosphate (ATP) levels; C:muscle fatigue
+T37	F:joint cartilage
+T38	F:brain development; P:infants; P:young children
+T39	F:development of the eye; P:foetus; P:breastfed infants
+T40	F:intestinal transit time
+T41	F:faecal bulk
+T42	F:blood cholesterol
+T43	C:(coronary) heart disease
+T44	C:hair loss; P:non-menopausal women
+T45	F:energy metabolism
+T46	F:physical activity
+T47	F:energy-yielding metabolism
+T48	F:energy-yielding metabolism
+T49	F:production of breast milk; P:breast feeding
+T50	F:plaque acids
+T51	C:dental caries
+T52	C:tooth demineralisation
+T53	C:dental caries
+T54	F:upper respiratory tract defences; F:immune functions
+T55	C:presence of Clostridium difficile toxins in the gut; P:susceptible ageing people
+T56	C:acute diarrhoea
+T57	F:blood cholesterol
+T58	F:tooth mineralisation
+T59	F:cardio-vascular system; F:heart health; F:blood pressure
+T60	C:dehydration; C:decrease of performance
+T61	C:dental erosion
+T62	F:muscle function
+T63	F:body weight
+T64	F:caloric intake
+T65	F:hunger; F:appetite
+T66	C:dry skin condition
+T67	F:body's defence
+T68	F:platelet aggregation; F:blood flow
+T69	F:blood cholesterol
+T70	C:(coronary) heart disease
+T71	F:blood cholesterol
+T72	F:blood cholesterol
+T73	F:waist circumference
+T74	F:body fat
+T75	F:blood cholesterol
+T76	C:dental plaque
+T77	C:caries; P:children
+T78	F:growth; F:development; P:children
+T79	F:growth and development of bone; P:children
+T80	F:growth and development of bone; P:children
+T81	F:growth and development of bone; P:children
+T82	F:growth and development of bone; P:children
+T83	F:growth; P:children
+T84	F:cognitive development; P:children
+T85	F:growth and development of bone; P:children
+T86	F:blood cholesterol levels; C:cardiovascular disease
+T87	C:adhesion of harmful bacteria to the bladder wall
+T88	C:urinary tract infections
+T89	C:arterial plaques; C:heart disease; C:stroke; C:atherosclerosis
+T90	C:travellers' diarrhoea
+T91	F:blood lipid parameters; F:HDL-cholesterol
+T92	C:arterial stiffness
+T93	C:hyperglycaemic levels
+T94	C:urinary tract infection; P:women
+T95	F:immune system
+T96	F:working memory; P:children
+T97	F:intestinal flora
+T98	F:immune system; P:children
+T99	-
+T100	F:mental and cognitive development; P:children
+T101	F:Calming
+T102	F:serenity; F:development of the child
+T103	F:thinking capacity
+T104	F:concentration
+T105	F:vision
+T106	F:mental development
+T107	F:learning ability
+T108	F:central nervous system development
+T109	F:brain functions
+T110	F:concentration levels; P:children
+T111	F:central nervous system development
+T112	F:neural development of the brain and eyes
+T113	F:coordination
+T114	F:concentration
+T115	F:brain development and function
+T116	F:learning ability
+T117	F:eye development and function
+T118	F:body weight; P:childhood and adolescence
+T119	F:dental health; P:children
+T120	F:functioning of the alimentary tract; C:microflora disturbances; C:loose stools; C:intestinal disorders caused by enteric pathogens
+T121	F:general immunity; F:microbiological balance
+T122	F:alimentary system against enteric pathogens; F:natural intestinal barrier
+T123	F:natural intestinal microflora
+T124	-
+T125	F:grow
+T126	C:minor intestinal ailments; C:colic; C:constipation; C:digestive symptoms
+T127	C:hot flushes
+T128	F:body's defence
+T129	F:iron absorption
+T130	F:sense of hunger
+T131	F:breasts enhancement
+T132	F:gastro-intestinal (GI) function
+T133	F:natural defences
+T134	F:oral microflora; F:oral health
+T135	-
+T136	F:silhouette
+T137	C:gastro-intestinal discomfort
+T138	C:anxiety; P:mildly stress-sensitive adults
+T139	F:attention
+T140	C:excessive intestinal gas accumulation
+T141	F:blood cholesterol concentrations
+T142	F:post-prandial glycaemic responses
+T143	F:faecal bulk
+T144	F:homocysteine metabolism
+T145	F:energy-yielding metabolism
+T146	F:function of the nervous system
+T147	F:macronutrient metabolism
+T148	F:psychological functions
+T149	F:hair
+T150	F:skin; F:mucous membranes
+T151	F:blood coagulation
+T152	F:muscle function; F:neurotransmission
+T153	F:function of digestive enzymes
+T154	F:regulation of cell division and differentiation
+T155	F:bones; F:teeth
+T156	F:endurance performance
+T157	F:water absorption
+T158	F:blood LDL-cholesterol concentrations
+T159	F:digestion
+T160	F:homocysteine metabolism
+T161	F:lipid metabolism
+T162	F:liver function
+T163	F:blood glucose concentrations
+T164	F:connective tissues
+T165	F:energy-yielding metabolism
+T166	F:function of the nervous system
+T167	F:skin; F:hair pigmentation
+T168	F:iron transport
+T169	F:function of the immune system
+T170	-mechanism
+T171	F:physical performance
+T172	F:brain function
+T173	F:vision
+T174	F:cardiac function
+T175	F:tooth mineralisation
+T176	F:maternal tissue growth; P:pregnancy
+T177	F:amino acid synthesis
+T178	F:blood formation
+T179	F:homocysteine metabolism
+T180	F:function of the immune system
+T181	C:tiredness; C:fatigue
+T182	F:cell division
+T183	F:blood pressure
+T184	F:body weight
+T185	F:blood cholesterol concentrations
+T186	F:cognitive and neurological function
+T187	F:energy-yielding metabolism
+T188	F:skin
+T189	F:thyroid function; F:production of thyroid hormones
+T190	F:cognitive function
+T191	F:formation of red blood cells and haemoglobin
+T192	F:oxygen transport
+T193	F:breaking down lactose
+T194	F:intestinal transit time
+T195	F:lactose digestion
+T196	C:tiredness; C:fatigue
+T197	F:electrolyte balance
+T198	F:neurotransmission; F:muscle contraction
+T199	F:protein synthesis
+T200	F:psychological functions
+T201	F:bones
+T202	F:teeth
+T203	F:formation of connective tissue
+T204	F:metabolism of fatty acids
+T205	F:body weight
+T206	F:body weight
+T207	F:non-haem iron absorption
+T208	C:jet lag
+T209	F:sleep onset latency
+T210	F:amino acid metabolism
+T211	F:blood LDL-cholesterol concentrations
+T212	-mechanism
+T213	F:mental performance
+T214	F:synthesis and metabolism of steroid hormones, vitamin D and some neurotransmitters
+T215	F:post-prandial glycaemic responses
+T216	F:function of cell membranes
+T217	F:bone; F:teeth
+T218	F:Muscular and neurological function
+T219	F:Blood pressure
+T220	F:muscle mass
+T221	F:bones
+T222	F:functon of the nervous system
+T223	F:red blood cells
+T224	F:vision
+T225	F:metabolism of iron
+T226	F:bowel function
+T227	F:spermatogenesis
+T228	F:nails
+T229	F:function of the immune system
+T230	F:thyroid function
+T231	F:tooth mineralisation; C:tooth demineralisation
+T232	F:plaque acid neutralisation
+T233	C:oral dryness
+T234	F:cardiac function
+T235	F:metabolism of iron
+T236	F:cell differentiation
+T237	F:neurological and psychological function
+T238	F:red blood cell formation
+T239	F:cysteine synthesis
+T240	F:protein and glycogen metabolism
+T241	F:hormonal activity
+T242	F:function of the immune system; P:during and after extreme physical exercise
+T243	F:collagen formation
+T244	F:regeneration of the reduced form of vitamin E
+T245	F:non-haem iron absorption
+T246	F:absorption and utilisation of calcium and phosphorus; F:blood calcium concentrations
+T247	F:bones; F:teeth
+T248	F:muscle function
+T249	F:function of immune system; F:inflammation response
+T250	F:endothelium-dependent vasodilation
+T251	F:physical and cognitive functions
+T252	F:thermoregulation
+T253	F:faecal bulk
+T254	F:DNA synthesis; F:cell division
+T255	F:acid-base metabolism
+T256	F:carbohydrate metabolism
+T257	F:fertility; F:reproduction
+T258	F:serum testosterone concentrations
+T259	F:vitamin A metabolism
+T260	F:protein synthesis
+T261	F:skin
+T262	F:vision
+T263	C:diarrhoea; C:vomiting
+T264	F:dental health
+T265	F:development of teeth
+T266	F:dental health
+T267	F:Mental energy
+T268	F:attention
+T269	F:mood
+T270	F:natural defence
+T271	F:natural defence
+T272	F:immune system
+T273	-
+T274	F:bowel regularity; F:intestinal flora
+T275	F:gut flora
+T276	F:gut flora
+T277	F:gut flora
+T278	F:gut flora; P:during antibiotic treatment
+T279	F:gut flora; P:during temporary disturbances eg. stress and antibiotic treatment
+T280	F:immunological responses
+T281	-mechanism
+T282	F:immune function; F:immune system
+T283	F:blood concentrations of triglycerides
+T284	F:bowel function
+T285	C:gastro-intestinal discomfort
+T286	F:short chain fatty acid (SCFA) production; F:pH in the gastro-intestinal tract
+T287	F:blood glucose concentrations
+T288	F:post-prandial glycaemic response
+T289	F:faecal nitrogen content; F:blood urea levels
+T290	C:potentially pathogenic gastro-intestinal microorganisms
+T291	F:cognitive function
+T292	C:tooth erosion
+T293	F:teeth
+T294	C:loss of dental enamel
+T295	C:bloating
+T296	F:muscle function
+T297	F:digestion of macronutrients
+T298	F:LDL cholesterol
+T299	F:cardiovascular health
+T300	F:satiety
+T301	F:fuller for longer
+T302	F:Resistance to mental stress
+T303	F:vitality; F:development; P:while aging
+T304	-mechanism
+T305	F:gene transcription
+T306	F:insulin sensitivity
+T307	F:nerve system
+T308	F:body weight
+T309	F:beta-oxidation of fatty acids
+T310	F:repair and recovery of muscle tissue; P:following strenuous exercise
+T311	F:muscle maintenance and recovery; P:following exercise
+T312	F:bowel function
+T313	F:endurance performance; P:after strenuous exercise
+T314	F:body weight
+T315	F:Vascular and vein health
+T316	C:gastro-intestinal discomfort
+T317	F:joints
+T318	F:blood fat levels
+T319	F:blood sugar levels
+T320	F:eye health; P:older people
+T321	F:stomach health
+T322	F:cardiovascular system
+T323	-mechanism
+T324	-mechanism
+T325	F:cardiac function
+T326	F:Kidneys health; F:urinary health; F:bladder health; F:health of lower urinary tract; F:blood health; F:elimination; F:excretory function of the kidney
+T327	F:invigoration of the body
+T328	F:renal water elimination
+T329	F:endothelium-dependent vasodilation
+T330	F:biotransformation of xenobiotic substances
+T331	F:Bowel motor function
+T332	F:Skin health
+T333	F:natural killer cell activity
+T334	-foreign
+T335	-foreign
+T336	-foreign
+T337	-foreign
+T338	F:Function of the intestinal tract
+T339	-foreign
+T340	F:Immune system functions
+T341	F:red blood cell formation
+T342	F:blood pressure
+T343	F:Gut health
+T344	F:diuretic function
+T345	C:irritation in the upper respiratory tract
+T346	F:joints; F:tendons; F:connective tissue
+T347	F:Immune system
+T348	F:blood cholesterol concentrations; F:plasma concentrations of C-reactive protein
+T349	F:visual acuity
+T350	F:skin
+T351	F:joints
+T352	F:blood glucose levels
+T353	F:skin
+T354	-
+T355	-
+T356	F:good bacteria in the gut
+T357	F:natural resistance; F:defence
+T358	F:natural defence
+T359	F:immune system
+T360	F:specific and non specific immune system
+T361	-
+T362	F:intestinal health
+T363	F:digestive system
+T364	F:gastrointestinal tract comfort
+T365	F:intestinal environment and functionality
+T366	F:balance of microflora
+T367	-
+T368	F:heart
+T369	F:heart
+T370	-
+T371	F:intestinal health
+T372	F:intestinal health
+T373	F:intestinal function
+T374	F:gastrointestinal flora
+T375	F:digestive health
+T376	F:bowel movement
+T377	F:satiety; F:energy intake
+T378	F:body weight
+T379	F:blood glucose concentrations
+T380	-mechanism
+T381	-mechanism
+T382	-
+T383	-mechanism
+T384	F:Cardiovascular health
+T385	F:time to exhaustion
+T386	F:physical performance
+T387	F:Intestinal flora
+T388	F:prostate size; F:urination
+T389	C:potentially pathogenic gastro-intestinal microorganisms
+T390	F:numbers of gastro-intestinal microorganisms
+T391	F:physiological immune responses of the skin in relation to UV-radiation
+T392	F:muscle carnosine stores
+T393	F:lipids in the skin
+T394	F:Immune function; F:immune system
+T395	F:serum IgA secretion
+T396	-mechanism
+T397	F:body shape; F:silhouette
+T398	F:weight management
+T399	F:weight
+T400	F:Digestive function
+T401	F:blood LDL-cholesterol concentrations
+T402	C:inflammatory bowel conditions
+T403	F:Natural immune function
+T404	F:wellbeing of the intestine
+T405	F:intestinal bacterial flora
+T406	F:intestinal microflora
+T407	F:metabolic activity of intestinal microflora
+T408	-
+T409	F:intestinal homeostasis
+T410	F:wellbeing of the intestine
+T411	-
+T412	F:intestinal comfort
+T413	F:digestive flora
+T414	C:intestinal disturbances
+T415	C:potentially pathogenic intestinal microorganisms
+T416	F:natural defences
+T417	F:immune system
+T418	F:resistance of organism
+T419	F:balance of intestinal flora
+T420	F:intestinal comfort
+T421	F:digestive health
+T422	F:Immune defence against pathogens
+T423	F:microflora; P:elderly
+T424	F:microflora
+T425	F:digestive system
+T426	F:digestive system
+T427	F:gut flora
+T428	F:natural defences
+T429	F:natural defense
+T430	F:immune system
+T431	C:slow transit
+T432	F:gastrointestinal flora
+T433	F:gut flora
+T434	F:intestinal comfort
+T435	F:gut microflora
+T436	F:natural defence
+T437	F:digestive system
+T438	-
+T439	F:natural defences
+T440	F:natural defenses
+T441	F:intestinal homeostasis; P:children
+T442	C:gastro-intestinal discomfort
+T443	C:gastro-intestinal discomfort; P:children
+T444	-
+T445	F:intestinal flora
+T446	F:digestive health
+T447	F:natural defences
+T448	F:intestinal microflora; F:intestinal health; F:intestinal function; F:gastrointestinal flora
+T449	F:intestinal flora
+T450	F:gut flora
+T451	F:natural immune response
+T452	F:immune system
+T453	F:digestion; F:metabolism; F:well-being
+T454	F:digestion; F:general well-being
+T455	F:eyes; F:adaptation to the dark; C:eye tiredness
+T456	F:venous circulation
+T457	F:microcirculation resistance; F:venous vessels
+T458	F:immune system
+T459	F:venous circulation
+T460	F:bone
+T461	F:teeth
+T462	F:energy; F:vitality
+T463	F:urinary tract
+T464	F:barrier function of the skin
+T465	F:bone
+T466	F:joints
+T467	C:prostate cancer
+T468	F:thyroid function
+T469	F:recovery; P:after intense exercise
+T470	F:immune system; P:athletes
+T471	F:muscle growth
+T472	F:exercise performance
+T473	F:natural defense system; P:healthy persons
+T474	F:immune defence against pathogens
+T475	C:muscle fatigue; P:after exercise
+T476	F:cognitive function; P:after exercise
+T477	F:immune system
+T478	F:perceived exertion; P:during exercise
+T479	F:muscle power; P:following exercise at high altitude
+T480	F:immune system
+T481	-mechanism
+T482	F:cell health & function
+T483	-mechanism
+T484	-mechanism
+T485	-mechanism
+T486	F:Nervous system function
+T487	-mechanism
+T488	F:gastric acid
+T489	F:lean body mass
+T490	F:mental performance; F:reaction time; F:alertness; F:focus; F:memory
+T491	F:Energises
+T492	F:energy
+T493	F:mental energy
+T494	F:alertness
+T495	F:fat oxidation; F:body fat mass
+T496	F:physical performance
+T497	F:energy expenditure; F:body weight
+T498	F:endurance performance
+T499	F:cell membrane permeability
+T500	F:acid-base balance
+T501	F:energy
+T502	F:Re-energises; P:during and post exercise bouts
+T503	F:muscle glycogen; F:protein synthesis; F:muscle recovery
+T504	F:rebuild muscles; P:after exercise
+T505	F:muscle recover
+T506	F:muscle glycogen; F:muscle protein
+T507	F:rated perceived exertion; P:during exercise
+T508	F:glycogen stores
+T509	F:endurance performance
+T510	F:pre-exercise glycogen stores
+T511	F:blood glucose; P:during exercise
+T512	F:exercise performance
+T513	F:Endurance capacity; F:time to exhaustion; C:fatigue
+T514	F:endurance
+T515	F:endurance time; F:work output
+T516	F:muscle glycogen replacement
+T517	F:muscle glycogen levels
+T518	F:glycogen resynthesis
+T519	F:glycogen stores
+T520	F:muscle glycogen synthesis
+T521	F:recovery; F:performance; F:endurance capacity; C:fatigue
+T522	F:muscle glycogen resynthesis rate; F:speed of recovery
+T523	F:muscle glycogen resynthesis rate; F:speed of recovery
+T524	F:energetic arousal; F:task persistence; F:performance
+T525	C:athletic fatigue
+T526	F:alertness; F:mood
+T527	F:perception of effort; P:during exercise
+T528	C:fatigue; F:perceived effort; P:during prolonged exercise
+T529	F:energy; P:during intense exercise
+T530	F:exercise performance
+T531	F:Endurance capacity; F:time to exhaustion; C:fatigue
+T532	C:fatigue; F:endurance
+T533	F:endurance time; F:work output
+T534	F:Glycogen Sparing
+T535	F:blood sugar level; F:blood lipid level; F:body mass
+T536	F:exercise performance
+T537	F:energy
+T538	F:liver and muscle glycogen stores; P:after exercise
+T539	-
+T540	F:blood glucose response
+T541	-foreign
+T542	F:blood sugar response
+T543	F:blood glucose control
+T544	F:blood glucose levels
+T545	F:body weight regulation
+T546	F:weight control
+T547	F:blood glucose and insulin response
+T548	F:blood sugar levels
+T549	F:cholesterol levels
+T550	F:blood sugar levels
+T551	F:feel fuller for longer
+T552	F:weight
+T553	F:cholesterol levels
+T554	F:blood sugar levels
+T555	F:fuller for longer
+T556	F:blood glucose control
+T557	F:blood glucose levels
+T558	F:blood glucose and insulin response
+T559	F:blood sugar levels
+T560	-mechanism
+T561	-mechanism
+T562	-mechanism
+T563	-mechanism
+T564	-mechanism
+T565	F:skeletal muscle tissue repair
+T566	F:endurance capacity
+T567	F:L-carnitine concentrations; F:free fatty acids in blood; P:during pregnancy
+T568	F:skin
+T569	C:burning
+T570	F:skin’s sun tolerance
+T571	-mechanism
+T572	-mechanism
+T573	F:visual adaptation to the dark
+T574	F:numbers of gastro-intestinal microorganisms
+T575	F:body weight
+T576	F:intestinal transit time
+T577	F:blood cholesterol
+T578	F:cognitive function
+T579	F:neurological function
+T580	F:microbial balance in the body organs and tissues
+T581	F:microbial balance in the body organs and tissues
+T582	-mechanism
+T583	F:endurance capacity; F:endurance performance
+T584	F:body weight
+T585	-foreign
+T586	-foreign
+T587	-foreign
+T588	F:gastrointestinal/bowel/gut health
+T589	F:gastrointestinal well-being
+T590	C:gastrointestinal discomfort
+T591	F:hair growth
+T592	F:growth of healthy hair & nails
+T593	F:metabolism of the hair roots
+T594	F:immune defences; F:production of protective antibodies in response to vaccination
+T595	F:cholesterol metabolism
+T596	F:glucose metabolism
+T597	F:blood HDL-cholesterol concentrations
+T598	C:premenstrual syndrome
+T599	F:Physical performance
+T600	C:Overtraining
+T601	F:urinary system
+T602	F:urinary tract
+T603	F:urinary tract
+T604	F:urinary system
+T605	F:Defence against bacterial pathogens in the lower urinary tract
+T606	F:attention
+T607	F:memory
+T608	F:muscle creatine stores
+T609	F:blood glucose concentrations
+T610	F:weight loss
+T611	F:weight loss
+T612	F:weight maintenance
+T613	C:gastrointestinal conditions; P:during antibiotic treatment
+T614	F:total cholesterol and LDL cholesterol levels in blood
+T615	F:heart health
+T616	F:immune system
+T617	F:blood sugar levels
+T618	-
+T619	F:glycemic response
+T620	F:blood insulin/glucose level
+T621	F:blood insulin/ glucose level
+T622	F:glycemic index of a meal
+T623	F:blood glucose and blood insulin level
+T624	-
+T625	F:fat absorption
+T626	F:feel full for longer; F:body weight
+T627	F:blood glucose level
+T628	F:glucose level
+T629	F:glucose level
+T630	F:glucose level
+T631	F:bowel/colonic function
+T632	F:bowel regularity
+T633	F:digestive system/function
+T634	F:collagen formation
+T635	F:elasticity and strength of the venous walls
+T636	-mechanism
+T637	F:spermatozoa motility
+T638	F:hair growth
+T639	F:endurance capacity
+T640	F:performance; P:during intense and repeated anaerobic exercise bouts
+T641	F:mood
+T642	C:inflammation
+T643	F:blood concentrations of triglycerides
+T644	F:hair; F:nails
+T645	F:appetite; F:energy intake; P:after unintentional weight loss
+T646	F:calming
+T647	F:attention
+T648	C:stress-induced headache
+T649	-mechanism
+T650	-
+T651	-mechanism
+T652	F:neurological function
+T653	F:lipometabolism
+T654	F:blood lipids; F:lipid profile; F:vascular system
+T655	-
+T656	-
+T657	-foreign
+T658	-
+T659	F:body weight
+T660	-
+T661	-
+T662	-foreign
+T663	-foreign
+T664	-foreign
+T665	F:body weight; F:figure
+T666	F:figure
+T667	F:absorption of fat-soluble vitamins
+T668	F:function of the cell membrane
+T669	F:microflora of the gastrointestinal tract
+T670	F:natural defence; F:immune system
+T671	F:stomach health
+T672	F:gut bacteria population; F:metabolism
+T673	F:metabolism
+T674	F:blood concentrations of triglycerides
+T675	F:digestion
+T676	F:LDL-cholesterol concentrations
+T677	F:skin
+T678	-mechanism
+T679	F:function of blood vessels
+T680	F:body weight
+T681	-
+T682	F:body weight
+T683	F:short chain fatty acid (SCFA) production; F:pH in the gastro-intestinal tract
+T684	F:calcium and/or magnesium absorption; F:magnesium and/or calcium retention
+T685	F:mental health
+T686	F:heart health
+T687	F:body weight
+T688	F:blood glucose level
+T689	F:blood glucose level
+T690	F:body weight
+T691	F:heart health
+T692	F:heart; F:cardiovascular health
+T693	F:Weight maintenance
+T694	C:menstrual discomfort
+T695	F:Function of the cell membrane
+T696	C:inflammation
+T697	F:bone
+T698	F:peripheral blood flow
+T699	F:Physical well-being
+T700	F:menopause; C:hot flushes; C:sweating; C:restlessness; C:irritability; F:quality of life; P:menopausal women
+T701	-foreign
+T702	-foreign
+T703	-foreign
+T704	-foreign
+T705	F:protein metabolism
+T706	F:working memory
+T707	F:neurological function
+T708	F:restoration of muscle glycogen stores; P:after strenuous exercise
+T709	F:immunological responses
+T710	F:immune health
+T711	F:gut permeability
+T712	F:gut protein synthesis
+T713	F:digestion
+T714	F:digestive comfort
+T715	F:function of the gastro-intestinal tract
+T716	C:gastro-intestinal discomfort
+T717	F:digestive transit
+T718	F:digestion
+T719	F:digestive well-being
+T720	F:joints; F:bone; F:muscles
+T721	F:satiety
+T722	F:short chain fatty acid (SCFA) production; F:pH in the gastro-intestinal tract
+T723	F:muscle strength
+T724	C:muscle tissue damage; P:during exercise
+T725	F:vigour; F:activity
+T726	C:tiredness
+T727	F:concentration
+T728	F:performance
+T729	F:Absorption of nutrients
+T730	F:digestive system
+T731	F:microbial balance in the body organs and tissues
+T732	F:heart functioning; F:level of blood lipids
+T733	F:Reminalizing of the organism
+T734	F:natural defences
+T735	-mechanism
+T736	-mechanism
+T737	F:digestion
+T738	F:natural defences
+T739	F:digestion
+T740	-mechanism
+T741	-mechanism
+T742	F:health
+T743	F:memory; F:ability to learn
+T744	F:menopause
+T745	F:throat
+T746	C:psychological stress
+T747	F:Hormonal balance
+T748	F:apoptosis of damaged cells
+T749	F:gut bacteria; F:microflora
+T750	-
+T751	-
+T752	F:digestive health
+T753	F:gastrointestinal /bowel/gut/colonic health
+T754	-
+T755	F:growth of Bifidobacteria in the colon
+T756	F:intestinal flora
+T757	F:gut bacteria
+T758	F:digestive health
+T759	F:bowel regularity
+T760	F:digestive/ bowel function
+T761	-
+T762	F:cholesterol level
+T763	F:blood cholesterol level
+T764	F:cholesterol level
+T765	F:blood cholesterol level
+T766	F:growth of Bifidobacteria in the colon
+T767	F:intestinal flora
+T768	F:gut bacteria
+T769	F:bowel function
+T770	F:intestinal flora
+T771	F:intestinal flora; F:body’s defence system
+T772	F:natural defence
+T773	F:calcium absorption
+T774	F:feel fuller for longer
+T775	F:hunger feeling
+T776	F:feel satisfied
+T777	F:calcium absorption
+T778	F:intestinal conditions
+T779	F:intestinal health
+T780	F:hair
+T781	F:nails
+T782	F:activity of heart, liver and muscles
+T783	F:number of gastro-intestinal microorganisms
+T784	F:frequency of daily bowel movements
+T785	F:cognitive function
+T786	F:bone
+T787	F:sleep
+T788	F:muscle function
+T789	F:erectile function
+T790	F:spermatogenesis
+T791	F:Physical performance and condition
+T792	F:spermatogenesis
+T793	F:energy metabolism
+T794	F:skin
+T795	F:cardiac function
+T796	F:muscle power
+T797	F:integrity of the intestinal lining; F:intestinal permeability
+T798	F:defence against pathogenic gastro-intestinal microorganisms
+T799	C:menstrual discomfort
+T800	F:sleep
+T801	C:mental and emotional stress; F:memory
+T802	F:intestinal activity
+T803	C:loose stools
+T804	C:loose stools; P:in connection with use of antibiotics
+T805	F:balance of good bacteria; F:health; F:digestion; F:immunity; P:patients taking antibiotics
+T806	F:intestinal microflora; P:during and after antibiotic therapy
+T807	-foreign
+T808	-
+T809	F:natural defenses; P:children
+T810	F:resistance to cold & flu
+T811	F:resistance to cold & flu; P:children
+T812	F:immune system; P:during the pollen season
+T813	F:intestinal environment and functionality
+T814	F:digestive system
+T815	F:digestive function
+T816	F:balance of healthy microflora
+T817	F:natural defences
+T818	F:immune system
+T819	F:dominance of friendly bacteria; P:elderly
+T820	F:natural defenses; P:elderly
+T821	F:vaginal microflora; C:urogenital disorders; F:epithelial immunity; F:vaginal natural ecosystem
+T822	F:vaginal microflora
+T823	F:vaginal health
+T824	F:intestinal microflora; F:intestinal health; F:intestinal function; F:gastrointestinal flora; C:antibiotic resistant bacteria in the gut flora
+T825	F:Defence against vaginal pathogens
+T826	F:(intestinal) comfort
+T827	F:intestinal well-being
+T828	F:vaginal microflora
+T829	C:urogenital disorders
+T830	F:natural immune response
+T831	F:immune defences
+T832	F:natural defences
+T833	F:body defences
+T834	F:intestinal microflora
+T835	F:intestinal microflora
+T836	-
+T837	F:natural bacterial flora of the digestive tract
+T838	F:functioning of digestive tract
+T839	F:intestinal function
+T840	F:functioning of immune system
+T841	F:gut activity
+T842	F:Gut-friendly
+T843	F:gut activity
+T844	F:gut activity
+T845	F:stomach and gut well-being
+T846	F:gut well-being
+T847	F:gut’s bacteria balance
+T848	F:gut’s bacteria population
+T849	-
+T850	F:immune system; F:natural defenses; F:barrier effect before potentially pathogenic microorganisms; F:intestinal microflora; F:intestinal natural flora
+T851	F:digestive health
+T852	F:gut health; F:number of beneficial bacteria in the gut
+T853	F:beneficial microflora
+T854	F:intestinal microflora
+T855	F:intestinal flora
+T856	F:gastro-intestinal micro flora
+T857	F:oropharyngeal cavity from harmful microrganisms
+T858	F:vaginal microflora
+T859	F:defensive response against harmful microrganisms
+T860	-
+T861	F:vaginal flora
+T862	F:intestinal flora
+T863	-foreign
+T864	F:intestinal microflora; F:beneficial microflora; P:elderly
+T865	F:lactose digestion; P:people with lactose malabsorption
+T866	F:body’s immune response
+T867	F:immune balance
+T868	F:immune system
+T869	F:balance of beneficial bacteria
+T870	F:balance of the intestinal flora
+T871	F:gut; F:gut digestion
+T872	F:intestinal environment
+T873	F:upper respiratory tract defence against pathogens; F:immune defences
+T874	C:harmful yeasts
+T875	F:natural barrier effect of the intestinal wall
+T876	F:natural barrier effect of the intestinal
+T877	F:gut flora
+T878	F:intestinal flora
+T879	F:digestive system; F:gut flora
+T880	F:natural defence; F:immune system
+T881	F:intestinal transit
+T882	F:oropharyngeal cavity from harmful microrganisms
+T883	F:defensive response against harmful microrganisms
+T884	F:gut flora
+T885	F:intestinal flora
+T886	F:intestinal tract against harmful intestinal bacteria
+T887	F:intestinal flora
+T888	F:digestive health
+T889	F:intestinal comfort
+T890	F:balance of healthy microflora
+T891	F:natural defences; F:immune system
+T892	F:skin health
+T893	F:gut flora
+T894	F:intestinal microflora
+T895	F:digestive system
+T896	F:natural (immune) defences
+T897	F:gut flora
+T898	F:gut flora; F:metabolism
+T899	F:immune defence against pathogenic gastro-intestinal microorganisms
+T900	F:intestinal transit time
+T901	C:gastro-intestinal discomfort
+T902	F:skin barrier function
+T903	F:reactivity of skin
+T904	F:sensitivity of skin
+T905	F:skin health
+T906	F:intestinal flora
+T907	F:digestive system
+T908	F:digestive comfort
+T909	C:bloating
+T910	F:natural defences
+T911	F:immune system
+T912	F:immune defences
+T913	F:natural defence
+T914	-
+T915	F:balance of the intestinal flora; F:body's defence system
+T916	F:intestinal microflora
+T917	F:bowel function
+T918	F:bowel function
+T919	F:bowel movements/function
+T920	C:gastro-intestinal discomfort
+T921	F:natural defence
+T922	F:immune system
+T923	-
+T924	-
+T925	F:intestinal homeostasis
+T926	F:intestinal homeostasis; C:diarrhoea
+T927	F:intestinal motility function
+T928	F:intestinal homeostasis; F:composition of microflora; P:after treatment with antibiotics
+T929	-
+T930	F:development of the immune system; P:from birth
+T931	F:microflora balance; P:from birth
+T932	-
+T933	F:development of the immune system
+T934	-
+T935	F:bacterial flora in the intestine
+T936	F:bacterial flora in the intestine
+T937	F:natural defences
+T938	F:immune system
+T939	C:flatulence; C:bloating
+T940	F:Immune system
+T941	C:potentially pathogenic intestinal microorganisms
+T942	F:insulin sensitivity
+T943	F:natural / body defence
+T944	F:bacterial flora in the urogenital area
+T945	F:bacterial flora in the intestine and urogenital area
+T946	-
+T947	F:intestinal motility function
+T948	F:composition of microflora; P:after treatment with antibiotics
+T949	F:metabolic activity of intestinal microflora
+T950	F:intestinal motility function; P:children
+T951	C:flatulence
+T952	F:composition of microflora
+T953	C:flatulence; C:abdominal bloating
+T954	F:intestinal transit; P:elderly
+T955	-
+T956	F:natural defences
+T957	F:natural defences; P:children
+T958	F:natural defences
+T959	F:natural defences; P:children
+T960	F:intestinal wellbeing
+T961	-
+T962	F:natural defence
+T963	F:gut microflora
+T964	F:natural defences
+T965	F:oral flora
+T966	F:mouth and tooth health
+T967	F:gastrointestinal health
+T968	F:defence against vaginal pathogens
+T969	F:intestinal flora
+T970	F:intestinal flora
+T971	C:mutans streptococci in the oral cavity
+T972	F:intestinal microbiota; P:subjects receiving antibiotic treatment
+T973	C:diarrhoea
+T974	C:diarrhoea; P:children
+T975	-
+T976	C:infections
+T977	-
+T978	F:intestinal environment and functionality
+T979	F:defence mechanism; F:immunity
+T980	F:natural defence mechanism; F:immunity
+T981	F:natural immunity
+T982	-
+T983	F:balance in the gut flora
+T984	F:bacterial flora in the intestine; F:intestinal flora
+T985	-
+T986	C:acne
+T987	F:calcium absorption; F:calcium retention
+T988	F:Function of the cell membrane
+T989	F:neurological function
+T990	F:fat metabolism
+T991	C:menopausal discomfort
+T992	F:function of the immune system
+T993	F:HDL-cholesterol concentrations
+T994	F:Maternal health; P:pregnancy; P:nursing
+T995	F:vision
+T996	F:cardiac function
+T997	F:protein synthesis
+T998	F:calcium absorption; F:calcium retention
+T999	F:appetite; F:energy intake
+T1000	F:Immune defence against herpes virus
+T1001	F:immune system function
+T1002	F:cysteine synthesis
+T1003	F:blood pressure; P:during pregnancy
+T1004	F:Hormonal health
+T1005	F:gastric acid levels
+T1006	F:glycemic control; F:blood sugar level
+T1007	-
+T1008	F:heart health
+T1009	F:sleep onset latency; F:sleep quality
+T1010	F:skin
+T1011	F:immune system
+T1012	F:function of the heart and blood vessels
+T1013	F:formation of collagen and connective tissue
+T1014	F:absorption of alcohol
+T1015	F:bowel regularity
+T1016	F:resistance to cedar pollen allergens
+T1017	F:glutathione formation
+T1018	F:heart
+T1019	F:immune system
+T1020	-
+T1021	F:bone mineral density
+T1022	C:inflammatory
+T1023	F:body detoxification
+T1024	F:colonic health; F:colon; F:detox the body
+T1025	-
+T1026	F:elimination of heavy metals
+T1027	F:gums
+T1028	F:stomach
+T1029	F:anti-ageing; F:urinary tract; F:vision health
+T1030	-mechanism
+T1031	F:heart
+T1032	-mechanism
+T1033	-mechanism
+T1034	-mechanism
+T1035	-mechanism
+T1036	F:provitamin A levels; P:during pregnancy and lactation
+T1037	F:defence against Helicobacter pylori
+T1038	F:blood pressure
+T1039	F:heart health
+T1040	F:weigh
+T1041	-foreign
+T1042	F:digestive function
+T1043	C:Anti-inflammatory
+T1044	F:bone mineral density
+T1045	F:bone strength
+T1046	F:Calcium absorption
+T1047	F:Immunomodulating
+T1048	C:Anti-inflammatory
+T1049	F:Women’s health
+T1050	-
+T1051	F:Skin and digestive tract epithelial cells maintenance
+T1052	F:intestinal flora
+T1053	F:intestinal flora
+T1054	-
+T1055	-
+T1056	F:regulation of the urea cycle
+T1057	F:blood concentrations of triglycerides
+T1058	F:natural defences
+T1059	F:immune response
+T1060	F:immune systems
+T1061	F:natural defences
+T1062	F:immune system
+T1063	F:natural resistance
+T1064	F:natural immunological defences
+T1065	F:natural defences; F:functioning of the immune system
+T1066	F:blood fluidity
+T1067	F:liver function; F:digestion; F:body purification
+T1068	F:physiological resistance of the organism
+T1069	F:upper respiratory tract health
+T1070	F:resistance of the organism
+T1071	F:natural defence mechanism
+T1072	C:temporary croakiness
+T1073	F:respiration
+T1074	F:respiratory comfort
+T1075	F:throat and chest (airways)
+T1076	F:immune system; F:body’s defence
+T1077	F:adrenal function
+T1078	C:cellulitis
+T1079	F:Satiety
+T1080	F:elastic properties of the arteries
+T1081	F:alertness
+T1082	F:cognitive functions; P:young people
+T1083	F:cognitive functions; P:with aging
+T1084	F:memory; F:brain performance; P:aging adults
+T1085	F:intestinal absorption of glutamine
+T1086	F:neuromuscular function
+T1087	F:memory; P:elderly
+T1088	F:cognitive performance; P:elderly
+T1089	F:memory; F:cognitive performance; P:elderly
+T1090	-
+T1091	F:brain functions
+T1092	F:brain function
+T1093	F:brain function
+T1094	F:cognitive performance; P:elderly
+T1095	F:nerve function
+T1096	F:resistance against stress
+T1097	F:concentration; F:mental performance; P:in cases of stress
+T1098	F:concentration; F:mental performance; P:in cases of stress
+T1099	F:memory; F:learning capacity; F:attention; F:function of the nervous system
+T1100	C:muscle fatigue; P:during exercise
+T1101	F:short chain fatty acid (SCFA) production; F:pH in the gastro-intestinal tract
+T1102	-mechanism
+T1103	-mechanism
+T1104	-mechanism
+T1105	-mechanism
+T1106	-mechanism
+T1107	-mechanism
+T1108	F:vascular functions; F:cardiovascular system
+T1109	-mechanism
+T1110	-mechanism
+T1111	-mechanism
+T1112	-mechanism
+T1113	-
+T1114	-mechanism
+T1115	-mechanism
+T1116	-mechanism
+T1117	-mechanism
+T1118	-mechanism
+T1119	-mechanism
+T1120	-mechanism
+T1121	F:body functions; F:immune system
+T1122	F:erectile function
+T1123	-
+T1124	F:intestinal flora
+T1125	F:gut flora
+T1126	F:intestinal health
+T1127	F:intestinal immune response
+T1128	F:intestinal microbiota; P:during and after antibiotic use
+T1129	F:beneficial bacteria in the intestine
+T1130	F:sIgA levels
+T1131	F:immune system
+T1132	F:general wellbeing; C:constipated
+T1133	F:intestinal gut barrier
+T1134	F:bowel movements
+T1135	F:absorption of lactose
+T1136	F:balance of the intestinal microbiota
+T1137	F:oral ecology
+T1138	F:immune system
+T1139	F:stress-induced immune responses
+T1140	F:level of lactobacilli and bifidobacteria in the intestine
+T1141	F:digestion; F:immunity; P:infants; P:children
+T1142	F:levels of the appropriate types of beneficial bacteria; F:child health; P:Pregnant and breastfeeding women
+T1143	-
+T1144	F:digestive health; F:immunity
+T1145	F:immunity; F:resistance to infection
+T1146	F:natural defences
+T1147	-
+T1148	F:bowel health, comfort and function
+T1149	F:digestion; F:intestinal transit; C:bloating
+T1150	F:flat stomach
+T1151	-
+T1152	F:digestive health; F:immunity; P:when eating and drinking abroad
+T1153	C:digestive upsets; P:when travelling abroad
+T1154	F:integrity of the body
+T1155	F:microbial balance in the body organs and tissues
+T1156	F:throat and mouth
+T1157	F:stomach and gut
+T1158	F:oral health
+T1159	F:teeth and gums
+T1160	F:blood sugar levels; F:postprandial blood sugar; F:sugar peaks after a meal; F:blood glucose control; F:plasma glucose levels; F:post-prandial glucose rise
+T1161	F:Blood flow; F:vascular function
+T1162	F:postprandial blood glucose level
+T1163	F:blood glucose level
+T1164	F:Cardiovascular system
+T1165	F:Mental state and performance
+T1166	F:Liver; F:kidneys
+T1167	F:body defences against external agents
+T1168	F:blood HDL-cholesterol concentrations
+T1169	C:carbohydrate metabolic disorders
+T1170	-foreign
+T1171	C:metabolic syndrome
+T1172	-foreign
+T1173	F:carbohydrate metabolism
+T1174	-foreign
+T1175	F:carbohydrate metabolism; C:metabolic syndrome
+T1176	-foreign
+T1177	F:balance/a good balance of blood lipids
+T1178	-foreign
+T1179	F:balance of blood lipids
+T1180	-foreign
+T1181	F:balance of blood lipids
+T1182	-foreign
+T1183	F:balance of blood lipids
+T1184	-foreign
+T1185	F:colon metabolism
+T1186	F:digestive health
+T1187	F:bowel regularity
+T1188	F:weight
+T1189	F:general body restorative
+T1190	F:resistance against infections
+T1191	F:body
+T1192	F:body toning; F:defence abilities; F:resistance against stress; F:metabolism; F:appetite; F:body tonus
+T1193	F:comfort
+T1194	F:activity of the immune system; F:immune system; F:body’s defence system
+T1195	F:body’s functions; F:immunity; F:cardiovascular system; F:mental work capacities; F:adaptation in extreme and stressful situations
+T1196	F:function of endocrine glands
+T1197	F:milk secretion; P:breastfeeding mothers
+T1198	F:skin
+T1199	F:skin
+T1200	F:metabolism; F:appetite
+T1201	F:metabolism
+T1202	-
+T1203	F:tissue breathing
+T1204	C:fatigue
+T1205	F:vitality
+T1206	F:energetic
+T1207	F:vitality; F:energy
+T1208	F:heart functioning; F:level of the blood lipids
+T1209	F:tonic
+T1210	F:blood circulation
+T1211	F:stimulant
+T1212	F:insulin secretion
+T1213	F:insulin response
+T1214	-
+T1215	F:upper respiratory tract
+T1216	F:cardiovascular health
+T1217	F:prostate function
+T1218	F:balance of the intestinal microflora
+T1219	F:natural defences
+T1220	F:Liver health
+T1221	F:Mucous membranes
+T1222	F:prostate function
+T1223	F:learning; F:memory
+T1224	F:formation of hair and nails
+T1225	F:mucus membrane of the stomach
+T1226	F:neutralisation of gastric acid
+T1227	C:aluminium accumulation in the brain
+T1228	F:macrophages; F:circulating lymphocytes
+T1229	F:skin
+T1230	F:blood vessels
+T1231	F:muscle function
+T1232	F:gastric acid levels
+T1233	F:serum cholesterol
+T1234	F:heart and circulatory system
+T1235	F:weight maintenance
+T1236	F:body weight
+T1237	F:weight management
+T1238	F:weight management
+T1239	F:satiety
+T1240	F:fill you up
+T1241	F:onset of hunger
+T1242	F:satiety; F:satiation
+T1243	F:hair growth
+T1244	F:bacterial flora in the throat and oral cavity
+T1245	F:natural defences
+T1246	F:dental and oral health; F:gum and tooth protection and strength
+T1247	C:dental plaque
+T1248	C:calculus formation
+T1249	F:body weight
+T1250	C:fatigue; F:physical performance
+T1251	F:immune system
+T1252	C:physical fatigue; P:during exercise
+T1253	F:metabolism processes
+T1254	C:ocular dryness
+T1255	F:blood sugar level
+T1256	F:Heart health
+T1257	F:blood glucose level
+T1258	F:body weight
+T1259	F:heart health
+T1260	F:blood glucose level
+T1261	F:body weight
+T1262	F:heart health
+T1263	F:general health
+T1264	-
+T1265	-
+T1266	F:sense of hunger
+T1267	F:blood lipid profile
+T1268	F:body fat mass; F:lean body mass
+T1269	-mechanism
+T1270	F:vision; F:lens of the eye
+T1271	F:regeneration of the reduced form of vitamin C
+T1272	F:blood circulation
+T1273	F:scalp
+T1274	-
+T1275	F:growth and development; P:children
+T1276	C:loss of appetite; P:recovering from illness
+T1277	C:loss of appetite; P:recovering from illness
+T1278	F:immune system functions
+T1279	F:attention; F:mental performance
+T1280	-
+T1281	F:mechanical activity of gallbladder
+T1282	F:waist circumference
+T1283	F:appetite
+T1284	F:body weight
+T1285	F:skin hydration
+T1286	F:magnesium and/or calcium retention
+T1287	F:short chain fatty acid (SCFA) production
+T1288	F:fertility
+T1289	C:menstrual pain
+T1290	F:digestive system
+T1291	F:endurance capacity; P:after strenuous exercise
+T1292	F:lean body mass; P:during energy restriction and resistance training
+T1293	F:body fat mass; P:during energy restriction and resistance training
+T1294	F:mood; F:mental well-being
+T1295	F:immune system; P:athletes
+T1296	F:immune system
+T1297	F:cognitive performance
+T1298	F:vascular system
+T1299	F:body weight
+T1300	-foreign
+T1301	-
+T1302	F:blood cholesterol level
+T1303	-foreign
+T1304	-foreign
+T1305	-foreign
+T1306	-foreign
+T1307	F:satiety
+T1308	F:feeling of satiety
+T1309	-foreign
+T1310	-
+T1311	F:sugar metabolism
+T1312	F:weight control
+T1313	F:sense of satiety
+T1314	F:energy
+T1315	F:satiety
+T1316	F:Defence against pathogens in the middle ear
+T1317	-
+T1318	F:balance of natural flora; F:digestion; F:general well-being
+T1319	F:digestive system
+T1320	-
+T1321	F:muscle function
+T1322	F:cognitive function
+T1323	F:memory
+T1324	F:night vision
+T1325	F:Membranes cell structure
+T1326	F:fat metabolism
+T1327	C:pain
+T1328	C:throat discomfort
+T1329	F:throat
+T1330	C:heavy metals
+T1331	F:cardiovascular function
+T1332	F:Defence against vaginal pathogens
+T1333	F:intestinal motility
+T1334	F:Intestinal flora; F:digestive health
+T1335	F:bowel function; F:digestion and absorption of nutrients
+T1336	F:intestinal mobility
+T1337	F:intestinal mobility
+T1338	C:gastrointestinal discomfort associated with increased transit time
+T1339	F:bowel function
+T1340	F:defence against upper respiratory tract infections
+T1341	F:defence against upper respiratory tract infections
+T1342	C:abdominal discomfort; C:bloating
+T1343	F:structure and appearance of the skin
+T1344	F:structure and appearance of hair and nails
+T1345	F:structure and elasticity of the skin
+T1346	F:defence against pathogenic gastro-intestinal microorganisms
+T1347	F:joints
+T1348	-
+T1349	F:synthesis of catecholamines
+T1350	F:ammonia clearance
+T1351	C:abdominal discomfort; C:pain
+T1352	F:numbers of circulating CD34+ cells
+T1353	F:balance of healthy microbiota; F:natural defence
+T1354	C:potentially pathogenic gastro-intestinal microorganisms
+T1355	F:upper respiratory tract defence against pathogens
+T1356	C:psychological stress
+T1357	F:defence against pathogenic gastro-intestinal microorganisms
+T1358	F:IL-10 production; F:activity of natural killer cells
+T1359	C:Irritable Bowel Syndrome (IBS); C:diarrhoea-predominant IBS; F:daily number of bowel movements; F:consistency of faeces; C:acute diarrhoea; P:adult subjects
+T1360	F:intestinal mobility
+T1361	F:defence against upper respiratory tract infections
+T1362	F:intestinal flora; F:skin, scalp and hair health
+T1363	F:Digestive health
+T1364	F:daily number of bowel movements
+T1365	F:vision
+T1366	F:blood flow
+T1367	F:LDL-cholesterol, HDL cholesterol and triglyceride concentrations
+T1368	F:IL-10 production
+T1369	F:numbers of gastro-intestinal microorganisms
+T1370	F:bowel function
+T1371	C:vasomotor symptoms associated with menopause
+T1372	F:innate and adaptive host immunity
+T1373	F:natural flora
+T1374	F:defence against pathogenic gastro-intestinal microorganisms
+T1375	F:appearance and elasticity of the skin
+T1376	F:bone mineral density
+T1377	F:skin tonicity
+T1378	F:immune defence against pathogens
+T1379	F:Mental performance
+T1380	F:function of the heart and blood vessels
+T1381	F:skin hydration
+T1382	F:cholesterol
+T1383	F:intestinal comfort
+T1384	F:elasticity of blood vessels; F:blood flow
+T1385	F:skin permeability barrier function
+T1386	F:hair strength
+T1387	C:tiredness; P:in case of stress
+T1388	F:blood levels of triglycerides
+T1389	F:blood levels of HDL cholesterol
+T1390	F:blood levels of LDL cholesterol
+T1391	F:hair number
+T1392	F:skin hydration
+T1393	F:body fat; F:lean muscle
+T1394	F:joint function; F:plasma C-reactive protein
+T1395	F:tolerance to the sun; P:sensitive skin
+T1396	F:transit
+T1397	C:vaginal dryness
+T1398	F:venous circulation in the legs
+T1399	C:water accumulation
+T1400	F:weight
+T1401	F:burn fat
+T1402	C:swollen legs
+T1403	F:tanning
+T1404	F:joint flexibility
+T1405	F:comfort of sensitive joints
+T1406	F:joint flexibility
+T1407	F:menstruation cycle
+T1408	F:defence against bacterial pathogens in the lower urinary tract
+T1409	C:intestinal discomfort
+T1410	F:(intestinal) transit
+T1411	F:body weight; P:overweight individuals
+T1412	F:blood triglycerides rise during digestion
+T1413	F:body's defence against pathogens
+T1414	F:AA/EPA ratio in blood
+T1415	C:attention difficulties; P:children with ADHD-like symptoms
+T1416	C:hyperactivity; C:oppositional behaviour
+T1417	F:LDL-cholesterol
+T1418	F:transit
+T1419	F:defecation; P:during oral antibiotic treatment
+T1420	C:abdominal discomfort
+T1421	F:skin health; F:skin elasticity; C:wrinkles; F:collagen and elastin synthesis
+T1422	F:defence against bacterial pathogens in the lower urinary tract
+T1423	F:maternal folate status
+T1424	C:neural tube defects; P:developing foetus
+T1425	F:tooth mineralisation
+T1426	F:physiological response to stress
+T1427	F:recovery of normal muscle function; P:after highly intensive and/or long-lasting physical exercise
+T1428	-mechanism
+T1429	F:blood cholesterol concentration
+T1430	F:blood cholesterol concentrations
+T1431	F:bone density; C:bone loss; P:aging process
+T1432	F:blood glucose rise
+T1433	-mechanism
+T1434	F:venous tone
+T1435	F:venous-capillary permeability
+T1436	F:stool consistency
+T1437	F:function of the ophthalmic nervous structures
+T1438	F:concentration
+T1439	F:satiety
+T1440	F:development of brain; P:infants and young children from birth to three years
+T1441	F:ATP levels; C:muscle fatigue
+T1442	F:elasticity of blood vessels; F:blood flow
+T1443	F:blood glucose rise after meals
+T1444	C:adhesion of P-fimbriated E. coli to the urinary tract cells
+T1445	F:(intestinal) transit
+T1446	C:intestinal discomfort
+T1447	C:adhesion of E. coli to the uroepithelial cells; C:urinary tract infections; P:women
+T1448	F:blood glucose rise
+T1449	C:adbominal discomfort
+T1450	F:performance; P:during short-duration high intensity exercise
+T1451	F:body weight
+T1452	F:clarity and contrast of sight
+T1453	F:endurance performance; P:during prolonged endurance exercice
+T1454	F:cardio-vascular system; F:heart health; F:blood pressure
+T1455	F:post-prandial glycaemic responses
+T1456	F:digestion
+T1457	C:loss of bone mineral; P:post-menopausal women
+T1458	F:calcium absorption
+T1459	F:bowel function
+T1460	F:body and visceral fat
+T1461	F:lean body mass
+T1462	F:blood glucose levels
+T1463	F:body fat mass
+T1464	F:bowel function; F:stool frequency
+T1465	F:blood cholesterol
+T1466	C:coronary heart disease
+T1467	F:immune function; P:healthy adults
+T1468	F:regularity; F:intestinal well-being
+T1469	F:function of the immune system; P:children
+T1470	F:number of motile spermatozoa
+T1471	F:post-prandial blood glucose responses
+T1472	F:DNA integrity
+T1473	F:blood pressure
+T1474	C:high blood pressure; C:hypertension
+T1475	F:lactose load; C:lactose maldigestion; P:colicky infants
+T1476	F:reading ability; F:cognitive functions; P:children
+T1477	F:bowel function; F:stool frequency
+T1478	C:subthreshold and mild anxiety
+T1479	C:anxiety disorders; C:depression
+T1480	F:intestinal regularity
+T1481	F:muscle strength; P:adults over the age of 55
+T1482	F:absorption of carbohydrates
+T1483	F:memory function
+T1484	F:bowel function; F:stool bulk
+T1485	C:lip cold sores; C:Herpes simplesx virus infection
+T1486	F:blood glucose levels
+T1487	F:non-haem iron absorption
+T1488	C:ager-related congnitive decline; F:memory; F:executive function
+T1489	F:immune defence in the gastrointestinal and upper respiratory tract; P:young children
+T1490	F:visceral fat; F:lean mass; P:overweight or obese subjects with abdominal fat and cardiometabolic risk factors
+T1491	C:sperm DNA damage
+T1492	C:male subfertility/infertility
+T1493	F:functioning of joints
+T1494	F:body weight; F:body fat
+T1495	C:dental plaque
+T1496	C:caries
+T1497	F:blood cholesterol levels
+T1498	F:blood pressure
+T1499	F:weight loss
+T1500	F:blood glucose levels
+T1501	C:Staphylococcus load in breast milk
+T1502	C:mammary bacterial dysbiosis/mastitis
+T1503	F:lipid metabolism
+T1504	C:loss of vision
+T1505	F:blood pressure
+T1506	C:high blood pressure; C:hypertension
+T1507	F:immune defence against pathogens in the gastrointestinal and upper respiratory tracts
+T1508	F:body weight
+T1509	F:gum function
+T1510	F:physical performance; P:trained adults
+T1511	F:lactose digestion; P:individuals who have difficulty digesting lactose
+T1512	C:arterial stiffness
+T1513	C:subthreshold and mild anxiety
+T1514	-mechanism
+T1515	F:blood glucose rise
+T1516	F:mood; C:depressive and anxiety feelings
+T1517	F:blood pressure
+T1518	F:bowel function; F:stool frequency
+T1519	F:blood LDL-cholesterol concentrations
+T1520	C:coronary heart disease
+T1521	F:integrity of DNA
+T1522	F:energy- yielding metabolism
+T1523	F:alertness
+T1524	F:body weight
+T1525	F:bowel function; F:stool frequency
+T1526	F:memory; C:age-associated subjective memory impairment; P:healthy middle-aged or elderly adults
+T1527	F:blood LDL-cholesterol concentration; F:blood pressure
+T1528	F:function of the immune system
+T1529	F:endothelium-dependent vasodilation; F:blood flow
+T1530	F:blood cholesterol
+T1531	C:excessive flatulence; P:after eating
+T1532	F:blood cholesterol levels
+T1533	F:blood glucose rise
+T1534	F:faecal bulk
+T1535	F:blood cholesterol levels
+T1536	F:blood glucose rise
+T1537	F:homocysteine metabolism
+T1538	F:energy-yielding metabolism
+T1539	F:functioning of the nervous system
+T1540	F:macronutrient metabolism
+T1541	F:psychological function
+T1542	F:hair
+T1543	F:mucous membranes
+T1544	F:skin
+T1545	F:blood clotting
+T1546	F:energy-yielding metabolism
+T1547	F:muscle function
+T1548	F:neurotransmission
+T1549	F:function of digestive enzymes
+T1550	F:cell division and specialisation
+T1551	F:bones
+T1552	F:teeth
+T1553	F:endurance performance; P:during prolonged endurance exercise
+T1554	F:absorption of water; P:during physical exercise
+T1555	F:blood cholesterol levels
+T1556	F:digestion
+T1557	F:homocysteine metabolism
+T1558	F:lipid metabolism
+T1559	F:liver function
+T1560	F:macronutrient metabolism
+T1561	F:blood glucose levels
+T1562	F:connective tissues
+T1563	F:energy-yielding metabolism
+T1564	F:functioning of the nervous system
+T1565	F:hair pigmentation
+T1566	F:iron transport
+T1567	F:skin pigmentation
+T1568	F:function of the immune system
+T1569	-mechanism
+T1570	F:physical performance; P:short-term, high intensity exercise
+T1571	F:brain function
+T1572	F:vision
+T1573	F:function of the heart
+T1574	F:tooth mineralisation
+T1575	F:maternal tissue growth; P:pregnancy
+T1576	F:amino acid synthesis
+T1577	F:blood formation
+T1578	F:homocysteine metabolism
+T1579	F:psychological function
+T1580	F:function of the immune system
+T1581	C:tiredness; C:fatigue
+T1582	F:cell division
+T1583	F:blood cholesterol levels
+T1584	F:blood pressure
+T1585	F:blood cholesterol levels
+T1586	F:weight loss
+T1587	F:blood cholesterol levels
+T1588	F:blood glucose rise
+T1589	F:blood cholesterol levels
+T1590	F:cognitive function
+T1591	F:energy-yielding metabolism
+T1592	F:functioning of the nervous system
+T1593	F:skin
+T1594	F:production of thyroid hormones; F:thyroid function
+T1595	F:cognitive function
+T1596	F:energy-yielding metabolism
+T1597	F:formation of red blood cells and haemoglobin
+T1598	F:oxygen transport
+T1599	F:function of the immune system
+T1600	C:tiredness; C:fatigue
+T1601	F:cell division
+T1602	F:lactose digestion; P:individuals who have difficulty digesting lactose
+T1603	F:intestinal transit
+T1604	F:blood cholesterol levels
+T1605	F:lactose digestion; P:individuals who have difficulty digesting lactose
+T1606	C:tiredness; C:fatigue
+T1607	F:electrolyte balance
+T1608	F:energy-yielding metabolism
+T1609	F:functioning of the nervous system
+T1610	F:muscle function
+T1611	F:protein synthesis
+T1612	F:psychological function
+T1613	F:bones
+T1614	F:teeth
+T1615	F:cell division
+T1616	F:energy-yielding metabolism
+T1617	F:bones
+T1618	F:formation of connective tissue
+T1619	-mechanism
+T1620	F:weight; P:after weight loss
+T1621	F:weight loss
+T1622	F:iron absorption
+T1623	C:jet lag
+T1624	F:time taken to fall asleep
+T1625	F:sulphur amino acid metabolism
+T1626	F:blood cholesterol levels
+T1627	F:psychological function
+T1628	F:energy-yielding metabolism
+T1629	F:functioning of the nervous system
+T1630	F:mucous membranes
+T1631	F:skin
+T1632	C:tiredness; C:fatigue
+T1633	F:faecal bulk
+T1634	F:blood cholesterol levels
+T1635	-
+T1636	-mechanism
+T1637	F:energy-yielding metabolism
+T1638	F:mental performance
+T1639	F:synthesis and metabolism of steroid hormones, vitamin D and some neurotransmitters
+T1640	C:tiredness; C:fatigue
+T1641	F:blood glucose rise
+T1642	F:blood cholesterol levels
+T1643	F:energy-yielding metabolism
+T1644	F:function of cell membranes
+T1645	F:bones
+T1646	F:teeth
+T1647	F:blood cholesterol levels
+T1648	F:functioning of the nervous system
+T1649	F:muscle function
+T1650	F:blood pressure
+T1651	F:muscle mass
+T1652	F:muscle mass
+T1653	F:bones
+T1654	F:blood glucose rise
+T1655	F:energy-yielding metabolism
+T1656	F:functioning of the nervous system
+T1657	F:mucous membranes
+T1658	F:red blood cells
+T1659	F:skin
+T1660	F:vision
+T1661	F:metabolism of iron
+T1662	-mechanism
+T1663	C:tiredness; C:fatigue
+T1664	F:bowel function
+T1665	F:spermatogenesis
+T1666	F:hair
+T1667	F:nails
+T1668	F:function of the immune system
+T1669	F:thyroid function
+T1670	-mechanism
+T1671	F:tooth mineralisation
+T1672	-
+T1673	F:blood glucose rise
+T1674	F:tooth mineralization
+T1675	F:plaque acids
+T1676	C:oral dryness
+T1677	F:plaque acids
+T1678	F:energy-yielding metabolism
+T1679	F:functioning of the nervous system
+T1680	F:psychological function
+T1681	F:function of the heart
+T1682	F:iron metabolism
+T1683	F:mucous membranes
+T1684	F:skin
+T1685	F:vision
+T1686	F:function of the immune system
+T1687	F:cell specialisation
+T1688	F:energy-yielding metabolism
+T1689	F:functioning of the nervous system
+T1690	F:homocysteine metabolism
+T1691	F:psychological function
+T1692	F:red blood cell formation
+T1693	F:function of the immune system
+T1694	C:tiredness; C:fatigue
+T1695	F:cell division
+T1696	F:cysteine synthesis
+T1697	F:energy-yielding metabolism
+T1698	F:functioning of the nervous system
+T1699	F:homocysteine metabolism
+T1700	F:protein and glycogen metabolism
+T1701	F:psychological function
+T1702	F:red blood cell formation
+T1703	F:function of the immune system
+T1704	C:tiredness; C:fatigue
+T1705	F:hormonal activity
+T1706	F:function of the immune system; P:during and after intense physical exercise
+T1707	F:collagen formation; F:function of blood vessels
+T1708	F:collagen formation; F:function of bones
+T1709	F:collagen formation; F:function of cartilage
+T1710	F:collagen formation; F:function of gums
+T1711	F:collagen formation; F:function of skin
+T1712	F:collagen formation; F:function of teeth
+T1713	F:energy-yielding metabolism
+T1714	F:functioning of the nervous system
+T1715	F:psychological function
+T1716	F:function of the immune system
+T1717	-mechanism
+T1718	C:tiredness; C:fatigue
+T1719	F:regeneration of the reduced form of vitamin E
+T1720	F:iron absorption
+T1721	F:absorption/utilisation of calcium and phosphorus
+T1722	F:blood calcium levels
+T1723	F:bones
+T1724	F:muscle function
+T1725	F:teeth
+T1726	F:function of the immune system
+T1727	F:cell division
+T1728	-mechanism
+T1729	F:blood clotting
+T1730	F:bones
+T1731	F:elasticity of blood vessels
+T1732	F:physical and cognitive functions
+T1733	F:regulation of the body's temperature
+T1734	F:intestinal transit
+T1735	F:faecal bulk
+T1736	F:DNA synthesis
+T1737	F:acid-base metabolism
+T1738	F:carbohydrate metabolism
+T1739	F:cognitive function
+T1740	F:fertility; F:reproduction
+T1741	F:macronutrient metabolism
+T1742	F:metabolism of fatty acids
+T1743	F:metabolism of vitamin A
+T1744	F:protein synthesis
+T1745	F:bones
+T1746	F:hair
+T1747	F:nails
+T1748	F:skin
+T1749	F:testosterone levels in the blood
+T1750	F:vision
+T1751	F:function of the immune system
+T1752	-mechanism
+T1753	F:cell division
+T1754	F:blood glucose rise
+T1755	F:blood triglyceride levels
+T1756	F:blood glucose rise
+T1757	F:blood pressure
+T1758	F:blood triglyceride levels
+T1759	F:bowel function
+T1760	F:brain function
