@@ -1,0 +1,6 @@
+# The label wording GLiNER is trained and run with, per target type (spec 0015). A checkpoint only knows the wording
+# it was trained on: changing a line here means training again.
+C = "condition"
+F = "body function"
+P = "population"
+S = "substance"

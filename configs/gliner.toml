@@ -1,0 +1,20 @@
+# The claim target NER: GLiNER-BioMed large, fine-tuned (spec 0015). Experiment inputs, so committed and diffable.
+#
+# Read by engine/models/gliner_model.py ([model]). An explicit constructor argument beats anything here. The
+# checkpoint has no fallback: without one, `ready()` refuses.
+
+[model]
+# Round 4, seed 7: 4,999 training texts, F1 0.94 on 600 fresh texts (docs/reports/2026-12-21-claim-target-ner.md).
+# Relative paths start at the repo root. Rebuilt by docs/ner-3000-round4.py, not committed.
+checkpoint = "data/claim_targets/ner3000/round4/model"
+# Texts per forward pass.
+batch = 32
+# Free memory `ready()` asks for.
+min_vram_mib = 6000
+
+[thresholds]
+# At or above this score a mention is `confident`. 0.85 is the best F1 of this checkpoint on the validation set.
+C = 0.85
+F = 0.85
+P = 0.85
+S = 0.85

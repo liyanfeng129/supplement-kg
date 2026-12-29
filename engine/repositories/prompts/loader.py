@@ -13,12 +13,15 @@ read as text (spec 0011.03).
 
 A judge's prompt is a rulebook folder with `<id>/answer_format.md`, `<id>/checks.py`
 holding `checks_for`, and `<id>/parse.py` holding `parse` (spec 0011.05).
+
+A span model has no prompt, only label names: `<id>/gliner_labels.toml`, one per target type (spec 0015).
 """
 
 from __future__ import annotations
 
 import hashlib
 import importlib
+import tomllib
 from pathlib import Path
 
 from engine.repositories.prompts.schema import JudgePrompt, PromptSpec
@@ -77,3 +80,12 @@ def load_judge(prompt_id: str) -> JudgePrompt:
         checks_for=checks.checks_for,
         parse=parse.parse,
     )
+
+
+def load_gliner_labels(prompt_id: str) -> dict[str, str]:
+    """The label names of `prompt_id` for a span model: target type -> wording, from `<id>/gliner_labels.toml`."""
+    path = PROMPTS_DIR / prompt_id / "gliner_labels.toml"
+    if not path.is_file():
+        known = sorted(p.parent.name for p in PROMPTS_DIR.glob("*/gliner_labels.toml"))
+        raise KeyError(f"no GLiNER labels {prompt_id!r}; known: {known}")
+    return tomllib.loads(path.read_text())
