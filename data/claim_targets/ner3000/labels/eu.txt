@@ -1,0 +1,300 @@
+000 C fatigue
+001 F endurance performance
+002 F intestinal flora
+003 -
+004 F body fat|lean muscle
+005 F comfort of sensitive joints
+006 F skin;C UV-induced (including photo-oxidative) damage
+007 C aluminium accumulation in the brain
+008 F Satiety
+009 P child;C illness|loss of appetite
+010 F intestinal flora
+011 F intestine
+012 F joint flexibility
+013 F fuller for longer
+014 F blood circulation
+015 F lean body mass
+016 F brain functions
+017 -
+018 F adhesion of P-fimbriated E. coli to the urinary tract cells
+019 F blood glucose rise
+020 C dehydration;F performance
+021 F risposta immunitaria|difese immunitarie|difese naturali|difese dell'organismo
+022 F Natural defense
+023 F immune system
+024 F immune system
+025 F vision
+026 F gut’s bacteria balance
+027 F bowel function
+028 F insulin sensitivity
+029 F Function of the cell membrane
+030 F natural defences
+031 F blood glucose level
+032 F adhesion of harmful bacteria to the bladder wall
+033 F energy metabolism
+034 F function of the immune system|TH1- and TH2- mediated immunity
+035 F blood glucose levels
+036 F bone
+037 F mood|mental well-being
+038 F vitamin A metabolism
+039 F fuller for longer
+040 -
+041 F blood formation
+042 F LDL cholesterol
+043 F blood cholesterol concentrations|plasma concentrations of C-reactive protein
+044 C digestive upsets
+045 F blood pressure
+046 C tooth erosion;F teeth
+047 F immune system
+048 F hair
+049 F bone
+050 F integrity of DNA
+051 F defence;C upper respiratory tract infections
+052 C destruction process of cartilage of the musculoskeletal system|osteoarthritis
+053 C Irritable Bowel Syndrome|IBS|diarrhoea-predominant IBS|acute diarrhoea;F daily number of bowel movements|consistency of faeces;P adult
+054 F neurological function
+055 F red blood cell formation
+056 F prostate function
+057 C cellulitis
+058 F immune system function
+059 F visceral fat|lean mass;C overweight|obese|abdominal fat|cardiometabolic risk factors
+060 F heart health
+061 F gastric acid levels
+062 F natural defences
+063 F eye development and function
+064 -
+065 F ammonia clearance
+066 F poids corporel
+067 F hair number
+068 F potentially pathogenic gastro-intestinal microorganisms
+069 F post-prandial glycaemic responses
+070 F body weight
+071 F microbial balance in the body organs and tissues
+072 F blood glucose control
+073 F intestinal flora
+074 F stomach health
+075 C bloating
+076 F lipid metabolism
+077 F blood glucose levels
+078 F rated perceived exertion/effort
+079 F weight
+080 F intestinal environment|functionality
+081 F bowel regularity
+082 F eyes|adaptation to the dark;C eye tiredness
+083 -
+084 F blood pressure
+085 F cell division|differentiation
+086 F hormonal activity
+087 F body's defence
+088 F calcium absorption|calcium retention
+089 -
+090 F immune defence
+091 F structure and elasticity of the skin
+092 -
+093 C gastro-intestinal discomfort
+094 F nerve system
+095 P from birth
+096 F body weight
+097 F growth|development;P children
+098 F endurance performance
+099 F growth and development of bone;P children
+100 F digestive system
+101 F Liver health
+102 -
+103 F skin
+104 -
+105 F intestinal microflora|beneficial microflora;P elderly
+106 -
+107 F blood cholesterol levels
+108 F digestive system
+109 F blood glucose|insulin response
+110 C gastro-intestinal discomfort
+111 F coordination
+112 F hair growth
+113 F natural defences
+114 F number of gastro-intestinal microorganisms
+115 F tooth mineralisation
+116 -
+117 F heart
+118 F weight
+119 F body weight|weight loss
+120 F blood glucose
+121 F Skin health
+122 F intestinal health
+123 -
+124 F vaginal flora
+125 F intestinal flora
+126 -
+127 F blood LDL-cholesterol concentration|blood pressure
+128 F attention
+129 -
+130 F (intestinal) transit
+131 F glycemic control|blood sugar level
+132 F adhesion of E. coli to the uroepithelial cells;P women;C urinary tract infections
+133 F Regeneration of genes|regeneration of gene transcription
+134 C hyperglycaemic levels
+135 F glucose level
+136 F heart functioning|level of blood lipids
+137 F immune defences|production of protective antibodies|response to vaccination
+138 F lean body mass|muscle|bone
+139 F vascular functions|cardiovascular system
+140 F growth of healthy hair|nails
+141 F memory
+142 F brain development;P foetus|breastfed infants
+143 F skin permeability barrier function
+144 C slow transit
+145 F Vascular|vein health
+146 F Cardiovascular health
+147 F neurological function
+148 F gastro-intestinal (GI) function
+149 -
+150 F defensive response
+151 F balance of blood lipids
+152 C congnitive decline;F memory|executive function
+153 F synthesis and metabolism of steroid hormones
+154 F Membranes cell structure
+155 F satiety
+156 F throat|mouth
+157 F alertness
+158 F gastrointestinal tract comfort
+159 F natural defences
+160 F natural defences|immune system
+161 F memory;P elderly
+162 C menopausal discomfort
+163 F blood cholesterol concentrations
+164 F cholesterol level
+165 F intestinal mobility
+166 F metabolism of fatty acids
+167 F caloric intake
+168 F body shape|silhouette
+169 F protein synthesis
+170 F intestinal flora
+171 F digestive system|gut flora|number of beneficial bacteria in the gut
+172 F cognitive function
+173 F Defence against vaginal pathogens|proportion of lactobacilli
+174 -
+175 F composition of microflora
+176 P child;C illness|loss of appetite
+177 F biotransformation of xenobiotic substances
+178 F rid toxins from the body|colonic health|colon|detox
+179 -
+180 F post-prandial glycaemic responses
+181 C subthreshold and mild anxiety
+182 F Immune system
+183 F Intestinal flora
+184 C Low bone mineral density|osteoporotic bone fractures
+185 C premature aging
+186 F tissue breathing
+187 F memory|cognitive performance;P elderly
+188 F metabolic activity of intestinal microflora
+189 F digestive health
+190 F cysteine synthesis
+191 F immune system
+192 -
+193 F cardiac function
+194 F bacterial flora in the intestine and urogenital area
+195 F urinary tract
+196 F formation of dopamine
+197 F Mental energy
+198 -
+199 F blood pressure
+200 F intestinal microflora
+201 -
+202 F Endurance capacity|time to exhaustion|endurance;C fatigue
+203 F development of the immune system;P from birth
+204 F natural defences
+205 F weight management
+206 F adipocytes size
+207 F natural defense system;P healthy persons
+208 F lipometabolism
+209 F natural immunity
+210 F daily number of bowel movements
+211 F muscle function|neurotransmission
+212 F blood glucose levels
+213 F natural defence
+214 F body weight
+215 C gastrointestinal conditions
+216 C prostate cancer
+217 F iron absorption
+218 F intestinal flora
+219 F muscle function
+220 F production of breast milk;P breast feeding
+221 F endothelium-dependent vasodilation|blood flow
+222 F natural flora
+223 F function of the immune system
+224 -
+225 F Clostridium difficile toxins in the gut;P ageing people
+226 F Physical performance
+227 F immune responses
+228 F skin barrier function
+229 -
+230 F Absorption of nutrients
+231 F amino acid synthesis
+232 F heart
+233 F hair growth
+234 F fuller for longer
+235 -
+236 F satiety
+237 F digestion
+238 -
+239 F body detoxification
+240 F blood glucose response
+241 F muscles
+242 C dental erosion
+243 F sugar metabolism
+244 F blood cholesterol
+245 -
+246 C flatulence
+247 F DNA integrity in cells
+248 F skin
+249 F body fat
+250 F bowel function
+251 F intestinal microflora
+252 -
+253 F cognitive development;P children
+254 F blood sugar levels
+255 F lactose digestion;C lactose malabsorption
+256 F intestinal immune response
+257 F growth of Bifidobacteria in the colon
+258 F balance of healthy microflora
+259 F vision
+260 F bowel function
+261 F neuromuscular function
+262 F natural defence mechanism|upper respiratory tract
+263 F alertness
+264 F vitalité
+265 F venous circulation
+266 -
+267 F blood sugar levels
+268 F physical performance
+269 F energy expenditure|body weight
+270 F intestinal activity
+271 F heart health
+272 F attention
+273 F function of the nervous system
+274 F cells
+275 F urinary system
+276 F throat
+277 F formation of collagen and connective tissue
+278 F endurance time|work output
+279 F colon metabolism
+280 F microcirculation resistance|venous vessels
+281 F gastrointestinal|bowel|gut|colonic health
+282 -
+283 F body's resistance;C cold|flu
+284 F blood concentrations of triglycerides
+285 F balance of healthy microbiota|natural defence
+286 F nerve function|central nervous system|brain
+287 F body weight
+288 F Mental state|performance
+289 F Maternal health;P pregnancy|nursing
+290 C inflammation
+291 F mood;C depressive|anxiety feelings
+292 C gastro-intestinal discomfort
+293 F body's defence
+294 F integrity of the intestinal lining|intestinal permeability
+295 F immunological responses
+296 F vaginal health
+297 C urogenital disorders
+298 F perception of effort
+299 F absorption of alcohol
