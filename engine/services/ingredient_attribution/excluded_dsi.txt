@@ -1,0 +1,20 @@
+# Spec 0010: DSIs that count as a product's ingredient but are never attributed to. One iDISK_ID per line.
+DSI000155  # "acid": over-merged through UMLS C0001128 "Acids" (Taurine, Beta-alanine, L-arginine, ...)
+DSI001229  # "IU": a unit, not an ingredient (linked only to DSP000000, saw palmetto)
+# Spec 0019, L3: entries that merge different substances under one name; accepted by the user 2026-12-27.
+DSI000110	# Oil
+DSI000360	# 2-Hydroxy-1,2,3-propanetricarboxylic Acid
+DSI000371	# essential oil
+DSI000419	# 4-Aminobenzoic acid
+DSI000483	# oil
+DSI000618	# 2-mercaptopropionic acid
+DSI001132	# d-galactose
+DSI001349	# Sulfate
+DSI001416	# 1-ethenyl-2-pyrrolidinone homopolymer
+DSI001436	# 1,4-Benzenediol
+DSI001439	# Sulfuric acid
+DSI002238	# ψ-ephedrine
+DSI002239	# hydrochloride
+DSI002354	# Benzenemethanol
+DSI002735	# Oleum
+DSI003977	# Benzenemethanol, a-[1-(methylamino)ethyl]-, [S-(R*, R*)]-, hydrochloride. (+)-Pseudoephedrine hydrochloride

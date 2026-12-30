@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim targets: 200 to check</title>
+<style>
+  :root { --bg:#f7f7f5; --panel:#fff; --ink:#1d2420; --muted:#626b66; --line:#d9ddd8; --accent:#2f629c;
+    --C:#f9d5cf; --F:#cfe3f7; --P:#d6edd3; --S:#f6e3b0; --diff:#b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161a18; --panel:#1f2421; --ink:#e6e9e7; --muted:#a0a9a4;
+    --line:#39413c; --accent:#8ab6e6; --C:#6b332b; --F:#24476b; --P:#2c5230; --S:#5e4a14; --diff:#ff9c91; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 system-ui, sans-serif; }
+  header { position:sticky; top:0; z-index:2; background:var(--panel); border-bottom:1px solid var(--line); padding:12px 20px; }
+  header > div, main { max-width:1000px; margin:0 auto; }
+  h1 { font-size:17px; margin:0 0 8px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; }
+  .bar + .bar { margin-top:8px; font-size:13px; color:var(--muted); }
+  select, input, textarea, button { font:inherit; color:inherit; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:5px 9px; }
+  input { flex:1; min-width:150px; }
+  button { cursor:pointer; }
+  button[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:var(--panel); }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:1px; }
+  main { padding:16px 20px 60px; }
+  article { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:14px 16px; margin-bottom:14px; }
+  .meta { font-size:13px; color:var(--muted); margin-bottom:8px; }
+  .row { display:grid; grid-template-columns:64px 1fr; gap:10px; margin:6px 0; }
+  .who { font-size:13px; font-weight:600; color:var(--muted); padding-top:2px; }
+  .text { overflow-wrap:anywhere; white-space:pre-wrap; }
+  mark { color:inherit; border-radius:3px; padding:1px 3px; }
+  mark.C { background:var(--C); } mark.F { background:var(--F); } mark.P { background:var(--P); } mark.S { background:var(--S); }
+  main mark { cursor:pointer; }
+  .model mark { cursor:default; }
+  mark.bad { text-decoration:line-through; box-shadow:0 0 0 2px var(--diff); }
+  .model { font-size:14px; color:var(--muted); }
+  .help { margin:0 0 14px; }
+  article.done { border-left:4px solid var(--accent); }
+  mark b { font-size:10px; margin-left:4px; }
+  .answers { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
+  textarea { width:100%; margin-top:8px; min-height:38px; resize:vertical; }
+  .status { font-size:13px; color:var(--muted); min-height:20px; }
+  .status.bad { color:var(--diff); font-weight:600; }
+  @media (max-width:600px) { .row { grid-template-columns:1fr; gap:0; } }
+</style>
+</head>
+<body>
+<header><div>
+  <h1>What is each claim about? 200 texts to check</h1>
+  <div class="bar">
+    <select id="kind" aria-label="Which texts">
+      <option value="">All texts</option>
+      <option value="changed">Claude changed the model's marks</option>
+      <option value="arguable">Claude was not sure</option>
+    </select>
+    <select id="group" aria-label="Source"><option value="">All sources</option></select>
+    <select id="done" aria-label="Review state">
+      <option value="">Checked or not</option><option value="open">Not checked</option><option value="done">Checked</option>
+      <option value="wrong">Marked wrong</option><option value="unsure">Unsure</option>
+    </select>
+    <input id="search" type="search" placeholder="Search text or number" aria-label="Search text or number">
+  </div>
+  <div class="bar">
+    <span id="count"></span>
+    <span><mark class="C">condition</mark> <mark class="F">function</mark> <mark class="P">population</mark> <mark class="S">substance</mark></span>
+  </div>
+</div></header>
+<main><p class="help">Are the coloured marks right, and is nothing missing? Click a mark that is wrong to cross it out. Write a missing target in the note. Substances (drugs, other products) are only marked in risk texts.</p><div id="list">Loading…</div></main>
+<script>
+const $ = id => document.getElementById(id);
+const ANSWERS = [["right", "Right"], ["wrong", "Wrong"], ["unsure", "Unsure"]];
+let cases = [], saved = {};
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text !== undefined) e.textContent = text;
+  return e;
+}
+// Offsets count code points, as Python does, so the text is cut as an array of them.
+function marked(chars, mentions, wrong, onclick) {
+  const box = el("div", "text");
+  let at = 0;
+  for (const m of mentions) {
+    box.append(chars.slice(at, m[1]).join(""));
+    const mk = el("mark", m[0], chars.slice(m[1], m[2]).join(""));
+    mk.append(el("b", "", m[0]));
+    if (onclick) {
+      const paint = () => { mk.classList.toggle("bad", wrong.has(String(m))); mk.setAttribute("aria-pressed", wrong.has(String(m))); };
+      mk.tabIndex = 0; mk.setAttribute("role", "button");
+      mk.onclick = () => { wrong.has(String(m)) ? wrong.delete(String(m)) : wrong.add(String(m)); paint(); onclick(); };
+      mk.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); mk.onclick(); } };
+      paint();
+    }
+    box.append(mk);
+    at = m[2];
+  }
+  box.append(chars.slice(at).join(""));
+  return box;
+}
+function counts(shown) {
+  $("count").textContent = `${shown} shown · ${cases.filter(c => saved[c.case_id]?.answer).length} of ${cases.length} checked`;
+}
+function card(c) {
+  const box = el("article"), chars = Array.from(c.text), was = saved[c.case_id] || {};
+  let answer = was.answer || "";
+  const wrong = new Set((was.wrong || []).map(String));
+  const answers = el("div", "answers"), note = el("textarea"), status = el("div", "status");
+  const paint = () => {
+    for (const b of answers.children) b.setAttribute("aria-pressed", b.dataset.a === answer);
+    box.classList.toggle("done", Boolean(answer));
+  };
+  async function save() {
+    status.className = "status"; status.textContent = "Saving…";
+    try {
+      const r = await fetch("/api/review", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ case_id: c.case_id, answer, note: note.value, wrong: c.reviewed.filter(m => wrong.has(String(m))) }) });
+      const data = await r.json();
+      if (!r.ok) throw new Error(data.error);
+      saved[c.case_id] = data.saved;
+      status.textContent = "Saved";
+      counts($("list").querySelectorAll("article").length);
+    } catch (e) { status.className = "status bad"; status.textContent = "Not saved: " + e.message; }
+  }
+  box.append(el("div", "meta", `${c.case_id} · ${c.group} text · in ${c.claims.toLocaleString()} claim${c.claims === 1 ? "" : "s"}`));
+  box.append(marked(chars, c.reviewed, wrong, () => { if (wrong.size) answer = "wrong"; paint(); save(); }));
+  if (!c.reviewed.length) box.append(el("div", "model", "No target marked."));
+  if (String(c.reviewed) !== String(c.model)) {
+    const row = el("div", "model");
+    row.append("Before Claude's change:", c.model.length ? marked(chars, c.model, new Set(), null) : el("div", "", "no target"));
+    box.append(row);
+  }
+  if (c.arguable.length) box.append(el("div", "model", "Claude was not sure about: " + c.arguable.map(m => chars.slice(m[1], m[2]).join("")).join(", ")));
+  for (const [a, name] of ANSWERS) {
+    const b = el("button", "", name);
+    b.type = "button"; b.dataset.a = a;
+    b.onclick = () => { answer = answer === a ? "" : a; paint(); save(); };
+    answers.append(b);
+  }
+  note.value = was.note || "";
+  note.placeholder = "Note: what is missing, or the right answer (saved when you leave the box)";
+  note.setAttribute("aria-label", "Note for " + c.case_id);
+  note.onchange = save;
+  paint();
+  box.append(answers, note, status);
+  return box;
+}
+function draw() {
+  const kind = $("kind").value, group = $("group").value, done = $("done").value, q = $("search").value.trim().toLowerCase();
+  const rows = cases.filter(c => {
+    const a = saved[c.case_id]?.answer || "";
+    return (!kind || (kind === "arguable" ? c.arguable.length > 0 : String(c.reviewed) !== String(c.model))) &&
+      (!group || c.group === group) &&
+      (!done || (done === "done" ? a : done === "open" ? !a : a === done)) &&
+      (!q || c.text.toLowerCase().includes(q) || c.case_id.includes(q));
+  });
+  $("list").replaceChildren(...(rows.length ? rows.map(card) : [el("p", "", "No texts match these filters.")]));
+  counts(rows.length);
+}
+for (const id of ["kind", "group", "done"]) $(id).onchange = () => { draw(); scrollTo(0, 0); };
+$("search").oninput = draw;
+fetch("/api/cases").then(r => r.json()).then(data => {
+  cases = data.cases; saved = data.saved;
+  for (const g of new Set(cases.map(c => c.group))) {
+    const o = el("option", "", g); o.value = g; $("group").append(o);
+  }
+  draw();
+}).catch(e => { $("list").textContent = "Could not load the texts: " + e.message; });
+</script>
+</body>
+</html>

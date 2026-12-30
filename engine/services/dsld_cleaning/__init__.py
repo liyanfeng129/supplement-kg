@@ -7,6 +7,7 @@ from engine.services.dsld_cleaning.service import (
     clean,
     cluster,
     flatten,
+    normalise,
 )
 
 __all__ = [
@@ -18,4 +19,5 @@ __all__ = [
     "clean",
     "cluster",
     "flatten",
+    "normalise",
 ]

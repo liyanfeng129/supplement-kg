@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EU split review</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --panel: #ffffff; --ink: #1d2420; --muted: #66706a; --line: #d9ddd8;
+    --accent: #3d6fa8; --ok: #2f7d4f; --ok-soft: #e1f1e7; --warn: #a35a00; --warn-soft: #fbecd9;
+    --bad: #b3261e; --gen: #6b5ca5; --hl: #fff3c4; --cand: #e8e3f6; --purpose: #3d6fa8; --risk: #a3402e;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161a18; --panel: #1f2421; --ink: #e6e9e7; --muted: #9aa39e; --line: #353c38;
+      --accent: #7fa8d8; --ok: #6cc290; --ok-soft: #1d3326; --warn: #e0a050; --warn-soft: #3a2c18;
+      --bad: #f08a80; --gen: #b0a2e8; --hl: #3a3418; --cand: #2c2840; --purpose: #7fa8d8; --risk: #e08a78;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { position: sticky; top: 0; z-index: 2; background: var(--panel); border-bottom: 1px solid var(--line);
+           padding: 8px 16px; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+  header h1 { font-size: 15px; margin: 0; font-weight: 600; }
+  .count { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .dots { display: flex; gap: 3px; flex-wrap: wrap; }
+  .dot { width: 20px; height: 20px; border-radius: 4px; border: 1px solid var(--line); background: var(--bg);
+         font-size: 10px; display: grid; place-items: center; cursor: pointer; color: var(--muted); }
+  .dot.agree { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .dot.differ { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); }
+  .dot.current { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .spacer { flex: 1; }
+  button { font: inherit; border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+           border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  main { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 16px; padding: 16px;
+         align-items: start; max-width: 1400px; margin: 0 auto; }
+  @media (max-width: 900px) { main { grid-template-columns: minmax(0, 1fr); } }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; min-width: 0; }
+  h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 14px 0 6px; }
+  h2:first-child { margin-top: 0; }
+  .product { font-size: 18px; font-weight: 600; margin-bottom: 2px; }
+  .meta { color: var(--muted); font-size: 12px; }
+  .ingr { display: flex; flex-wrap: wrap; gap: 4px; font-size: 13px; max-height: 180px; overflow: auto; }
+  .ingr span { border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; }
+  .ingr .sure { background: var(--hl); font-weight: 600; border-color: var(--warn); }
+  .ingr .cand { background: var(--cand); }
+  .section { white-space: pre-wrap; word-break: break-word; font-size: 13px; color: var(--muted); max-height: 45vh; overflow: auto; }
+  .section mark { background: var(--hl); color: var(--ink); padding: 1px 0; }
+  .sentences { margin: 0; padding-left: 26px; font-size: 13px; color: var(--muted); max-height: 45vh; overflow: auto; }
+  .sentences li { margin: 2px 0; }
+  .sentences li.this { background: var(--hl); color: var(--ink); font-weight: 600; border-radius: 4px; }
+  details summary { cursor: pointer; color: var(--muted); font-size: 12px; margin-top: 10px; }
+  .kind { font-weight: 700; text-transform: uppercase; font-size: 12px; }
+  .kind.purpose { color: var(--purpose); } .kind.risk { color: var(--risk); }
+  .sentence { font-size: 16px; background: var(--hl); padding: 8px 10px; border-radius: 6px; margin: 4px 0 10px; }
+  .ask { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+  .chips span { display: inline-block; background: var(--hl); border: 1px solid var(--warn); border-radius: 4px;
+                padding: 0 6px; margin: 0 4px 4px 0; font-weight: 600; }
+  .chips .cand { background: var(--cand); border-color: var(--line); font-weight: 400; }
+  .answers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 10px 0; }
+  .answers button { padding: 10px 4px; font-size: 15px; font-weight: 600; }
+  .answers button.on.yes { background: var(--ok); border-color: var(--ok); color: #fff; }
+  .answers button.on.general { background: var(--gen); border-color: var(--gen); color: #fff; }
+  .answers button.on.no { background: var(--bad); border-color: var(--bad); color: #fff; }
+  .answers button.on.unsure { background: var(--warn); border-color: var(--warn); color: #fff; }
+  .legend { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+  .legend b { color: var(--ink); }
+  textarea { width: 100%; min-height: 60px; font: inherit; padding: 6px 8px; border: 1px solid var(--line);
+             border-radius: 6px; background: var(--bg); color: var(--ink); resize: vertical; }
+  .noterow { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+  .status { color: var(--muted); font-size: 12px; }
+  .reveal { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
+  .who { display: grid; grid-template-columns: 70px minmax(0, 1fr); gap: 2px 8px; padding: 4px 0; }
+  .who .name { color: var(--muted); font-size: 12px; padding-top: 2px; }
+  .who .val { font-weight: 600; }
+  .who .val.match { color: var(--ok); } .who .val.diff { color: var(--warn); }
+  .who .note { grid-column: 2; color: var(--muted); font-size: 13px; }
+  .hidden { display: none; }
+  .keys { color: var(--muted); font-size: 12px; margin-top: 10px; }
+  kbd { font-family: var(--mono); font-size: 11px; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; }
+  table { border-collapse: collapse; font-size: 13px; width: 100%; }
+  td, th { border-bottom: 1px solid var(--line); padding: 3px 6px; text-align: left; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; }
+  .big { font-size: 18px; background: var(--hl); padding: 10px 12px; border-radius: 6px; margin: 4px 0 6px; }
+  .orig { white-space: pre-wrap; word-break: break-word; font-size: 13px; color: var(--muted); max-height: 30vh; overflow: auto; }
+  .subj { display: flex; flex-direction: column; gap: 4px; }
+  .subj div { border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px; }
+  .subj b { font-size: 15px; }
+  .t { padding: 5px 0; font-size: 15px; } .t b { font-weight: 600; } .t .rel { color: var(--muted); font-size: 13px; }
+  .options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0; }
+  .option { text-align: left; padding: 10px 12px; border-width: 2px; }
+  .option .letter { font-size: 12px; font-weight: 700; color: var(--accent); }
+  .option.on { border-color: var(--accent); background: var(--cand); }
+  .answers { grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
+  .answers button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .answers button.on.yes { background: var(--ok); border-color: var(--ok); }
+  .answers button.on.bad { background: var(--bad); border-color: var(--bad); }
+  .answers button.on.unsure { background: var(--warn); border-color: var(--warn); }
+  @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">EU claims: is the split right?</h1>
+  <span class="count" id="count"></span>
+  <div class="dots" id="dots"></div>
+  <span class="spacer"></span>
+  <button id="prev" title="previous (←)">←</button>
+  <button id="next" title="next (→)">→</button>
+  <button id="nextOpen" title="next unanswered">next open</button>
+  <button id="summaryBtn">summary</button>
+</header>
+<main>
+  <section id="source"></section>
+  <section id="side">
+    <div id="question">
+      <div class="ask" id="ask"></div>
+      <div id="split"></div>
+      <div class="answers" id="answers"></div>
+      <div class="legend" id="legend"></div>
+      <textarea id="note" placeholder="note (optional): what it should be"></textarea>
+      <div class="noterow"><button id="saveNote">save note</button><span class="status" id="status"></span></div>
+      <div class="reveal hidden" id="reveal"></div>
+      <div class="keys"><kbd>←</kbd> <kbd>→</kbd> move · answers save at once and can be changed ·
+        Claude's view shows once you answer.</div>
+    </div>
+    <div id="summary" class="hidden"></div>
+  </section>
+</main>
+<script>
+let cases = [], saved = {}, i = 0;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const SET = {claims: "whole claims (random 20)", names: "substance names (random 10)",
+             whole: "\"A and B\": split it or keep it whole", method: "\"X by doing Y\": label Y too?",
+             agent: "bacteria, toxins, metals: a condition?", context: "label the context?", natural: "keep \"natural\"?",
+             r1_changed: "1 · authorised, has a relation → read the claim", r1_only: "1 · authorised, no relation → read the claim",
+             r2: "2 · non-authorised, has a relation → read the relation", r3: "3 · non-authorised, no relation → read the claim",
+             r4: "4 · \"not validated\" → left out"};
+// [answer, button text, key, class]
+const UNSURE = ["unsure", "unsure", "u", "unsure"];
+const ANSWERS = {
+  claims: [["yes", "right", "y", "yes"], ["subject", "subject wrong", "s", "bad"], ["target", "target wrong", "t", "bad"], UNSURE],
+  names: [["yes", "right", "y", "yes"], ["no", "wrong", "n", "bad"], UNSURE],
+  compare: [["a", "A is better", "a", ""], ["b", "B is better", "b", ""], ["neither", "neither", "n", "bad"], UNSURE],
+  rule: [["yes", "right", "y", "yes"], ["subject", "subject wrong", "s", "bad"], ["target", "target wrong", "t", "bad"],
+         ["text", "read the other text", "o", "bad"], UNSURE],
+  r4: [["yes", "leave it out", "y", "yes"], ["no", "keep it", "n", "bad"], UNSURE]};
+const LEGEND = {
+  claims: "<b>right</b>: subject and targets are what the text says · <b>subject wrong</b>: a wrong, missing or extra substance · " +
+          "<b>target wrong</b>: a wrong, missing or extra target, or the wrong relation. If both are wrong, pick one and note the other.",
+  names: "<b>right</b>: every ingredient the claim is about is there, and nothing else. A missing iDISK link does not make it wrong.",
+  compare: "Pick the split you would want in the graph. Each target becomes its own fact about the substance.",
+  rule: "<b>right</b>: the triplets say what the highlighted text says, and it is the right text to read · <b>subject wrong</b> / " +
+        "<b>target wrong</b>: wrong, missing or extra · <b>read the other text</b>: the text that was not read would be better.",
+  r4: "EFSA refused these because the food was not described well enough, so it never judged the effect. " +
+      "<b>leave it out</b>: no triplets from it · <b>keep it</b>: the triplets shown should be in the graph."};
+const EFFECT = {reduce_risk: "reduces the risk of", prevent: "prevents", treat: "treats", relieve: "relieves"};
+const groupOf = c => c.kind === "compare" ? "compare" : c.kind === "rule" ? (c.set === "r4" ? "r4" : "rule") : c.set;
+const answersOf = c => ANSWERS[groupOf(c)];
+const label = (c, a) => (answersOf(c).find(x => x[0] === a) || [a, a])[1];
+
+function agreeClass(c) {
+  const s = saved[c.case_id];
+  return !s ? "" : s.answer === c.claude ? "agree" : "differ";
+}
+
+function renderDots() {
+  $("dots").innerHTML = cases.map((c, k) =>
+    `<div class="dot ${agreeClass(c)} ${k === i ? "current" : ""}" data-k="${k}">${k + 1}</div>`).join("");
+  $("count").textContent = `${cases.filter(c => saved[c.case_id]).length} / ${cases.length} answered`;
+}
+
+function targetsHtml(targets, none) {
+  const facts = targets.filter(t => t.type !== "P"), contexts = targets.filter(t => t.type === "P");
+  return (facts.map(t => `<div class="t"><span class="rel">${t.type === "F" ? "supports" : "is effective for"}</span>
+      <b>${esc(t.span)}</b>${t.effect ? ` <span class="rel">(${EFFECT[t.effect]} it)</span>` : ""}</div>`).join("")
+      || `<div class="t"><b>no target</b>${none ? ` <span class="rel">(${esc(none)})</span>` : ""}</div>`)
+    + contexts.map(t => `<div class="t"><span class="rel">for / when:</span> ${esc(t.span)}</div>`).join("");
+}
+
+const subjectsHtml = c => `<div class="subj">${c.subjects.map(s => `<div><b>${esc(s.name)}</b>
+  <span class="meta">${s.dsi_name ? "iDISK: " + esc(s.dsi_name) : "not in iDISK"}</span></div>`).join("")}</div>`;
+
+// One claim under the four reading rules: the text read is highlighted, the other one is not.
+function ruleSource(c) {
+  const relation = c.relation && c.relation !== "not validated", fromRelation = c.read === "health_relation";
+  const box = (title, text, read) => `<h2>${title}${read ? " · read" : " · not read"}</h2>
+    <div class="${read ? "big" : "orig"}" style="white-space: pre-wrap">${esc(text)}</div>`;
+  const claim = box("The claim as registered", c.claim, c.read === "claim");
+  return `<div class="ask">${esc(SET[c.set])}</div>
+    ${fromRelation ? box("EFSA's health relation", c.relation, true) + claim
+      : claim + (relation ? box("EFSA's health relation", c.relation, false)
+                          : `<h2>EFSA's health relation</h2><div class="meta">${c.relation ? "\"not validated\"" : "none given"}</div>`)}
+    <h2>Substance name in the EU register</h2><div>${esc(c.substance)}</div>
+    ${c.reason ? `<h2>Why it was refused</h2><div class="orig">${esc(c.reason)}</div>` : ""}
+    <h2>About</h2><div class="meta">case ${i + 1} · ${esc(c.status)} · ${esc(c.claim_type)} · ${esc(c.code)}</div>`;
+}
+
+const ruleSplit = c => `<h2>Subject${c.subjects.length > 1 ? "s" : ""}</h2>${subjectsHtml(c)}
+  <h2>What it says about ${c.subjects.length > 1 ? "each of them" : "it"}</h2>${c.reads.map(x =>
+    (c.reads.length > 1 ? `<div class="meta">“${esc(x.text)}”</div>` : "") + targetsHtml(x.targets, x.no_target)).join("")}`;
+
+function render() {
+  const c = cases[i], s = saved[c.case_id];
+  const same = !c.from_relation && c.claim && c.claim.replace(/\s+/g, " ").trim() === c.text;
+  $("source").innerHTML = c.kind === "rule" ? ruleSource(c) : c.set === "names"
+    ? `<h2>Substance name in the EU register</h2><div class="big">${esc(c.substance)}</div>
+       <div class="meta">case ${i + 1} · used by ${c.n_claims} claim${c.n_claims === 1 ? "" : "s"}</div>`
+    : `<h2>${c.from_relation ? "EFSA's health relation (the text that was split)" : "The claim's sentence (the text that was split)"}</h2>
+       <div class="big">${esc(c.text)}</div>
+       <h2>Substance name in the EU register</h2><div>${esc(c.substance)}</div>
+       ${same ? "" : `<h2>The full claim as registered</h2><div class="orig">${esc(c.claim)}</div>`}
+       <h2>About</h2><div class="meta">case ${i + 1} · ${esc(c.status)} · ${esc(c.claim_type)} · ${esc(c.code)}</div>`;
+  if (c.kind === "rule") {
+    $("ask").textContent = c.set === "r4" ? "Leave this claim out? It would have given:" : "Are these the right triplets for this claim?";
+    $("split").innerHTML = ruleSplit(c);
+  } else if (c.kind === "compare") {
+    $("ask").textContent = "Which split is better?";
+    $("split").innerHTML = `<div class="options">${["a", "b"].map(o =>
+      `<button class="option ${s && s.answer === o ? "on" : ""}" data-a="${o}"><div class="letter">${o.toUpperCase()}</div>${targetsHtml(c[o])}</button>`).join("")}</div>`;
+  } else {
+    $("ask").textContent = c.set === "names" ? "Are these the right single substances?" : "Does the claim say this?";
+    $("split").innerHTML = `<h2>Subject${c.subjects.length > 1 ? "s" : ""}</h2>${subjectsHtml(c)}`
+      + (c.set === "claims" ? `<h2>What it says about ${c.subjects.length > 1 ? "each of them" : "it"}</h2>${targetsHtml(c.targets, c.no_target)}` : "");
+  }
+  $("answers").innerHTML = answersOf(c).map(([a, text, key, cls]) =>
+    `<button class="${cls} ${s && s.answer === a ? "on" : ""}" data-a="${a}">${text} <kbd>${key}</kbd></button>`).join("");
+  $("legend").innerHTML = LEGEND[groupOf(c)];
+  $("note").value = s ? s.note : "";
+  $("status").textContent = s ? `saved ${s.saved_at}` : "";
+  renderReveal();
+  renderDots();
+}
+
+function renderReveal() {
+  const c = cases[i], s = saved[c.case_id], r = $("reveal");
+  r.classList.toggle("hidden", !s);
+  if (!s) { r.innerHTML = ""; return; }
+  const row = (name, val, note, cls = "") => `<div class="who"><span class="name">${name}</span>
+    <span class="val ${cls}">${esc(val)}</span>${note ? `<span class="note">${esc(note)}</span>` : ""}</div>`;
+  r.innerHTML = row("you", label(c, s.answer))
+    + row("Claude", label(c, c.claude), c.claude_note, c.claude === s.answer ? "match" : "diff")
+    + (c.kind === "compare" ? row("in the data", c.now.toUpperCase(), `A: ${c.a_means} · B: ${c.b_means}`) : "")
+    + row("tests", SET[c.set], "");
+}
+
+async function save(answer) {
+  const c = cases[i];
+  answer = answer ?? saved[c.case_id]?.answer;
+  if (!answer) { $("status").textContent = "pick an answer first"; return; }
+  $("status").textContent = "saving…";
+  try {
+    const res = await fetch("/api/review", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({case_id: c.case_id, answer, note: $("note").value})});
+    const data = await res.json();
+    if (!res.ok) { $("status").textContent = data.error || "save failed"; return; }
+    saved[c.case_id] = data.saved;
+    if (cases[i] === c) render(); else renderDots();
+  } catch (err) { $("status").textContent = "not saved: the server does not answer"; }
+}
+
+function go(k) {
+  if (k < 0 || k >= cases.length) return;
+  i = k; show("question"); render(); history.replaceState(null, "", `#${i + 1}`);
+}
+
+function show(which) {
+  for (const id of ["question", "summary"]) $(id).classList.toggle("hidden", id !== which);
+}
+
+function summary() {
+  const done = set => cases.filter(c => c.set === set && saved[c.case_id]);
+  const total = set => cases.filter(c => c.set === set).length;
+  const tally = xs => Object.entries(xs.reduce((n, x) => (n[x] = (n[x] || 0) + 1, n), {})).map(([k, v]) => `${esc(k)}: ${v}`).join(" · ") || "–";
+  const meaning = c => ({a: c.a_means, b: c.b_means})[saved[c.case_id].answer] || saved[c.case_id].answer;
+  const table = (sets, value) => `<table><tr><th>set</th><th>answered</th><th>your answers</th><th>same as Claude</th></tr>${sets.map(set => {
+    const d = done(set);
+    return `<tr><td>${esc(SET[set])}</td><td class="n">${d.length}/${total(set)}</td><td>${tally(d.map(value))}</td>
+      <td class="n">${d.filter(c => saved[c.case_id].answer === c.claude).length}</td></tr>`; }).join("")}</table>`;
+  const differ = cases.map((c, k) => [c, k]).filter(([c]) => saved[c.case_id] && saved[c.case_id].answer !== c.claude);
+  const rules = cases[0].kind === "rule";
+  $("summary").innerHTML = (rules ? `<h2>Are the four rules right?</h2>${table(["r1_changed", "r1_only", "r2", "r3", "r4"], c => label(c, saved[c.case_id].answer))}`
+    : `<h2>Is the split right? (random cases)</h2>${table(["claims", "names"], c => label(c, saved[c.case_id].answer))}`)
+    + `<h2>Which rule do you prefer? (picked cases)</h2>${table(["whole", "method", "agent", "context", "natural"], meaning)}<h2>You differ from Claude on</h2>
+    ${differ.map(([c, k]) => `<div><a href="#" data-k="${k}">case ${k + 1}</a> · ${esc((c.text || c.claim || c.substance).slice(0, 80))}:
+      you ${esc(label(c, saved[c.case_id].answer))}, Claude ${esc(label(c, c.claude))}</div>`).join("") || "<div class='meta'>none yet</div>"}`;
+  show("summary");
+}
+
+document.addEventListener("click", e => {
+  const dot = e.target.closest("[data-k]");
+  if (dot) { e.preventDefault(); go(+dot.dataset.k); return; }
+  const a = e.target.closest("[data-a]");
+  if (a) save(a.dataset.a);
+});
+$("prev").onclick = () => go(i - 1);
+$("next").onclick = () => go(i + 1);
+$("nextOpen").onclick = () => {
+  const k = cases.findIndex((c, k) => k > i && !saved[c.case_id]);
+  const any = k >= 0 ? k : cases.findIndex(c => !saved[c.case_id]);
+  if (any >= 0) go(any); else summary();
+};
+$("saveNote").onclick = () => save();
+$("summaryBtn").onclick = () => $("summary").classList.contains("hidden") ? summary() : show("question");
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA") { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) save(); return; }
+  if (e.ctrlKey || e.metaKey || e.altKey || !cases.length) return;
+  if (e.key === "ArrowLeft") return go(i - 1);
+  if (e.key === "ArrowRight") return go(i + 1);
+  if ($("question").classList.contains("hidden")) return;
+  const hit = answersOf(cases[i]).find(x => x[2] === e.key);
+  if (hit) save(hit[0]);
+});
+
+fetch("/api/cases").then(r => r.json()).then(data => {
+  cases = data.cases; saved = data.saved;
+  const fromHash = parseInt(location.hash.slice(1), 10) - 1;
+  const first = cases.findIndex(c => !saved[c.case_id]);
+  go(Number.isInteger(fromHash) && fromHash >= 0 && fromHash < cases.length ? fromHash : Math.max(first, 0));
+});
+</script>
+</body>
+</html>

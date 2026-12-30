@@ -1,0 +1,806 @@
+{
+ "by": "Claude in conversation 2026-12-08, blind to any model answer, prompts frozen before reading",
+ "rule": "as reference_label.json",
+ "cases": {
+  "label:266442": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:304499": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:25301": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:28716": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:15157": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:283360": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:54626": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:262244": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:298781": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:201358": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:331719": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:28474": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:78385": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:36357": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:328944": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:315225": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:206397": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:267174": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:324704": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:7978": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:20427": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:44962": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:328326": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:286726": {
+   "answer": "unsure",
+   "note": "teething tablets: vitamin D row, chamomile other; the claims are about teething"
+  },
+  "label:80349": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:227839": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:202529": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:25271": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:256864": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:328568": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:241383": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:296732": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:240251": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:231147": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:179906": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:224612": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:283502": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:313373": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:25227": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:75247": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:11217": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:76448": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:322200": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:7957": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:219365": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:181409": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:265783": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:302883": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:266716": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:301622": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:212876": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:298178": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:57787": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:244862": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:70821": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:264560": {
+   "answer": "unsure",
+   "note": "Bi-Carb Formula: sodium dropped as Nutrition Facts, potassium row left"
+  },
+  "label:63938": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:326242": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:301423": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:303792": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:243756": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:20703": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:231430": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:285388": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:44733": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:32182": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:70459": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:250160": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:229940": {
+   "answer": "no",
+   "note": "psyllium fiber product; Iron is incidental"
+  },
+  "label:177756": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:329227": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:280035": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:71238": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:244841": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:70820": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:298953": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:56877": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:317316": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:277452": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:314719": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:218804": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:178571": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:65615": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:334371": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:276828": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:319005": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:269888": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:64588": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:297710": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:74646": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:51494": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:37440": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:242872": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:244333": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:258007": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:7328": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:231005": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:182234": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:32251": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:183195": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:37629": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:186333": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:51517": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:288327": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:245435": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:293424": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:310326": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:244734": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:267277": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:6147": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:315630": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:278085": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:291669": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:70723": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:331769": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:229335": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:277192": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:304515": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:182318": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:320547": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:203920": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:318913": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:70463": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:275116": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:10550": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:250255": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:273662": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:45082": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:1251": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:45278": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:7950": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:39105": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:331576": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:187492": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:291848": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:38834": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:17134": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:15708": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:36389": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:250917": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:186368": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:74272": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:218055": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:70795": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:302261": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:49581": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:300632": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:5745": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:219885": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:74350": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:258247": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:5591": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:16612": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:45874": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:243994": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:54210": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:3129": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:54471": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:223175": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:319412": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:80490": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:298502": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:324208": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:65493": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:314936": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:291862": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:24913": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:288247": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:81336": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:184637": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:265097": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:211763": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:71486": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:285002": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:9564": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:283384": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:34473": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:301307": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:16070": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:72036": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:37351": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:41687": {
+   "answer": "no",
+   "note": "whey protein shake; Calcium is a panel line"
+  },
+  "label:243365": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:228679": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:26134": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:81382": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:324682": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:67163": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:211335": {
+   "answer": "no",
+   "note": "named Sodium Alginate; only row Vitamin C"
+  },
+  "label:216851": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:294112": {
+   "answer": "no",
+   "note": "oolong tea; senna is the only row"
+  },
+  "label:284250": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:66502": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:272326": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:10204": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:56926": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:25302": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:58661": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:338398": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:250730": {
+   "answer": "yes",
+   "note": ""
+  }
+ }
+}

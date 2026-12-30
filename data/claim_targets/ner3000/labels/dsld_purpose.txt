@@ -1,0 +1,900 @@
+000 F hair|nails
+001 F eyes
+002 F metabolic functions
+003 F calming
+004 C hypoglycemia
+005 C cravings for salt
+006 F energy
+007 -
+008 F heart health
+009 F immune function|prostate health
+010 F nervous system
+011 -
+012 -
+013 F immune response
+014 F skin
+015 F recovery;C muscle soreness
+016 F energy production|converting food into energy
+017 F oxygen and nutrient availability
+018 F bones|muscle function|immune health
+019 F blood levels of b vitamins
+020 -
+021 F body burden of environmental and heavy metal toxins
+022 C pain|swelling|stiffness in joints|inflammation
+023 C hot flashes
+024 F teeth|bones|muscle
+025 C bloating
+026 F cardiovascular health
+027 F healthy aging|energy|nad production
+028 F pocket depth;C bleeding of the gums|plaque
+029 -
+030 -
+031 -
+032 F red blood cell formation
+033 F muscle growth|repair|protein synthesis
+034 F maintenance and growth of muscle
+035 F metabolism
+036 C stomach upset
+037 F bones
+038 F mood
+039 F repopulation of benificial bacteria in the gut
+040 F muscle creatine levels|muscle growth
+041 F muscle tissue recovery|repair
+042 F nerves
+043 F colon function
+044 F physical performance
+045 F water levels
+046 F immune system
+047 F strength|recovery
+048 F fat mass|body mass index|bmi
+049 F performance;P professional athletes
+050 F memory|brain function
+051 F vasodilation|blood flow|nutrient delivery to the working muscles
+052 F bone health
+053 F cholesterol balance
+054 F collagen production
+055 F cardiac
+056 C exercise induced cell damage
+057 F muscle strength
+058 -
+059 F convert food to energy
+060 F glandular
+061 F fat burn
+062 F creation of new cells and connective tissue
+063 F potassium levels
+064 -
+065 F immune system
+066 F bones
+067 F immune system function
+068 F energy levels
+069 F nutrient delivery
+070 C stress of aging
+071 C withdrawal
+072 F bone|heart
+073 F ligaments|skin
+074 -
+075 F heart|cognitive function|bone building|hormone activity
+076 F removes toxins heavy metals
+077 F colon
+078 F cleansing of the bladder
+079 F satiety|feeling of fullness
+080 F colon|kidney|liver|spleen
+081 F mind
+082 F bone health
+083 F brain metabolism
+084 F alertness|focus
+085 C occasional sleeplessness
+086 F energy production|lipid metabolism
+087 F recovery
+088 F endurance
+089 -
+090 F body fluids
+091 F immune health
+092 F waist circumference
+093 F weight management
+094 F immunity;P kid
+095 F weight management
+096 F breast|uterine health
+097 F protein digestion
+098 F bloodvessel function
+099 F vascularity
+100 F relaxed state of mind
+101 F cleanse the daily accumulation of toxins
+102 -
+103 C pain|dental caries
+104 F sleep
+105 F joint health|cartilage
+106 C digestive discomfort
+107 -
+108 F energy production|heart function
+109 F brain health|memory|concentration
+110 -
+111 C jitters
+112 F removal of environmental toxins
+113 -
+114 F strength|performance
+115 F pain management|joint function|flexibility
+116 F vaginal|urinary organs
+117 F bones;P adults
+118 C iron deficiencies
+119 F memory function;C stressful conditions
+120 -
+121 F recovery
+122 F muscle building|recovery
+123 P men
+124 F amino acid delivery to muscles|muscle protein synthesis
+125 F ldl oxidation
+126 C joint swelling
+127 C cold sore flare ups
+128 F uric acid metabolism
+129 F fluid pressure of the eye
+130 F absorption of carbohydrates
+131 F brain|cognitive function
+132 F testosterone levels|physical power|stamina|endurance|sexual function
+133 F hydration;C heat stress
+134 F development and regeneration of red blood cells|deliver oxygen throughout the body
+135 -
+136 F gastrointestinal system|hepatic function|cytokine balance
+137 F performance|size|recovery
+138 -
+139 F muscle
+140 C occasional nausea
+141 -
+142 -
+143 F skin
+144 F cleansing
+145 F cognitive function
+146 C occasional intestinal discomforts
+147 F testosterone production|utilization
+148 F joints|connective tissue
+149 F cardiovascular system|immune system|heart
+150 F prostate function
+151 F concentration|focus
+152 -
+153 F hydration
+154 F gtf activity
+155 F brain function|memory|concentration
+156 F energy|stamina
+157 -
+158 F energy
+159 F immune system function
+160 -
+161 F dreams
+162 F performance|focus
+163 P men;F prostate health
+164 -
+165 F levels of the stress hormone cortisol
+166 F muscle mass|muscle recovery
+167 F liver
+168 F digestive function
+169 -
+170 F mucous membranes|sinus cavities
+171 F small intestine detox
+172 F fat
+173 F toxin removal
+174 -
+175 -
+176 -
+177 -
+178 F transport of free long chain fatty acids into the mitochondria
+179 F hormonal;P men
+180 F lymphatic system
+181 C joint discomfort;F mobility
+182 F energy metabolism
+183 F nerve impulses|heartbeats|muscle strength
+184 F intestinal micro flora
+185 F digestive health
+186 -
+187 F growth of beneficial probiotic bacteria
+188 C cell aging
+189 F energy levels
+190 F lean muscle
+191 F toxin cleansing
+192 F gastrointestinal functions
+193 F blood circulation|platelet function
+194 F cellular uptake of nutrients|export of waste
+195 -
+196 C wrinkles|appearance of aging
+197 C intermittent restlessness|irritability|anxious feelings
+198 F strength|size
+199 -
+200 F calcium absorption
+201 -
+202 F lean muscle
+203 F energy generation by mitochondria
+204 F skin
+205 -
+206 F sleep
+207 F removal of environmental toxins and pollutants
+208 F urine output|ph
+209 F immune|cardiovascular|digestive
+210 F cardiovascular system
+211 F metabolism of carbohydrates
+212 F energy|hair|skin|nails
+213 F heart health
+214 F bones|joints
+215 F immune health
+216 F atp generation|energy
+217 F vo2max
+218 F free testosterone
+219 F digestion of fats carbs protein and dairy
+220 F recovery;P elite athletes|weight lifters
+221 C symptoms of menopause
+222 F immunity
+223 F calcium and phosphorus absorption
+224 F metabolic rate
+225 F immune system
+226 -
+227 F cholesterol management
+228 F skin
+229 F gastro intestinal health
+230 -
+231 F male reproductive factors
+232 F bile production
+233 F plasma folate
+234 F intestinal health
+235 C occasional heartburn|acid reflux|indigestion
+236 F clarity
+237 -
+238 -
+239 -
+240 F growth of beneficial bacteria in the intestinal tract
+241 F release of human growth hormone|fat|muscle tissue
+242 F immune|respiratory health
+243 F brain health|cognitive function
+244 F metabolism of blood sugar
+245 F cardiovascular system
+246 F blood sugar
+247 -
+248 -
+249 -
+250 F attention|focus|brain function
+251 F testosterone levels
+252 F glucose metabolism
+253 F deliver nutrients directly into muscle tissue
+254 F energy metabolism
+255 F digestive enzymes
+256 F response to stress
+257 F liver
+258 F cell growth|repair
+259 C crow s feet
+260 F gastric mucosa
+261 F muscular|nervous system
+262 F muscle
+263 -
+264 F tooth|bone formulation
+265 -
+266 F sleep
+267 -
+268 P male;F performance|strength
+269 F tissue building|repair
+270 F immune protection
+271 -
+272 -
+273 C listlessness|loss of appetite|sleeplessness
+274 -
+275 F immune system
+276 F weight
+277 F digestion
+278 F neuron health|memory|learning ability
+279 F joint health|mobility
+280 F muscles
+281 F cardiovascular
+282 F lean mass|body fat
+283 F intestinal function
+284 F tissues|connective tissue|cartilage
+285 F balance of healthy microflora in the intestines
+286 F cardiovascular functions
+287 F large|small intestine function
+288 -
+289 F cognitive function
+290 -
+291 C muscle protein breakdown
+292 F burn more calories
+293 F breath
+294 F body fat
+295 F immune system|digestive health
+296 F ph balance
+297 F energy|recuperation
+298 F bones|teeth|immune system|eye health
+299 F immune system
+300 F appetite
+301 F regularity
+302 F blood pressure levels
+303 F brain|spinal development;P early stages of pregnancy
+304 F well being
+305 F triglycerides|good cholesterol|hdl levels
+306 F bones|teeth
+307 F testosterone
+308 F muscle retention
+309 F cardiovascular health|ldl oxidation
+310 F lean muscle production
+311 F recovery
+312 -
+313 F ph levels
+314 C neural tube birth defects
+315 F digestive systems
+316 F cardivascular|metabolic health
+317 F energy metabolism|converting food into energy
+318 F inflammatory response
+319 F absorption of cholesterol
+320 -
+321 F growth
+322 F pumps
+323 F physique
+324 F alkalinizing
+325 -
+326 F digestion of proteins carbohydrates fats sugars and fibers
+327 F muscle swelling|pumps
+328 F cardiovascular health
+329 -
+330 F prostate
+331 F urine composition
+332 F connective tissue formation
+333 F digestion of lipids
+334 F oxygen use
+335 F bones|teeth
+336 F brain|joint functions
+337 C mitochondrial dysfunction
+338 C pre menstrual tension symptoms
+339 F cell function
+340 F bone|nerve
+341 F circulation
+342 F brain|vision|joint function
+343 F cell swelling
+344 F balance of friendly flora in the gi microbiome
+345 F blood sugar levels
+346 F energy metabolism|neurotransmitter function
+347 F plasma folate
+348 -
+349 F fat metabolism|fatty acid transport into mitochondria in muscle fibers
+350 F balance of prostaglandins
+351 -
+352 F immune response
+353 F vision|heart health|cell integrity|brain health
+354 F bones|nervous system|reproductive organs
+355 -
+356 F fat burning
+357 F cholesterol levels
+358 F nerve transmission
+359 F training endurance
+360 F stomachs
+361 F breast milk production
+362 F toxin removal
+363 -
+364 -
+365 -
+366 F concentration
+367 -
+368 F intestinal flora
+369 F lean muscles mass
+370 C menstrual cramps
+371 -
+372 -
+373 F gut flora;P babies
+374 F hair
+375 F energy levels
+376 F endurance|recovery
+377 C stress
+378 F cellular metabolism
+379 F muscle power
+380 -
+381 F immune system;P newborn
+382 F production of acetylcholine
+383 F detoxify and cleanse the body
+384 P toddlers|kids
+385 C anxiety
+386 F recovery
+387 F memory|focus|concentration
+388 F sinus|nasal|lung health
+389 F mental alertness|wakefulness;C fatigue|drowsiness
+390 F physique
+391 P prenatal
+392 F hair|skin|nails
+393 F heart health|mood
+394 F hormone|estrogen;P women|men
+395 -
+396 F muscle pumps
+397 -
+398 F muscle recovery|stamina
+399 F blood sugar levels
+400 -
+401 F cardiovascular system
+402 F muscle density
+403 F sleep
+404 F water uptake|hydration
+405 C lactose intolerance
+406 F joint health|lubrication
+407 -
+408 F whole body glucose utilization
+409 P child
+410 -
+411 F heart health
+412 F recovery
+413 F nutrient uptake
+414 F muscle endurance;C fatigue
+415 F weight management
+416 -
+417 F balance of intestinal yeast bacteria
+418 F cell growth|development
+419 -
+420 F stomach mucosal lining
+421 F recovery
+422 F fat burner
+423 F night s rest
+424 C stress
+425 -
+426 F recovery|protein synthesis
+427 F lean toned muscle
+428 F heart|eyes|bones
+429 F gut|heart health
+430 F mental sharpness|focus;C age related mental decline
+431 F skin|hair|nails|bones|connective tissues|organs|blood vessels|lining of your digestive system
+432 F digestion|colon function
+433 F kidney function
+434 F cortisol levels
+435 F mood
+436 C visible wrinkles
+437 F sinus
+438 C drowsiness
+439 P kids
+440 -
+441 F vision|eye health|sleep
+442 F prostate
+443 F brain|eye|cardiovascular systems health
+444 F flora balance
+445 C occasional motion sickness
+446 F memory|recall|concentration|cognitive ability
+447 F calm relaxed mind
+448 F cardiovascular function
+449 F fat
+450 C occasional sleeplessness
+451 F weight loss
+452 F heart|circulatory health
+453 F joints
+454 F protein absorption
+455 F ability to respond to stress|energy
+456 -
+457 F immune
+458 F intestinal absorption of calcium
+459 F blood and muscle tissue amino acid levels
+460 F sleep|recovery
+461 F muscle growth
+462 F physical|mental efficiency
+463 F immunity
+464 F breaks down carbs starches sugars
+465 F assimilation and bioavailability of calcium and magnesium
+466 F vaginal odor
+467 F insulin action|glucose utilization
+468 F digestive|intestinal health
+469 F muscle hypertrophy
+470 F microbiome health
+471 F well being
+472 -
+473 F cleansing process
+474 F heart|joint
+475 F physical growth
+476 C fine lines|wrinkles
+477 F cardiovascular|metabolic health
+478 -
+479 F sex drive
+480 F heart health|skin|joint function
+481 F removal of excess water just beneath the skin
+482 F cellular respiration
+483 C occasional constipation
+484 F skin|hair health
+485 -
+486 F glucose metabolism
+487 F skin
+488 -
+489 -
+490 C tension
+491 F digestive system health
+492 F brain|visual development;P babies
+493 C indigestion|bloating
+494 F eliminative processes of the skin
+495 -
+496 F muscles
+497 F cognitive health
+498 F metabolism of carbohydrates and amino acids|energy production
+499 F anti aging
+500 F nerve impulse transmission|muscle contraction
+501 -
+502 F cognitive performance
+503 F water balance
+504 C lipid imbalances|early memory impairment
+505 F eye
+506 F eyes|vision;C fatty deposits
+507 F heart|nervous system health
+508 F body weight
+509 F heart|bone|immunity|energy
+510 -
+511 F strength
+512 F energy|activity|pump|focus
+513 F digestion of fats
+514 F workout intensity
+515 F immune defense
+516 F health of your skeleton
+517 F enzymatic digestion of dietary starches
+518 F convert fat reserves into energy
+519 F production of the neurotransmitter acetylcholine
+520 F immune response
+521 F structure and function of cells|tissues|bones|organs
+522 F cardiovascular system|brain|eyes
+523 F connective tissues
+524 F biochemical functions
+525 F fat burning metabolism
+526 F blood cholesterol levels
+527 -
+528 -
+529 F nerve function|energy production|red blood cells
+530 F weight loss
+531 F strength|muscle endurance
+532 C muscle catabolism
+533 F bloodflow to your muscles
+534 F recovery
+535 -
+536 F liver|vascular function
+537 F carbohydrate metabolism
+538 -
+539 F cardiovascular
+540 C bloating|constipation
+541 F cardiovascular system|homocysteine levels
+542 C burp
+543 F immune health
+544 C heart|circulatory conditions
+545 C joint stiffness
+546 -
+547 -
+548 F production of serotonin and melatonin
+549 F lean muscle growth|strength|energy
+550 -
+551 -
+552 C aches|pains in the muscles and joints
+553 F relaxation|emotional balance
+554 F energy|thyroid
+555 F release of alpha brain waves
+556 C endothelial plaque
+557 F nerve cell protection
+558 F elimination
+559 C premature aging
+560 F ph balance
+561 F skin
+562 F lean muscle
+563 F night s rest
+564 C irritated tissues
+565 F skin membranes
+566 F mental concentration
+567 F pump|energy
+568 F immune system
+569 C occasional muscle soreness|discomfort
+570 C hangover
+571 F heart|joints|brain|eyes
+572 -
+573 F cardiovascular system
+574 F well being
+575 F hair
+576 F mental focus|strength|energy
+577 F immune system
+578 F blood flow to the brain
+579 -
+580 F menopausal hormonal balance
+581 F focus|energy
+582 F digestion
+583 F energy
+584 F visual|vascular
+585 F sleep;P children
+586 F thermogenic fat oxidation|burn calories|metabolism
+587 -
+588 F metabolic cleanse
+589 F mood|calm|relaxed feeling
+590 -
+591 F levels of serotonin
+592 F waist
+593 F muscle protein synthesis
+594 F natural defenses
+595 C stress
+596 F response to inflammation
+597 F detoxification
+598 -
+599 -
+600 -
+601 F immune system function
+602 F prostate health
+603 F nad levels
+604 F detox
+605 F gut|digestive health
+606 F athletic performance|endurance
+607 F bone|tissue health
+608 F athletic recovery|performance
+609 -
+610 F electrolyte|hydration
+611 F body weight
+612 C infections
+613 F muscle metabolism
+614 F mental processing|cognitive function|clarity|memory
+615 F hair|skin|nails;C very low levels of biotin
+616 C elevated total and ldl cholesterol levels
+617 C conditions associated with menopause
+618 -
+619 F digestive system|cleansing
+620 F thyroid function
+621 F detoxification
+622 F hair|nails|skin
+623 F nutrition absorption
+624 F blood vessels|vasodilation
+625 -
+626 F adrenal hormone production|energy metabolism
+627 F memory
+628 F blood sugar|blood sugar levels|carbohydrate and protein metabolism
+629 F vitality|mental health
+630 F energy|mood
+631 F mood;P moms expecting|nursing moms
+632 F cortisol levels
+633 F energy|drive|testosterone production|lean body|vitality|sexual health
+634 F muscle
+635 F spleen
+636 F bone mass;P girls|young adults
+637 F muscle growth
+638 C coronary heart disease
+639 -
+640 F immune function
+641 F digestion|nutrient absorption
+642 F digestive balance
+643 F fall asleep faster|stay asleep longer;C early awakening
+644 F muscular size|strength
+645 C pms;F mood|stress levels
+646 F digestive system
+647 F mental focus|clarity|performance
+648 F urinary tracy health
+649 C cell aging
+650 C heartburn
+651 F waist to hip ratio
+652 F steroid hormone metabolism|ratios of hormone metabolites
+653 F electron transport system
+654 F muscle
+655 F using fatty acids as the main source of energy
+656 F stools
+657 F absorb nutrients
+658 F absorption and elimination of gas
+659 C gas|bloating|irregularity|occasional constipation|diarrhea
+660 C hair loss
+661 F energy|power
+662 F eye health
+663 F body composition
+664 -
+665 F cleanse
+666 F body cleanse|detox|energetic
+667 F gastrointestinal tract
+668 F capillaries
+669 F energy
+670 -
+671 F immunity|skin|connective tissue health
+672 F red blood cell function
+673 F immune system
+674 F skin|bones|cells|eyes|teeth
+675 F focus
+676 F urinary tract function
+677 -
+678 F absorption of beneficial minerals
+679 F red blood cells
+680 -
+681 -
+682 F levels of hdl and ldl cholesterol|blood triglycerides|c reactive protein|crp
+683 C bloating|gas
+684 F muscle
+685 F homocysteine level
+686 F detoxification processes
+687 C sleep disturbances
+688 F digestive|intestinal tract
+689 F immune|digestive systems
+690 F immune system
+691 F skin
+692 F liver|digestion|gastrointestinal
+693 F heart|arteries|cholesterol
+694 F brain|eye|joint functions
+695 C symptoms of menopause|hot flashes|cramps|mood swings
+696 F blood pressure
+697 F aggression
+698 P adults
+699 P before during and after pregnancy
+700 C irritability
+701 F feel full
+702 F cardiovascular health
+703 F vitality
+704 F immune
+705 F absorption
+706 F performance
+707 C bloat
+708 -
+709 F muscle endurance
+710 C hot flashes|night sweats|irritability
+711 -
+712 F eliminates natural toxins
+713 F metabolic balance
+714 -
+715 F metabolism|energy
+716 C occasional sleeplessness
+717 F metabolic reactions
+718 -
+719 F circulatory system|blood vessels|capillaries
+720 F brain health
+721 F detoxification processes
+722 F muscle growth
+723 F tissue repair
+724 F relaxation|sleep
+725 F intramuscular carnosine
+726 F dopamine production
+727 F tissue growth|repair
+728 F feminine health
+729 F immune system health
+730 F liver|vascular system
+731 -
+732 F growth
+733 F detoxification
+734 F production of red blood cells|deliver oxygen to the body
+735 -
+736 C post operative nausea|nausea|vomiting
+737 F immune health
+738 F weight
+739 C water retention
+740 F teeth|bones
+741 F cholesterol
+742 F vitality|well being
+743 F joint function
+744 F hematocrit levels;P pregnancy
+745 F visual development
+746 F nutrient circulation to the cell
+747 C putrefication
+748 F performance|gastric clearance
+749 F strength|recovery|repair|muscles|bones|joints
+750 F digestive|immune|respiratory health;P kids
+751 F hydrate|repair|recover
+752 F calcium absorption
+753 F inflammatory response of the colon
+754 -
+755 F biochemical functions|youthfulness
+756 F muscle tone|digestion
+757 F joint|cartilage
+758 F iron levels
+759 F protein
+760 F joint function
+761 F brain|eye|heart|join|skin health
+762 F lactic acid
+763 F digestive health
+764 F detoxification of many harmful toxins and heavy metals
+765 F fat loss
+766 F energy|stamina;P active men
+767 F neurotransmitter creation
+768 F stress management
+769 -
+770 F digestive|colon health
+771 F digestion|absorption of nutrients
+772 F appitite
+773 F homocysteine levels
+774 F mobility
+775 F energy levels;C stress
+776 F structural system function|structural system|bones|muscles|skin
+777 F microbial balance
+778 C transient normal aches|pains
+779 F feeling of well being
+780 F convert food into energy
+781 F defenses
+782 F hormone metabolism|muscular contraction and relaxation
+783 C discomforts of premenstrual syndrome
+784 F absorption|immune|heart|energy|brain;C stress
+785 F hair
+786 F circulatory system|heart|skin|joint health
+787 F nutrient absorprtion
+788 F performance
+789 F digestion
+790 F growth|development
+791 C occasional nausea;P pregnancy
+792 -
+793 P pregnant women
+794 F adrenal function|stress response
+795 C candida
+796 -
+797 -
+798 F production of collagen
+799 F glucose|lipid metabolism
+800 F calcium transport
+801 F colon cleansing
+802 -
+803 F assimilation of all nutrients
+804 F joint|skin lubrication
+805 F upper respiratory health
+806 F immunity
+807 F appetite control|absorption of calcium magnesium and amino acids
+808 -
+809 F cell growth|cellular dna
+810 F adiponectin
+811 F hormone production
+812 F muscle recovery
+813 F teeth|bones
+814 F appetite suppression
+815 F digestive comfort|immune system
+816 F bones|skeletal integrity
+817 C fine lines|wrinkles;F skin s ability to retain moisture
+818 F heart health
+819 F weight management
+820 F formation of bile
+821 -
+822 P child
+823 F electrolytes
+824 F ketosis
+825 F central nervous system
+826 -
+827 -
+828 F bones|muscles
+829 F muscle building
+830 F skin|joints
+831 F skin
+832 F estrogen
+833 F electrolyte balance
+834 F belly fat
+835 F intelligence
+836 -
+837 F triglycerides
+838 C prostate inflammation
+839 F eyes|skin|immune system
+840 F muscle repair|maintenance|growth
+841 F fast twitch muscle fiber size
+842 -
+843 F digestive tract
+844 F muscle recovery
+845 -
+846 F skin texture
+847 F energy
+848 F muscle
+849 F growth of bifidobacteria
+850 F digestion of gluten and dairy containing foods
+851 F muscle energy
+852 C fatigue
+853 F growth of blood vessels
+854 F anaerobic|aerobic endurance
+855 F skin
+856 F recovery|rebuilding
+857 F daytime energy|focus|clarity|endurance|recovery
+858 -
+859 F cardiovascular|cognitive|cellular health
+860 F metabolism
+861 F digestion
+862 F cell turnover
+863 F satiety|weight management
+864 F intestinal glucose absorption
+865 F muscle|performance|recovery
+866 F immune defenses
+867 F glucose uptake by the body s cells
+868 F energy function|nervous system health
+869 F natural defense mechanisms|production of mucous
+870 -
+871 -
+872 F thyroid health
+873 F strength|power
+874 F fetal development of the brain and retina;P pregnancy|first year of life
+875 F weight|energy
+876 F energy|muscle endurance|mass
+877 F skin|hair|nails
+878 F nursing
+879 F weight loss
+880 F metabolism of fats and carbohydrates
+881 F blood flow to the muscles
+882 F cognition|mood
+883 F focus|alertness
+884 F cardiovascular health
+885 C heart disease
+886 F subcutaneous fluids
+887 -
+888 F moisturizing
+889 F sleep balance
+890 F immune response
+891 F skin|hair|nails
+892 -
+893 F recovery
+894 F plasmalogen in the red blood cells and plasma
+895 -
+896 C premature aging of cells
+897 F maintenance of membrane structures
+898 -
+899 F metabolism

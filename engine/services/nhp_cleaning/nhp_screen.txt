@@ -1,0 +1,597 @@
+# Spec 0010 screen list: the 300 most frequent screen keys of each kind, each decided by reading it.
+# Made from docs/nhp-claim-candidates.md (Purpose reviewed 2026-11-26, Risk accepted 2026-12-09):
+# a ticked line is drop, an unticked one keep; the French and split lines are left out (spec 0010 § The list).
+# <kind>\t<keep|drop>\t<screen key>  # reason code
+
+purpose	keep	a factor in the maintenance of good health	# U1 keep
+purpose	keep	an antioxidant for the maintenance of good health	# U1 keep
+purpose	keep	helps the body to metabolize carbohydrates fats and proteins
+purpose	keep	helps in connective tissue formation
+purpose	keep	helps in tissue formation
+purpose	keep	helps in wound healing
+purpose	drop	homeopathic medicine	# R4c
+purpose	keep	helps in the development and maintenance of bones and teeth
+purpose	keep	helps to form red blood cells
+purpose	drop	remedy product preparation based on the theory of traditional chinese medicine	# R4c
+purpose	keep	source of antioxidants for the maintenance of good health	# U1 keep
+purpose	keep	calcium intake when combined with sufficient vitamin d a healthy diet and regular exercise may reduce the risk of developing osteoporosis
+purpose	keep	source of omega 3 fatty acids for the maintenance of good health	# U1 keep
+purpose	keep	helps to maintain immune function
+purpose	keep	helps in the absorption and use of calcium and phosphorus	# absorption
+purpose	keep	helps to maintain proper muscle function
+purpose	keep	helps in the development and maintenance of bones cartilage teeth and gums
+purpose	keep	helps normal growth and development
+purpose	keep	provides antioxidants for the maintenance of good health	# U1 keep
+purpose	drop	provides antioxidants	# U1
+purpose	keep	provides support for healthy glucose metabolism
+purpose	keep	helps to maintain healthy skin
+purpose	keep	helps in the development and maintenance of bones
+purpose	keep	helps to maintain eyesight skin membranes and immune function
+purpose	keep	helps support cognitive health and or brain function
+purpose	keep	helps to maintain and or support cardiovascular health
+purpose	keep	helps in the development and maintenance of night vision
+purpose	keep	helps the body to metabolize fats
+purpose	keep	helps the body to metabolize proteins
+purpose	keep	helps in the function of the thyroid gland
+purpose	drop	workout supplement	# R4c
+purpose	keep	helps maintain support cardiovascular health
+purpose	drop	homeopathic remedy	# R4c
+purpose	keep	helps to produce and repair connective tissue
+purpose	keep	helps in the development and maintenance of teeth
+purpose	keep	athletic support	# U1 keep
+purpose	drop	source of probiotics	# U1
+purpose	keep	helps to relieve joint pain associated with osteoarthritis
+purpose	keep	helps to form red blood cells and helps in their proper function
+purpose	keep	source of eicosapentaenoic acid epa and docosahexaenoic acid dha for the maintenance of good health	# U1 keep
+purpose	keep	helps the body to metabolize carbohydrates
+purpose	keep	helps to maintain the body s ability to metabolize nutrients
+purpose	keep	helps the body to metabolize fats and proteins
+purpose	keep	source of amino acids involved in muscle protein synthesis	# role
+purpose	keep	source of protein for the maintenance of good health	# U1 keep
+purpose	drop	combination of traditional chinese medicine ingredients	# R4c
+purpose	keep	assists in the building of lean muscle tissue mass when combined with regular weight resistance training and a healthy balanced diet
+purpose	keep	source of essential fatty acids for the maintenance of good health	# U1 keep
+purpose	keep	helps support intestinal gastrointestinal health
+purpose	drop	m dicament hom opathique	# R4c
+purpose	drop	source of antioxidants	# U1
+purpose	drop	helps to prevent vitamin d deficiency	# U3
+purpose	keep	helps to support liver function
+purpose	keep	helps to support peripheral circulation
+purpose	keep	source of antioxidant s provides antioxidant s that help s fight protect cell against reduce the oxidative effect of the oxidative damage caused by cell damage caused by free radicals
+purpose	keep	source of protein which helps build and repair body tissues
+purpose	keep	could promote a favorable gut flora
+purpose	keep	helps to protect against the deterioration of cartilage
+purpose	drop	digestive enzyme	# R4c
+purpose	keep	helps normal growth
+purpose	keep	helps temporarily to relieve fatigue to promote endurance and to enhance motor performance
+purpose	keep	helps to reduce serum triglycerides triacylglycerols
+purpose	drop	helps to prevent vitamin b12 deficiency	# U3
+purpose	keep	helps to enhance memory in adults
+purpose	keep	helps to relieve pain associated with osteoarthritis of the knee
+purpose	keep	helps to reduce the risk of neural tube defects when taken daily prior to becoming pregnant and during early pregnancy
+purpose	keep	could be a complement to a healthy lifestyle that incorporates a calorie reduced diet and regular physical activity for individuals involved in a weight management program
+purpose	keep	helps the body to metabolize carbohydrates proteins and fats
+purpose	keep	used in herbal medicine as supportive therapy for the promotion of healthy glucose levels
+purpose	drop	vitamin mineral supplement	# R4c
+purpose	keep	helps in the development and maintenance of cartilage
+purpose	keep	helps in the absorption and use of calcium	# absorption
+purpose	keep	source of an antioxidant for the maintenance of good health	# U1 keep
+purpose	drop	source of antioxidant s provides antioxidant s	# U1
+purpose	drop	product manufactured based on traditional chinese medicine theory	# R4c
+purpose	keep	to be used with a program of reduced intake of dietary calories and increased physical activity if possible to help in weight management
+purpose	keep	source of vitamin a to help maintain eyesight skin membranes and immune function
+purpose	keep	digestive aid
+purpose	drop	helps to prevent vitamin c deficiency	# U3
+purpose	keep	helps increase the total sleep time aspect of sleep quality in people suffering from sleep restriction or altered sleep schedule e g shift work and jet lag
+purpose	keep	helps support the development of the brain eyes and nerves in children up to 12 years of age
+purpose	keep	helps temporarily to promote alertness and wakefulness and to enhance cognitive performance
+purpose	keep	source of essential amino acids involved in muscle protein synthesis	# role
+purpose	keep	used in herbal medicine to help enhance physical capacity performance in cases of physical stress
+purpose	keep	helps to reduce the risk of developing cataracts
+purpose	keep	helps prevent sunburn
+purpose	keep	helps in the normal function of the immune system
+purpose	keep	helps to improve macular pigment optical density
+purpose	drop	helps to prevent vitamin b6 deficiency	# U3
+purpose	keep	helps to build strong bones and teeth
+purpose	keep	helps re set the body s sleep wake cycle aspect of the circadian rhythm
+purpose	keep	helps in the development and maintenance of bones and teeth especially in childhood adolescence and young adulthood
+purpose	keep	helps to temporarily promote relaxation
+purpose	keep	helps in the development and maintenance of bones cartilage teeth and or gums
+purpose	keep	source of an antioxidant that helps to a fight b protect cells against c reduce the oxidative effect of the oxidative damage caused by cell damage caused by free radicals
+purpose	keep	a factor in maintaining healthy cartilage and or joint health
+purpose	keep	helps in the absorption and use of phosphorus	# absorption
+purpose	keep	source of an antioxidant that decreases the adverse effects of free radicals on normal physiological functions
+purpose	keep	helps in collagen formation to maintain healthy bones cartilage teeth and or gums
+purpose	keep	antioxidant for the maintenance of good health	# U1 keep
+purpose	keep	source of fungal polysaccharides with immunomodulating properties	# role
+purpose	keep	l arginine is a non essential amino acid that is involved in protein synthesis	# role
+purpose	keep	source of an antioxidant that helps to reduce free radicals and lipid oxidation in body tissues
+purpose	keep	helps to maintain normal metabolism of iron
+purpose	keep	source of vitamin a to help in the development and maintenance of night vision
+purpose	keep	source of an electrolyte for the maintenance of good health	# U1 keep
+purpose	keep	provides live microorganisms that temporarily modify gut flora
+purpose	keep	helps the body to metabolize carbohydrates and fats
+purpose	keep	source of essential amino acids for the maintenance of good health	# U1 keep
+purpose	keep	helps support cardiovascular health
+purpose	keep	helps to support emotional aspects of sexual health
+purpose	drop	homeopathic preparation	# R4c
+purpose	keep	helps maintain healthy blood pressure levels
+purpose	keep	helps in energy metabolism and tissue formation
+purpose	keep	helps to support eye health in conditions associated with sunlight damage such as cataracts and age related macular degeneration
+purpose	keep	helps in the process of normal cell division
+purpose	keep	helps to enhance cognitive function in adults
+purpose	keep	helps to promote healthy mood balance
+purpose	keep	helps to maintain good health	# U1 keep
+purpose	keep	provitamin a to help maintain eyesight skin membranes and immune function
+purpose	keep	helps to maintain normal dna synthesis
+purpose	keep	source of branched chain amino acids bcaas which are involved in protein synthesis	# role
+purpose	keep	used in herbal medicine to help relieve the urologic symptoms e g weak urine flow incomplete voiding frequent daytime and night time urination associated with mild to moderate benign prostatic hyperplasia
+purpose	drop	helps to prevent vitamin e deficiency	# U3
+purpose	keep	helps in collagen formation
+purpose	drop	multi vitamin mineral supplement	# R4c
+purpose	keep	helps to maintain normal electrolyte balance
+purpose	keep	adequate calcium and vitamin d throughout life as part of a healthy diet along with physical activity may help prevent bone loss osteoporosis in peri and postmenopausal women in later life
+purpose	keep	helps to reduce the time it takes to fall asleep sleep onset latency aspect of sleep quality in people with delayed sleep phase disorder
+purpose	keep	helps to maintain proper muscle function including the heart muscle
+purpose	keep	helps to assist in muscle cell repair after exercise
+purpose	keep	used in herbal medicine to help relieve premenstrual symptoms
+purpose	keep	probiotics that temporarily modify gut flora
+purpose	keep	helps to maintain eyesight in conditions associated with sunlight damage such as cataracts and age related macular degeneration
+purpose	keep	helps in the development and maintenance of gums
+purpose	drop	digestive enzymes	# R4c
+purpose	keep	helps to maintain cognitive functions
+purpose	keep	helps in energy metabolism and in tissue formation
+purpose	keep	source of vitamin a for the maintenance of good health	# U1 keep
+purpose	keep	helps in energy production
+purpose	keep	helps to reduce the frequency of migraine headaches and associated nausea and vomiting when taken as a prophylactic
+purpose	keep	helps to maintain normal acid base metabolism
+purpose	keep	provitamin a for the maintenance of good health	# U1 keep
+purpose	keep	helps digest proteins
+purpose	keep	provitamin a to help in the development and maintenance of night vision
+purpose	drop	helps to prevent thiamine deficiency	# U3
+purpose	keep	adequate calcium and vitamin d throughout life as part of a healthy diet along with physical activity may reduce the risk of developing osteoporosis in peri and postmenopausal women in later life
+purpose	drop	helps to prevent biotin deficiency	# U3
+purpose	keep	source of omega 6 fatty acids for the maintenance of good health	# U1 keep
+purpose	keep	helps support cognitive health brain function
+purpose	keep	traditionally used in herbal medicine to help relieve sore throat and or other mouth and throat infections
+purpose	keep	used in herbal medicine to support the immune system
+purpose	keep	helps to maintain healthy hair nail mucous membranes and or skin
+purpose	keep	helps lower blood total and ldl cholesterol
+purpose	drop	source of provides antioxidants	# U1
+purpose	keep	antioxidant for the maintenance of eye health
+purpose	keep	helps to reduce joint pain associated with osteoarthritis
+purpose	keep	source of epa and dha for the maintenance of good health	# U1 keep
+purpose	keep	used in herbal medicine to help improve mental and or physical performance after periods of mental and or physical exertion
+purpose	keep	helps in energy metabolism in the body
+purpose	keep	helps to prevent and or reduce the effects of jet lag e g daytime fatigue sleep disturbance for people travelling by plane easterly across two or more time zones
+purpose	keep	source of eicosapentaenoic acid epa and or docosahexaenoic acid dha for the maintenance of good health	# U1 keep
+purpose	keep	could help to temporarily increase satiety feeling of fullness
+purpose	drop	helps to prevent pantothenic acid deficiency	# U3
+purpose	keep	helps maintain healthy cholesterol levels
+purpose	drop	helps to prevent niacin deficiency	# U3
+purpose	keep	helps to maintain normal red blood cells
+purpose	keep	traditionally used in herbal medicine as a diuretic
+purpose	drop	vitamin supplement	# R4c
+purpose	keep	source of alpha linolenic acid ala for the maintenance of good health	# U1 keep
+purpose	drop	helps to prevent riboflavin deficiency	# U3
+purpose	keep	helps to relieve the symptoms and shorten the duration of upper respiratory tract infections
+purpose	keep	temporarily relieves aches and pains of muscles and joints associated with one or more of the following simple backache lumbago strains and sprains involving muscles tendons and or ligaments and arthritis
+purpose	keep	used in herbal medicine to help relieve digestive disturbances dyspepsia
+purpose	keep	helps to prevent iron deficiency anaemia
+purpose	keep	helps to relieve joint pain associated with osteoarthritis of the knee
+purpose	keep	for the maintenance of good health	# U1 keep
+purpose	keep	helps to maintain normal muscle function
+purpose	keep	may help to support a modest reduction in fat mass when used with a program of reduced intake of dietary calories and increased physical activity
+purpose	keep	helps in the maintenance of bones
+purpose	keep	used in herbal medicine for the short term relief of occasional constipation
+purpose	keep	helps to maintain healthy bones hair nail and or skin
+purpose	keep	helps support fat metabolism
+purpose	keep	used in herbal medicine as a hepatoprotectant liver protectant
+purpose	drop	helps to prevent iron deficiency	# U3
+purpose	keep	helps in energy metabolism tissue formation and bone development
+purpose	keep	helps the body to metabolize proteins fats and carbohydrates
+purpose	drop	vitamin and mineral supplement	# R4c
+purpose	keep	may help to support a modest improvement to body composition when used with a program of reduced intake of dietary calories and increased physical activity
+purpose	keep	used in herbal medicine to help s support cognitive function and or reduce mental fatigue in cases of mental stress
+purpose	keep	supportive therapy in the treatment of upper respiratory tract infections e g common colds
+purpose	drop	helps to prevent zinc deficiency	# U3
+purpose	keep	helps support cognitive health and brain function
+purpose	drop	antioxidant	# U1
+purpose	keep	helps to support healthy mood balance during menopause
+purpose	keep	helps the body metabolize carbohydrates fats and proteins
+purpose	keep	helps restore plasma glutamine levels depleted after periods of physical stress e g prolonged exhaustive exercise
+purpose	keep	traditionally used in herbal medicine to help maintain a healthy immune system
+purpose	keep	used in herbal medicine as a tonic to help relieve general debility and or to aid during convalescence
+purpose	keep	helps support immune system health after periods of physical stress
+purpose	keep	helps to support normal early development of the fetal brain and spinal cord
+purpose	keep	helps to support normal early fetal development
+purpose	keep	used in herbal medicine as a capillary blood vessel protectant
+purpose	keep	used in herbal medicine to help maintain a healthy immune system
+purpose	keep	used in aromatherapy to help relieve colds cough
+purpose	keep	excellent source of protein which helps build and repair body tissues
+purpose	drop	helps to prevent folate deficiency	# U3
+purpose	keep	helps to support cognitive health and or brain function
+purpose	keep	provitamin a to help in the development and maintenance of bones and teeth
+purpose	keep	source of an amino acid s involved in muscle protein synthesis	# role
+purpose	keep	improves strength power performance in repetitive bouts of brief highly intense physical activity e g sprints jumping resistance training by increasing muscle intramuscular creatine phosphocreatine energy levels
+purpose	keep	helps support digestive system health after periods of physical stress
+purpose	keep	used in herbal medicine to help maintain cardiovascular health in adults
+purpose	keep	helps relieve the daytime fatigue associated with jet lag
+purpose	keep	helps prevent new acne pimples from forming
+purpose	keep	helps in the normal development and maintenance of bones and teeth
+purpose	drop	an antioxidant	# U1
+purpose	keep	helps to relieve the pain associated with osteoarthritis of the knee
+purpose	keep	helps to reduce the time it takes to fall asleep sleep onset latency aspect of sleep quality in people with delayed sleep phase syndrome
+purpose	keep	helps to maintain normal blood glucose levels
+purpose	keep	helps in the process of normal regulation of cell division and specialisation
+purpose	keep	increases fat free body muscle lean mass size when used in conjunction with a resistance training regimen
+purpose	keep	helps to promote healthy glucose metabolism
+purpose	keep	traditionally used in herbal medicine to help relieve flatulent dyspepsia carminative
+purpose	keep	helps keep skin clear of new acne pimples
+purpose	keep	excellent source of protein which helps build antibodies
+purpose	drop	helps to prevent chromium deficiency	# U3
+purpose	keep	used in aromatherapy as a nervine calmative
+purpose	keep	helps to support prostate health
+purpose	keep	traditionally used in herbal medicine as a hepatoprotectant liver protectant
+purpose	keep	aids in the muscle recovery process by reducing muscle tissue damage associated with a resistance training regimen
+purpose	keep	probiotic that contributes to a natural healthy gut flora
+purpose	keep	helps in the absorption and use of calcium and phosphorous	# absorption
+purpose	keep	helps support muscle tissue repair in individuals involved in resistance training
+purpose	keep	source of an antioxidant that protects the fat in body tissues from oxidation
+purpose	keep	used in herbal medicine to help s to support liver function
+purpose	keep	helps to relieve symptoms related to non complicated chronic venous insufficiency cvi such as sensation of swelling heaviness and tingling of the legs
+purpose	keep	used in herbal medicine to help reduce elevated blood lipid levels hyperlipidaemia in adults
+purpose	keep	used in herbal medicine to aid digestion
+purpose	keep	source of branched chain amino acids for the maintenance of good health	# U1 keep
+purpose	keep	source of vitamin a to help in the development and maintenance of bones and teeth
+purpose	keep	source of antioxidant for the maintenance of good health	# U1 keep
+purpose	drop	vitamin supplement mineral supplement vitamin mineral supplement multi vitamin multi mineral or multi vitamin mineral	# R4c
+purpose	keep	source of carbohydrates to support energy production
+purpose	keep	excellent source of protein for the maintenance of good health	# U1 keep
+purpose	keep	helps to maintain healthy mucous membranes
+purpose	keep	helps to maintain normal function of the thyroid gland
+purpose	keep	used in herbal medicine to help relieve joint pain associated with osteoarthritis
+purpose	keep	traditionally used in herbal medicine as a stimulant laxative
+purpose	drop	multi vitamin supplement	# R4c
+purpose	drop	helps to prevent vitamin a deficiency	# U3
+purpose	keep	in conjunction with conventional therapy helps to reduce the pain of rheumatoid arthritis in adults
+purpose	keep	source of an essential amino acid s involved in muscle protein synthesis	# role
+purpose	keep	protects teeth from acid wear erosion
+purpose	keep	source of vitamin s mineral s vitamin s and mineral s a factor factors in the maintenance of good health	# U1 keep
+purpose	keep	helps maintain cardiovascular health
+purpose	keep	source of linoleic acid for the maintenance of good health	# U1 keep
+purpose	keep	helps reverse the tooth decay process at the earliest stage before it can become a cavity
+purpose	keep	source of an antioxidant that helps protect against oxidative stress
+purpose	keep	helps to reduce the risk of neural tube defects when taken daily at least three months prior to becoming pregnant and during early pregnancy
+purpose	keep	used temporarily as a mild diuretic
+purpose	keep	source of vitamin s mineral s vitamin s and mineral s to support biological functions which play a key role in the maintenance of good health	# U1 keep
+purpose	keep	traditionally used in herbal medicine as a sleep aid in cases of restlessness or insomnia due to mental stress
+purpose	drop	mineral supplement	# R4c
+purpose	keep	used in herbal medicine to promote s bowel movement by direct action on the large intestine
+purpose	keep	source of vitamin s mineral s vitamin s and mineral s a factor factors in normal growth and development
+purpose	keep	source of eicosapentaenoic acid epa docosahexaenoic acid dha and docosapentaenoic acid dpa for the maintenance of good health	# U1 keep
+purpose	keep	magnesium helps to maintain proper muscle function
+purpose	keep	traditionally used in herbal medicine as a nutritive tonic
+purpose	keep	kills harmful bacteria or germs
+purpose	keep	helps to maintain joint health
+purpose	keep	a source of antioxidants for the maintenance of good health	# U1 keep
+purpose	keep	used in herbal medicine to help relieve symptoms associated with menopause such as hot flushes
+purpose	keep	used in aromatherapy to help relieve headache
+purpose	keep	used in aromatherapy to help relieve joint muscle pain associated with sprain strain rheumatoid arthritis
+purpose	keep	used in herbal medicine to help fight off infections especially of the upper respiratory tract
+purpose	keep	helps support and maintain a healthy digestive system
+purpose	keep	used in herbal medicine to help relieve joint inflammation
+purpose	keep	temporarily protects and helps relieve minor skin irritation and itching
+purpose	keep	provides live microorganisms to benefit health and or to confer a health benefit
+purpose	keep	helps support emotional aspects of sexual health
+purpose	keep	traditionally used in herbal medicine to help prevent recurrent urinary tract infections utis
+purpose	keep	used in herbal medicine as a bulk forming laxative
+purpose	keep	traditionally used in herbal medicine to help relieve the symptoms associated with upper respiratory tract infections and catarrhal conditions
+purpose	keep	helps to maintain healthy cartilage
+purpose	keep	helps to maintain normal production of thyroid hormones
+purpose	keep	used in herbal medicine to help support cognitive function and or reduce mental fatigue in cases of mental stress
+purpose	keep	used as a sleep aid
+purpose	keep	traditionally used in ayurveda for memory enhancement
+purpose	drop	sunscreen	# R4c
+purpose	keep	source of fiber for the maintenance of good health	# U1 keep
+purpose	drop	multi vitamin and multi mineral supplement	# R4c
+purpose	keep	source of an amino acid involved in muscle protein synthesis	# role
+purpose	keep	helps to produce red blood cells
+purpose	keep	used in herbal medicine as a hormone normaliser to help stabilise menstrual cycle irregularities
+purpose	keep	helps in the maintenance of bones and teeth
+purpose	keep	factor in the building of healthy cartilage
+purpose	keep	traditionally used in ayurveda as rasayana rejuvenative tonic
+purpose	keep	traditionally used in herbal medicine to help relieve digestive upset disturbances including lack of appetite nausea digestive spasms indigestion dyspepsia and flatulent colic carminative
+purpose	keep	used in aromatherapy as a carminative antispasmodic for symptomatic relief of digestive discomfort
+risk	drop	consult a health care practitioner if symptoms persist or worsen	# Q-A
+risk	keep	consult a health care practitioner prior to use if you are pregnant or breastfeeding
+risk	keep	do not use if you are pregnant or breastfeeding
+risk	drop	keep out of reach of children	# R4a
+risk	keep	if you are pregnant or breastfeeding do not use this product
+risk	keep	if you are taking prescription medications consult a health care practitioner prior to use
+risk	drop	consult a health care practitioner if symptoms worsen	# Q-A
+risk	keep	if you are pregnant or breastfeeding consult a health care practitioner prior to use
+risk	drop	for external use only	# Q-A
+risk	keep	consult a health care practitioner prior to use if you have diabetes
+risk	keep	consult a health care practitioner before use if you are pregnant or breastfeeding
+risk	keep	consult a health care practitioner prior to use if you are taking blood thinners
+risk	drop	consult a health care practitioner if symptoms persist	# Q-A
+risk	keep	do not use if pregnant or breastfeeding
+risk	drop	if symptoms persist or worsen or if new symptoms develop consult a health care practitioner	# Q-A
+risk	keep	hypersensitivity e g allergy has been known to occur in which case discontinue use
+risk	drop	if symptoms persist or worsen consult a health care practitioner	# Q-A
+risk	keep	do not use if you are allergic to plants of the asteraceae compositae daisy family
+risk	keep	hypersensitivity allergy is known to occur in which case discontinue use
+risk	keep	consult a health care practitioner prior to use if you are taking blood pressure medication
+risk	drop	if symptoms persist or worsen or if new symptoms develop discontinue use and consult a health care practitioner	# Q-A
+risk	keep	some people may experience drowsiness
+risk	keep	hypersensitivity allergy has been known to occur in which case discontinue use
+risk	drop	avoid contact with eyes	# R4b
+risk	keep	ensure to drink enough fluid before during and after exercise
+risk	keep	do not use if you are taking health products that affect blood coagulation e g blood thinners clotting factor replacements acetylsalicylic acid ibuprofen fish oils vitamin e as this may increase the risk of spontaneous bleeding
+risk	keep	do not use if you are pregnant
+risk	keep	consult a health care practitioner prior to use if you have an iron deficiency
+risk	keep	some people may experience insomnia anxiety or headaches in which case discontinue use
+risk	keep	hypersensitivity such as allergy has been known to occur in which case discontinue use
+risk	keep	consult a health care practitioner prior to use if you are taking medications for diabetes high blood pressure or seizures
+risk	keep	exercise caution if operating heavy machinery driving a motor vehicle or involved in activities requiring mental alertness
+risk	keep	consult a health care practitioner prior to use if you are taking blood thinners or digoxin
+risk	drop	keep out of the reach of children	# R4a
+risk	drop	there is enough drug in this package to seriously harm a child	# R4a
+risk	drop	if seal around cap is broken or missing do not use	# R4a
+risk	keep	people sensitive to nicotinic acid may experience flushing of the skin that is generally mild and transient
+risk	keep	consult a health care practitioner prior to use if you are breastfeeding
+risk	keep	consult a health care practitioner prior to use if you have a liver disorder or develop symptoms of liver trouble such as abdominal pain dark urine or jaundice
+risk	keep	this product is not intended as a substitute for sleep
+risk	keep	if you have diabetes consult a health care practitioner prior to use
+risk	keep	aids lymphoma patients undergoing long term corticosteroid treatment do not use this product
+risk	keep	consult a health care practitioner prior to use if you are following a low protein diet
+risk	drop	if symptoms persist or worsen consult your health care practitioner	# Q-A
+risk	keep	for adult use only
+risk	keep	consumption with alcohol other drugs or natural health products with sedative properties is not recommended
+risk	keep	zinc supplementation can cause a copper deficiency
+risk	keep	consult a health care practitioner prior to use if you are pregnant
+risk	drop	consulter un praticien de soins de sant si les sympt mes persistent ou s aggravent	# Q-A
+risk	keep	hypersensitivity such as allergy has been known to occur in which case discontinue use immediately
+risk	keep	consumption with alcohol other medications or natural health products with sedative properties is not recommended
+risk	keep	consult a health care practitioner prior to use if you have stomach ulcers or excess stomach acid
+risk	keep	if you are taking blood thinners consult a health care practitioner prior to use
+risk	keep	aids lymphoma patients undergoing long term corticosteroid treatment
+risk	keep	if symptoms of digestive upset e g diarrhea occur worsen or persist beyond 3 days discontinue use and consult a health care practitioner
+risk	keep	consumption with natural health products e g bitter orange extract synephrine octopamine ephedra or other drugs e g ephedrine which increase blood pressure is not recommended
+risk	keep	if irritation persists consult a health care practitioner
+risk	keep	may result in weight gain
+risk	keep	consult a health care practitioner prior to use if you have gallstones or a bile duct obstruction
+risk	keep	may cause mild gastrointestinal disturbances
+risk	keep	if you are pregnant or breastfeeding consult a healthcare practitioner before using this product
+risk	keep	consult a health care practitioner prior to use if you have a liver disorder
+risk	keep	consult a health care practitioner prior to use if you are taking antidepressant medications
+risk	keep	some people may experience mild gastrointestinal bloating constipation or indigestion
+risk	drop	keep away from children	# R4a
+risk	keep	consult a health care practitioner prior to use if you are taking lithium
+risk	keep	hypersensitivity has been known to occur in which case discontinue use
+risk	keep	if you are pregnant or breastfeeding consult your health care practitioner prior to use
+risk	keep	consult a health care practitioner if you are pregnant or breastfeeding
+risk	keep	consumption with other caffeine containing products e g medications coffee tea colas cocoa guarana mat is not recommended
+risk	keep	if you have fever vomiting bloody diarrhoea or severe abdominal pain consult a health care practitioner prior to use
+risk	keep	consult a health care practitioner prior to use if you are allergic to bee products poplar tree products or balsam of peru
+risk	keep	if you experience nausea dizziness headache or an allergic reaction discontinue use
+risk	keep	do not use if you have high blood pressure
+risk	keep	hypersensitivity such as an allergy has been known to occur in which case discontinue use
+risk	drop	consult a healthcare practitioner if symptoms persist or worsen	# Q-A
+risk	drop	if accidental ingestion occurs seek urgent medical attention or contact a poison control center	# R4a
+risk	drop	consult a health care practitioner if sleeplessness persists continuously for more than 3 weeks chronic insomnia	# Q-A
+risk	keep	if you are pregnant or breast feeding do not use this product
+risk	drop	if overdose or accidental ingestion occurs call a poison control center immediately	# R4a
+risk	keep	consult a health care practitioner prior to use if you have a kidney disorder
+risk	keep	if you are pregnant do not use this product
+risk	keep	if you are pregnant breastfeeding do not use this product
+risk	keep	do not use if you have difficulty swallowing
+risk	keep	some people may experience gastrointestinal discomfort such as diarrhea
+risk	keep	consult a health care practitioner prior to use if you have high blood pressure glaucoma and or detrusor instability overactive bladder syndrome
+risk	keep	consult a health care practitioner prior to use if you have a history of kidney stones
+risk	drop	if swallowed get medical help or contact a poison control center right away	# R4a
+risk	keep	stop use and seek medical attention immediately if you experience dizziness confusion muscle weakness or pain abnormal heart beat and or difficulty breathing
+risk	keep	consult a health care practitioner prior to use to exclude a diagnosis of prostate cancer
+risk	drop	there is enough iron in this package to seriously harm a child	# R4a
+risk	keep	if you have epilepsy or asthma consult a health care practitioner prior to use
+risk	keep	do not use if you have had a heart attack myocardial infarction
+risk	drop	if symptoms worsen consult a health care practitioner	# Q-A
+risk	keep	consult a health care practitioner prior to use if you have any type of acute infection
+risk	keep	some people may experience diarrhoea
+risk	keep	discontinue use and consult a health care practitioner if symptoms of digestive upset e g diarrhoea occur worsen or persist beyond 3 days
+risk	keep	nausea vomiting and diarrhoea have been known to occur in which case discontinue use and consult a health care practitioner
+risk	keep	avoid prolonged exposure to sunlight ultraviolet light uv or uv therapy
+risk	keep	may cause temporary gas and or bloating
+risk	keep	do not use if you are taking thiazide diuretics cardiac glycosides corticosteroids stimulant laxatives or other medications which may aggravate electrolyte imbalance
+risk	keep	consult a health care practitioner prior to use if you have a liver disorder or develop symptoms of liver trouble
+risk	keep	do not use if you have hypokalemia high blood pressure or a kidney or cardiovascular disorder
+risk	drop	rinse with water to remove	# R4b
+risk	drop	use only as directed	# Q-A
+risk	keep	reduce dose or discontinue use if you experience abdominal pain cramps spasms and or diarrhoea
+risk	keep	if you are breastfeeding consult a health care practitioner prior to use
+risk	keep	hypersensitivity is known to occur in which case discontinue use
+risk	drop	when using this product keep out of eyes	# R4b
+risk	keep	consult a health care practitioner prior to use if you have faecal impaction or symptoms such as abdominal pain nausea vomiting or fever
+risk	keep	take a few hours before or after taking other medications
+risk	keep	consult a healthcare practitioner prior to use if you are pregnant or breastfeeding
+risk	keep	discontinue use if excessive skin irritation develops or increases
+risk	keep	do not use if you have scleroderma
+risk	keep	diuretic effect may occur
+risk	keep	rashes and or burning discomfort have been known to occur in which case discontinue use
+risk	keep	if you have a milk allergy do not use this product
+risk	drop	avoid contact with eyes if contact occurs rinse thoroughly with water	# R4b
+risk	drop	consult a health care practitioner if your cardiovascular condition worsens	# Q-A
+risk	drop	do not use if safety seal is broken	# R4a
+risk	drop	for health care practitioner dispensing only	# R4a
+risk	keep	consult a health care practitioner immediately if you experience chest pain vomiting or difficulty in swallowing or breathing after taking this product
+risk	drop	in such a case discontinue use	# empty
+risk	keep	consult a health care practitioner prior to use if you have an auto immune disorder
+risk	keep	rare allergic reactions have been known to occur in which case discontinue use
+risk	drop	flammable	# R4a
+risk	drop	this product contains milk by products derivatives	# R4b
+risk	keep	if you have high blood pressure consult a health care practitioner prior to use
+risk	keep	some people may experience gastrointestinal upset
+risk	keep	mild gastrointestinal symptoms nausea vomiting or cramping have been known to occur in which case discontinue use
+risk	keep	if you experience irritability or insomnia discontinue use
+risk	drop	if contact occurs rinse thoroughly with water	# R4b
+risk	keep	discontinue use if you develop symptoms of liver trouble
+risk	keep	do not take if you are pregnant or breastfeeding
+risk	keep	consult a health care practitioner prior to use if you are taking antiplatelet medication or blood thinners
+risk	drop	if this occurs only one product should be used unless directed by a health care practitioner	# empty
+risk	keep	discontinue use if skin irritation develops or increases
+risk	keep	some people may experience diarrhea nausea vomiting and abdominal pain
+risk	keep	some people may experience mild gastrointestinal disturbances such as diarrhoea abdominal pain heartburn nausea and vomiting in which case discontinue use
+risk	keep	consult a health care practitioner prior to use if you suffer from a cardiovascular disease and are attempting an increase in physical activity
+risk	keep	using other topical acne products at the same time or immediately following use of this product may increase dryness or irritation of the skin
+risk	keep	consult a health care practitioner prior to use if you have cancer
+risk	drop	if symptoms persist continuously for more than 4 weeks chronic insomnia consult your health care practitioner	# Q-A
+risk	keep	if you have liver or kidney disease consult a health care practitioner prior to use
+risk	drop	store in airtight container protected from light	# R4a
+risk	keep	if you have bipolar disorder or bipolar spectrum disorder do not use this product
+risk	keep	do not use if you have diabetes mellitus in which blood sugar is difficult to regulate
+risk	keep	discontinue use and consult a health care practitioner if you show signs of weakness oral ulcers or abdominal pain accompanied by severe muscle pain or if you experience skin changes
+risk	keep	do not use on damaged or broken skin
+risk	keep	do not use if you have cvd diabetes metabolic syndrome or insulin resistance
+risk	keep	do not apply to wounds or damaged skin
+risk	keep	consult a health care practitioner prior to use if you are taking thiazide diuretics corticosteroids licorice root or other medications or health products which may aggravate electrolyte imbalance
+risk	keep	consult a health care practitioner prior to use if you have gallstones
+risk	drop	if contact occurs flush eyes with water	# R4b
+risk	keep	consumption with alcohol other medications or health products with sedative properties is not recommended
+risk	drop	if symptoms persist consult a health care practitioner	# Q-A
+risk	drop	store in a cool dry place	# R4a
+risk	keep	for prolonged use consult a health care practitioner
+risk	keep	consult a health care practitioner prior to use if you have a history of non melanoma skin cancer
+risk	keep	if you are pregnant or breastfeeding do not use
+risk	keep	ensure to adequately hydrate before during and after exercise
+risk	keep	do not drive or use machinery for 5 hours after taking melatonin
+risk	keep	if you are taking one of the following medications consult a health care practitioner prior to use anticoagulant anticonvulsant blood pressure medications immunosuppressive medications sedative hypnotic or psychotropic medications or steroids
+risk	keep	may cause a flushing tingling and or prickling sensation of the skin in which case reduce the dose
+risk	keep	consult a health care practitioner prior to use if you have a renal kidney disease or if you are following a low protein diet
+risk	keep	consult a health care practitioner prior to use if you are taking carbidopa or drugs supplements with serotonergic activity
+risk	keep	hypersensitivity allergy can occur in which case discontinue use
+risk	keep	if you are pregnant or breastfeeding consult a healthcare practitioner prior to use
+risk	keep	if you have broken irritated or sensitive skin do not use this product
+risk	keep	if you have liver or kidney disease or if you have been instructed to follow a low protein diet consult a health care practitioner prior to use
+risk	keep	do not use if you are pregnant or breast feeding
+risk	keep	consult a health care practitioner prior to use if you have cardiovascular disease or diabetes
+risk	keep	consult a health care practitioner prior to use if you are taking medications which inhibit peristaltic movement e g opioids loperamide
+risk	keep	do not use if you have a history of systemic lupus erythematosus
+risk	keep	hypersensitivity such as allergy has been known to occur following inhaled and or ingested psyllium in which case discontinue use
+risk	keep	consult health care practitioner for prolonged use
+risk	keep	consult a health care practitioner prior to use if you are taking hormone containing medications such as progesterone preparations oral contraceptives or hormone replacement therapy
+risk	keep	if you are pregnant or breastfeeding do not use unless directed by your health care practitioner
+risk	keep	this product may cause mild gastrointestinal disturbances
+risk	keep	consult a health care practitioner prior to use if you have symptoms such as abdominal pain nausea vomiting or fever as these could be signs of abnormal constrictions of the gastrointestinal tract diseases of the oesophagus and or the superior opening of the stomach cardia potential or existing intestinal blockage paralysis of the intestine megacolon faecal impaction inflamed bowel or appendicitis
+risk	keep	headaches heartburn bloating and hypersensitivity e g allergy have been known to occur in which case discontinue use
+risk	keep	do not use if you are experiencing nausea fever vomiting bloody diarrhoea or severe abdominal pain
+risk	keep	if you are taking hormone replacement therapy hrt or birth control pills consult a health care practitioner prior to use
+risk	keep	if you are taking antidepressant medication consult a health care practitioner prior to use
+risk	keep	consult your health care practitioner prior to use if you are taking medication for cardiovascular diseases erectile dysfunction and or blood thinners
+risk	keep	do not use if you have a bile duct obstruction
+risk	keep	if you are taking antidepressants consult a health care practitioner prior to use
+risk	drop	do not swallow	# R4b
+risk	keep	consumption of goldenseal with alcohol other medications and or natural health products with sedative properties is not recommended
+risk	keep	if you have allergy to latex or fruits such as avocado banana chestnut passion fruit fig melon mango kiwi pineapple peach and tomato consult a health care practitioner prior to use
+risk	keep	consult a health care practitioner prior to use if you have a kidney disorder and or diabetes
+risk	keep	ensure you are up to date on mammograms and gynaecological evaluations prior to use
+risk	keep	consult a health care practitioner prior to use if you are taking blood thinners or protease inhibitors
+risk	keep	hypersensitivity allergy has been known to occur with shellfish if this occurs discontinue use
+risk	keep	if symptoms of digestive upset e g diarrhoea occur worsen or persist beyond 3 days discontinue use and consult a health care practitioner
+risk	drop	keep away from open flame and sources of heat	# R4a
+risk	keep	exercise caution if operating heavy machinery driving a motor vehicle or involved in activities requiring mental alertness within 2 hours of consumption
+risk	keep	consult a health care practitioner prior to use if your goal is to achieve weight loss
+risk	drop	if symptoms persist or worsen or if new symptoms develop discontinue use and consult a health care practitioner or traditional chinese medicine practitioner	# Q-A
+risk	keep	not intended for use by persons under 18
+risk	keep	if you have a gastrointestinal lesion ulcer are taking an anticoagulant blood thinner anti inflammatory or antibiotic or are having surgery consult a health care practitioner prior to use
+risk	keep	discontinue use and consult a health care practitioner if irritation develops
+risk	keep	consult a health care practitioner for prolonged use
+risk	keep	hypersensitivity allergy has been known to occur to acai or plants of the arecaeae family
+risk	keep	if you have one of the following conditions consult a health care practitioner prior to use asthma cardiovascular disease chronic kidney disease depression diabetes or hypoglycaemia hormonal disorder immune system disease liver disease migraine or seizure disorders
+risk	keep	consult a health care practitioner prior to use if you are taking cardiac glycosides such as digitalis digoxin or blood pressure medication
+risk	keep	some people may experience diarrhea
+risk	keep	avoid exposure of applied area s to the sun
+risk	keep	do not use if you are taking immunosuppressive drugs
+risk	keep	if you suffer from any psychological disorder and or condition such as frequent anxiety or depression consult a healthcare practitioner prior to use
+risk	drop	none	# empty
+risk	keep	consult a health care practitioner prior to use if you are taking immunosuppressants
+risk	keep	if you have heart disease high or low blood pressure kidney or liver disorder diabetes or edema swelling of hands face and feet or are taking products containing diuretics do not use
+risk	keep	may cause digestive problems
+risk	keep	consult a health care practitioner prior to use if you have a kidney disorder or are taking cardiac medications such as cardiac glycosides or antiarrhythmic medications
+risk	keep	do not use if you are experiencing a sudden change in bowel habits that has persisted for more than 2 weeks undiagnosed rectal bleeding or failure to defaecate following the use of another laxative product
+risk	keep	consult a health care practitioner for use beyond 6 weeks
+risk	keep	do not use if you currently have or previously had breast cancer and or breast tumours or if you have a predisposition to breast cancer as indicated by an abnormal mammogram and or biopsy or a family member with breast cancer
+risk	keep	if you are taking prescription medication consult a healthcare practitioner prior to use as resveratrol may alter the effectiveness of these medications
+risk	drop	consult a health care practitioner if symptoms worsen or if laxative effect does not occur within seven days	# Q-A
+risk	drop	do not use if seal is broken	# R4a
+risk	keep	if you have serious or major conditions any type of acute infection deficiency or excess consult a health care practitioner prior to use
+risk	drop	consult a health care practitioner if migraine frequency increases and associated nausea and vomiting persist or worsen	# Q-A
+risk	keep	if you have a gastrointestinal lesion ulcer are taking an anticoagulant blood thinner or an anti inflammatory or are having surgery consult a health care practitioner prior to use
+risk	keep	do not use if pregnant or nursing
+risk	keep	consult a health care practitioner prior to use if you have liver or kidney disease or if you have been instructed to follow a low protein diet
+risk	keep	if you are taking prescription medication consult a health care practitioner prior to use as resveratrol may alter the effectiveness of these medications
+risk	keep	if you have a liver disease a kidney disease or a seizure disorder consult a healthcare practitioner prior to use
+risk	drop	consult a healthcare practitioner if symptoms worsen or last for more than 7 days	# Q-A
+risk	drop	do not bandage	# R4b
+risk	drop	if symptoms persist or worsen discontinue use and consult a health care practitioner	# Q-A
+risk	keep	folate supplementation can mask a vitamin b12 deficiency
+risk	keep	loose stools flatulence diarrhea and abdominal discomfort have been reported
+risk	drop	avoid contact with the eyes	# R4b
+risk	drop	n a	# empty
+risk	keep	some people may experience constipation diarrhoea and or vomiting
+risk	keep	avoid using two 2 hours prior to or until four 4 hours after taking other medications
+risk	keep	if rash occurs discontinue use and consult a health care practitioner
+risk	keep	consult a health care practitioner prior to use if you are obese or have cardiovascular disease cvd risk factors e g high blood pressure high cholesterol and or triglycerides
+risk	keep	hypersensitivity has been known to occur
+risk	drop	avoid contact with eyes and mucous membranes	# R4b
+risk	keep	do not use if you are allergic to anethole or plants of the apiaceae carrot family
+risk	keep	do not exceed recommended dose
+risk	keep	if you are taking any other medications or natural health products consult a health care practitioner prior to use as black pepper piperine may alter their effectiveness
+risk	keep	do not exceed recommended dosage
+risk	keep	allergic reactions have been known to occur in which case discontinue use
+risk	keep	consult a health care practitioner prior to use if you have a hormonal disorder diabetes liver or kidney disease cerebral palsy seizure disorders migraine depression and or hypertension or if you are taking blood pressure or sedative hypnotic medications
+risk	keep	discontinue use and consult a health care practitioner if you experience breast pain discomfort and or tenderness or if you experience a recurrence of menstruation and or uterine spotting
+risk	keep	if you experience chest pain vomiting or difficulty swallowing or breathing after taking the product seek immediate medical attention
+risk	keep	laxative effect may occur in which case discontinue use
+risk	keep	consult a health care practitioner prior to use if you have nausea fever vomiting bloody diarrhoea or severe abdominal pain
+risk	keep	consult a health care practitioner prior to use if you have cardiovascular disease
+risk	keep	discontinue use if allergic reaction occurs
+risk	keep	hypersensitivity allergy may occur in which case discontinue use
+risk	keep	if you are taking immunosuppressants consult a health care practitioner prior to use
+risk	keep	do not exceed the recommended daily dose
+risk	drop	consult a health care practitioner if symptoms worsen or persist	# Q-A
+risk	keep	if you have liver or gall bladder diseases and or intestinal obstruction consult a health care practitioner prior to use
+risk	keep	if you have nausea fever vomiting bloody diarrhoea or severe abdominal pain consult a health care practitioner prior to use
+risk	keep	do not use if you have liver or gall bladder disorders and or bowel obstruction
+risk	drop	consult a traditional chinese medicine practitioner or your health care practitioner if symptoms persist or worsen	# Q-A
+risk	keep	caffeine has been shown to reduce blood flow to the heart muscle during exercise which might lead to cardiovascular complications such as chest pain and irregular heartbeat even in healthy individuals
+risk	keep	consult a health care practitioner prior to use if you have depression and or related diseases
+risk	keep	if you have kidney stones consult a health care practitioner prior to use
+risk	keep	consult a health care practitioner prior to use if you are undergoing hormone replacement therapy hrt or taking birth control medication
+risk	keep	according to tcm do not use in cases of yin deficiency with heat signs heat excess or in the absence of significant qi deficiency
+risk	keep	consult a health care practitioner prior to use if you are taking other medications
+risk	keep	consult a health care practitioner prior to use if you have high blood pressure
+risk	keep	do not exceed the recommended dose
+risk	keep	if you have a progressive systemic disease such as tuberculosis collagenosis multiple sclerosis aids and or hiv infection consult a health care practitioner prior to use
+risk	keep	do not use with other potassium containing supplements or with potassium containing salt substitutes
+risk	keep	crohn s disease myasthenia gravis multiple sclerosis rheumatoid arthritis systemic lupus erythematosus hiv aids etc or if you are taking immunosuppressants consult a health care practitioner prior to use
+risk	drop	this product has come into contact with milk and soy	# R4b
+risk	keep	if rash or irritation occurs discontinue use
+risk	keep	if you are taking antibiotics do not use this product
+risk	drop	do not use if the cap or seal is damaged	# R4a
+risk	keep	if you have fever vomiting bloody diarrhea or severe abdominal pain consult a health care practitioner prior to use
+risk	keep	if you experience sweating paleness chills headache dizziness and or confusion discontinue use and consult a healthcare practitioner as these may be symptoms of serious low blood sugar
+risk	drop	ne pas laisser la port e des enfants	# R4a
+risk	keep	do not use if you have abnormal constrictions of the gastrointestinal tract potential or existing intestinal blockage atonic bowel appendicitis inflammatory colon disease e g
+risk	keep	hypersensitivity allergy has been known to occur in such a case discontinue use
+risk	keep	consult a health care practitioner before use if you are pregnant or breastfeeding consult a health care practitioner if symptoms persist or worsen
+risk	keep	consult a health care practitioner prior to use if you have stomach ulcers or inflammation
+risk	keep	if you are taking nitroglycerin do not use this product
+risk	keep	consult a health care practitioner prior to use if you have blood pressure problems
+risk	drop	discontinue use and consult a health care practitioner if symptoms persist or worsen	# Q-A
+risk	keep	if you have an autoimmune disorder consult a health care practitioner prior to use
+risk	keep	if you are pregnant of breastfeeding consult a health care practitioner prior to use
+risk	keep	discontinue use and consult a health care practitioner if you experience breast pain discomfort and or tenderness
+risk	keep	do not use product during pregnancy and breastfeeding
+risk	drop	external use only	# Q-A
+risk	keep	consult a health care practitioner prior to use if you are pregnant or breast feeding

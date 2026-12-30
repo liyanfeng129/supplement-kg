@@ -1,0 +1,581 @@
+{
+ "built_by": "docs/spec-0014-review-cases.py",
+ "cases": [
+  {
+   "case_id": "label:45378",
+   "dsld_id": 45378,
+   "body": "Product name: Total Protein Creamy Vanilla\nIngredient rows:\n  - Calories [Nutrition Facts line]\n    - Calories from Fat [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n    - Saturated Fat [Nutrition Facts line]\n  - Cholesterol [Nutrition Facts line]\n  - Total Carbohydrates [Nutrition Facts line]\n    - Dietary Fiber [Nutrition Facts line]\n    - Sugar [Nutrition Facts line]\n  - Protein [Nutrition Facts line]\n  - Calcium (mineral; group: Calcium)\n  - Sodium [Nutrition Facts line]\nOther ingredients: Total Protein Matrix Blend, Dextrin, Natural and Artificial flavors, non-fat dry Milk, Fiber Matrix Blend, Silica, Sucralose, Acesulfame-K, ProHydrolase(R)\nClaims:\n  - P: promote recovery\n  - P: help build strong muscles\nActive ingredient: Calcium (group: Calcium)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "no",
+   "claude_note": "protein shake; Calcium is a panel line"
+  },
+  {
+   "case_id": "label:286726",
+   "dsld_id": 286726,
+   "body": "Product name: Orajel Baby Cooling Tablets for Teething\nIngredient rows:\n  - Vitamin D (vitamin; group: Vitamin D (cholecalciferol))\nOther ingredients: Glucose Syrup, Dried, Microcrystalline Cellulose, Natural and Artificial flavors, Magnesium Stearate, Chamomile extract\nClaims:\n  - P: may help soothe infants who may be teething upset cranky or fussy\n  - P: vitamin d for healthy tooth support\n  - R: if your child has a medical condition or is on medication please consult a physician before using this product\n  - R: stop use and ask a doctor if symptoms persist for more than days if irritation persists or if inflammation fever or infection develops\n  - R: in case of overdose or allergic reaction get medical help or contact a poison control center right away\nActive ingredient: Vitamin D (group: Vitamin D (cholecalciferol))",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "unsure",
+   "claude_note": "teething tablets: vitamin D row, chamomile other; the claims are about teething"
+  },
+  {
+   "case_id": "label:229940",
+   "dsld_id": 229940,
+   "body": "Product name: Original Daily Psyllium Fiber\nIngredient rows:\n  - Calories [Nutrition Facts line]\n  - Total Carbohydrates [Nutrition Facts line]\n    - Dietary Fiber [Nutrition Facts line]\n    - Soluble Fiber [Nutrition Facts line]\n  - Iron (mineral; group: Iron)\nOther ingredients: Psyllium Hydrophilic Mucilloid\nClaims:\n  - P: helps support regularity and digestive health\n  - P: bulk forming laxative\n  - P: relief of occasional constipation and aid in regularity\n  - R: taking this product without adequate fluid may cause it to swell and block your throat or esophagus and may cause choking\n  - R: do not take this product if you have difficulty in swallowing\nActive ingredient: Iron (group: Iron)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "no",
+   "claude_note": "psyllium fiber product; Iron is incidental"
+  },
+  {
+   "case_id": "label:312790",
+   "dsld_id": 312790,
+   "body": "Product name: Rice Fiber First\nIngredient rows:\n  - R.F. Proprietary Blend (TBD; group: TBD)\n    - RiceFiberRx (TBD; group: TBD)\n    - Apple Pectin (fiber; group: Pectin)\n    - Methylcellulose (other; group: Methyl cellulose)\n    - stabilized Rice Bran derivative (fiber; group: Rice Bran)\nOther ingredients: Calcium Carbonate, Stearic Acid, Magnesium Stearate\nClaims:\n  - P: helps to support healthy weight management\n  - P: bowel regularity\n  - P: gastro intestinal bowel health\n  - R: or as directed by your healthcare professional\nActive ingredient: R.F. Proprietary Blend (group: none)",
+   "set": "full_notyes",
+   "qwen": "not yes",
+   "claude": "unsure",
+   "claude_note": "proprietary blend row (RiceFiberRx, pectin, methylcellulose, rice bran)"
+  },
+  {
+   "case_id": "label:188768",
+   "dsld_id": 188768,
+   "body": "Product name: Damian Alcohol-Free\nIngredient rows:\n  - Damiana (Turnera diffusa) leaf extract (botanical; group: Damiana)\nOther ingredients: Vegetable Glycerin, purified Water\nClaims:\n  - P: promotes overall health wellbeing\n  - R: do not use if pregnant or nursing\nActive ingredient: Damiana (Turnera diffusa) leaf extract (group: Damiana)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:253568",
+   "dsld_id": 253568,
+   "body": "Product name: Alfalfa\nIngredient rows:\n  - Total Fat [Nutrition Facts line]\n    - Saturated Fat [Nutrition Facts line]\n  - Total Cholesterol [Nutrition Facts line]\n    - Dietary Fiber [Nutrition Facts line]\n    - Sugar [Nutrition Facts line]\n  - Protein [Nutrition Facts line]\n  - Vitamin C (vitamin; group: Vitamin C)\nOther ingredients: Alfalfa Grass\nClaims:\n  - R: this product is not intended for use by those with a serious medical condition or pregnant or lactating women\n  - R: consult your physician before use\nActive ingredient: Vitamin C (group: Vitamin C)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "no",
+   "claude_note": "Alfalfa product; Vitamin C row is incidental"
+  },
+  {
+   "case_id": "label:285722",
+   "dsld_id": 285722,
+   "body": "Product name: Nobiletin Capsules 250 mg\nIngredient rows:\n  - Citrus Aurantium Fruit Extract (botanical; group: Bitter orange)\nOther ingredients: Microcrystalline Cellulose, Magnesium Stearate, Vegetable Cellulose\nClaims:\n  - R: do not take this or any other supplement if under the age of 18 pregnant or nursing a baby or if you have any known or suspected medical conditions and or taking prescription drug s or otc medication s\nActive ingredient: Citrus Aurantium Fruit Extract (group: Bitter orange)",
+   "set": "full_notyes",
+   "qwen": "not yes",
+   "claude": "yes",
+   "claude_note": "nobiletin is a constituent of Citrus aurantium peel"
+  },
+  {
+   "case_id": "label:324316",
+   "dsld_id": 324316,
+   "body": "Product name: Lai Fu Zi Alcohol Free\nIngredient rows:\n  - Raphanus sativus Seed Extract, Dry (botanical; group: Radish)\nOther ingredients: Glycerin, Water\nClaims:\n  - R: consult a physician before giving to children under 18 before using during pregnancy if nursing or if you are on any medications\nActive ingredient: Raphanus sativus Seed Extract, Dry (group: Radish)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:201543",
+   "dsld_id": 201543,
+   "body": "Product name: Synthovial Seven Non-Flavor\nIngredient rows:\n  - Hyaluronic Acid (non-nutrient/non-botanical; group: Hyaluronic acid)\nOther ingredients: normal Saline\nClaims:\n  - P: supports the production of ha in the body to lubricate joints and cartilage hydrate skin and facilitate eye health\n  - P: results in healthy ha levels supercharging your joint skin and eye health\n  - P: healthy joints and normal mobility\nActive ingredient: Hyaluronic Acid (group: Hyaluronic acid)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:25794",
+   "dsld_id": 25794,
+   "body": "Product name: Gokshura\nIngredient rows:\n  - organic tribulus fruit (Tribulus terrestris Linn.) standardized extract (botanical; group: Tribulus)\n  - organic tribulus aerial powder (botanical; group: Tribulus)\nOther ingredients: none\nClaims:\n  - P: supports normal urinary tract function\n  - P: supports the normal flow of urine\n  - P: supports normal kidney function\n  - R: keep out of direct light and out of the reach of children\nActive ingredient: organic tribulus fruit (Tribulus terrestris Linn.) standardized extract, organic tribulus aerial powder (group: Tribulus)",
+   "set": "full_cluster",
+   "qwen": "not yes",
+   "claude": "yes",
+   "claude_note": "Gokshura is the Sanskrit name of Tribulus"
+  },
+  {
+   "case_id": "label:63016",
+   "dsld_id": 63016,
+   "body": "Product name: Probiotic Gummies Plus Fiber\nIngredient rows:\n  - Calories [Nutrition Facts line]\n  - Total Carbohydrates [Nutrition Facts line]\n    - Dietary Fiber [Nutrition Facts line]\n    - Sugar [Nutrition Facts line]\n  - BC30 Bacillus coagulans GBI-30, 6086 (bacteria; group: Bacillus Coagulans)\nOther ingredients: Fructooligosaccharides, Sugar, Corn Syrup, Gelatin, Lactic Acid, Citric Acid, Natural Flavors, Colors, Pectin\nClaims:\n  - P: supports your overall digestive health\n  - P: promote digestive and immune health\n  - P: provide digestive and immune health benefits\n  - R: if pregnant lactating or on prescribed medication consult your physician before using\nActive ingredient: BC30 Bacillus coagulans GBI-30, 6086 (group: Bacillus Coagulans)",
+   "set": "full_notyes",
+   "qwen": "not yes",
+   "claude": "no",
+   "claude_note": "prompt rule: 'fiber + probiotic' is a mixture"
+  },
+  {
+   "case_id": "label:75033",
+   "dsld_id": 75033,
+   "body": "Product name: Vitamin B-1 300 mg\nIngredient rows:\n  - Thiamine (vitamin; group: Thiamin)\nOther ingredients: Cellulose, whole Brown Rice powder\nClaims:\n  - P: essential for proper nerve muscle function\nActive ingredient: Thiamine (group: Thiamin)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:266448",
+   "dsld_id": 266448,
+   "body": "Product name: Formula 183\nIngredient rows:\n  - Glucosamine Sulfate 2KCl (non-nutrient/non-botanical; group: Glucosamine Sulfate)\nOther ingredients: Vegetable Cellulose, Gelatin, Vegetable Magnesium Stearate\nClaims:\n  - P: helps promote cartilage regeneration and healthy joints\n  - R: do not take this product if you are pregnant nursing or allergic to shell fish\nActive ingredient: Glucosamine Sulfate 2KCl (group: Glucosamine Sulfate)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:66081",
+   "dsld_id": 66081,
+   "body": "Product name: ImmunotiX 500\nIngredient rows:\n  - Whole Glucan Particle (fiber; group: Beta-Glucans)\nOther ingredients: Dicalcium Phosphate Anhydrous, HPMC, Stearic Acid, Magnesium Stearate, Silica, Medium-Chain Triglyceride Oil\nClaims:\n  - P: ongoing immune support\n  - P: fast acting immune support\n  - P: primes and mobilizes the cells that support the body s first line immune response\n  - R: individuals taking medications should discuss potential interactions with their healthcare practitioner\nActive ingredient: Whole Glucan Particle (group: Beta-Glucans)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:313092",
+   "dsld_id": 313092,
+   "body": "Product name: Liquid Chlorophyll ES Natural Mint Flavor\nIngredient rows:\n  - Proprietary Chlorophyll Complex (blend; group: Proprietary Blend (Combination))\n    - Sodium Copper Chlorophyllin [Nutrition Facts line]\n    - Spearmint Aerial Parts Oil (botanical; group: Spearmint)\nOther ingredients: Water, Purified, Glycerin\nClaims:\n  - P: digestive tract detoxifier\n  - P: upregulates phase ii enzymes to support detoxification\nActive ingredient: Spearmint Aerial Parts Oil (group: Spearmint)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "no",
+   "claude_note": "chlorophyll liquid; spearmint oil is flavour"
+  },
+  {
+   "case_id": "label:315665",
+   "dsld_id": 315665,
+   "body": "Product name: Tribulus Terrestris 1500 mg\nIngredient rows:\n  - Saponins (non-nutrient/non-botanical; group: Saponins (unspecified))\n    - Tribulus terrestris Extract (botanical; group: Tribulus)\nOther ingredients: Acacia Gum\nClaims:\n  - R: do not exceed the recommended daily dose\n  - R: you should consult a health professional before taking this product if you are pregnant breastfeeding or have a health problem\nActive ingredient: Saponins (group: Saponins (unspecified))",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:211335",
+   "dsld_id": 211335,
+   "body": "Product name: Sodium Alginate\nIngredient rows:\n  - Sodium [Nutrition Facts line]\n  - Vitamin C (vitamin; group: Vitamin C)\n  - Sodium Alginate [Nutrition Facts line]\nOther ingredients: Hypromellose, Cellulose\nClaims:\n  - P: supports antioxidant activity and macronutrient metabolism\n  - R: if you are pregnant or lactating have any health condition or are taking medication consult your health professional before use\nActive ingredient: Vitamin C (group: Vitamin C)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "no",
+   "claude_note": "named Sodium Alginate; only row Vitamin C"
+  },
+  {
+   "case_id": "label:78438",
+   "dsld_id": 78438,
+   "body": "Product name: Black Elderberry 575 mg\nIngredient rows:\n  - Total Carbohydrates [Nutrition Facts line]\n  - Black Elder (botanical; group: European Elder)\n  - Black Elder (botanical; group: European Elder)\nOther ingredients: plant-derived Capsule, Silica\nClaims:\n  - R: if pregnant nursing or taking any medications consult a healthcare professional before use\nActive ingredient: Black Elder (group: European Elder)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:301635",
+   "dsld_id": 301635,
+   "body": "Product name: Niu Bang Zi\nIngredient rows:\n  - Arctium lappa Seed Extract, Dry (botanical; group: Burdock )\nOther ingredients: Alcohol, Water, Glycerin\nClaims:\n  - R: consult your physician before giving to children under 18 during pregnancy if nursing or taking medications\n  - R: may affect the ability to drive and operate machinery\nActive ingredient: Arctium lappa Seed Extract, Dry (group: Burdock )",
+   "set": "full_notyes",
+   "qwen": "not yes",
+   "claude": "yes",
+   "claude_note": "Niu Bang Zi is pinyin for burdock seed"
+  },
+  {
+   "case_id": "label:43323",
+   "dsld_id": 43323,
+   "body": "Product name: Plus +CBD Oil Spray Peppermint\nIngredient rows:\n  - Hemp Oil (fat; group: Hemp oil)\n    - Cannabidiol (non-nutrient/non-botanical; group: Cannabidiol)\nOther ingredients: Glycerin, purified Water, Polysorbate 80, Lecithin, Peppermint oil, Stevia leaf extract, Potassium Sorbate\nClaims:\n  - R: not intended for use under the age of 18\n  - R: do not take if you are pregnant or lactating\n  - R: consult your physician before use if you have a medical condition or are taking any medication\nActive ingredient: Hemp Oil (group: Hemp oil)",
+   "set": "full_cluster",
+   "qwen": "not yes",
+   "claude": "yes",
+   "claude_note": "CBD oil whose row is hemp oil"
+  },
+  {
+   "case_id": "label:74719",
+   "dsld_id": 74719,
+   "body": "Product name: Psyllium Fiber Supplement\nIngredient rows:\n  - Calories [Nutrition Facts line]\n  - Total Carbohydrates [Nutrition Facts line]\n    - Dietary Fiber [Nutrition Facts line]\n    - Soluble Fiber [Nutrition Facts line]\n  - Protein [Nutrition Facts line]\n    - Psyllium (botanical; group: Psyllium (unspecified))\n  - Iron (mineral; group: Iron)\nOther ingredients: Gelatin, Sodium Lauryl Sulfate, Polysorbate 80, Titanium Dioxide, Shellac, Caramel color, Blue 1\nClaims:\n  - P: relieves occasional constipation irregularity and restores regularity\n  - P: generally produces bowel movement in to hours\n  - P: may reduced the risk of heart disease by lowering cholesterol\n  - R: may cause allergic reaction in people sensitive to ingested or inhaled psyllium\n  - R: taking this product without adequate fluid may cause it to swell and block your throat or esophagus and may cause choking\nActive ingredient: Iron (group: Iron)",
+   "set": "full_notyes",
+   "qwen": "not yes",
+   "claude": "no",
+   "claude_note": "psyllium product; Iron is incidental"
+  },
+  {
+   "case_id": "label:247230",
+   "dsld_id": 247230,
+   "body": "Product name: OncoPlus Max\nIngredient rows:\n  - Broccoli Blend (blend; group: Blend (Herb/Botanical))\n    - Broccoli seed extract (botanical; group: Broccoli)\n    - Broccoli sprout concentrate (botanical; group: Broccoli)\n      - Sulforaphane Glucosinolate (non-nutrient/non-botanical; group: Sulforaphane)\n      - Myrosinase Enzyme (enzyme; group: Myrosinase)\nOther ingredients: Cellulose, Microcrystalline Cellulose, Calcium Ascorbate, Silicon Dioxide, Vegetable Stearate\nClaims:\n  - R: report any adverse reactions to 302 213 0030\nActive ingredient: Broccoli seed extract, Broccoli sprout concentrate (group: Broccoli)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:241595",
+   "dsld_id": 241595,
+   "body": "Product name: ProCBD 100 mg Clinical Formula\nIngredient rows:\n  - Calories [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n  - Hemp extract (botanical; group: Hemp)\n    - Cannabidiol (non-nutrient/non-botanical; group: Cannabidiol)\nOther ingredients: extra virgin Olive Oil, Vegetarian Softgel, Chlorophyllin\nClaims:\n  - R: not intended for use under the age of 18\n  - R: do not use if pregnant or lactating\n  - R: if you have a medical condition or are taking medication consult your doctor before use\nActive ingredient: Hemp extract (group: Hemp)",
+   "set": "full_notyes",
+   "qwen": "not yes",
+   "claude": "yes",
+   "claude_note": "CBD is a constituent of the hemp extract row"
+  },
+  {
+   "case_id": "label:211078",
+   "dsld_id": 211078,
+   "body": "Product name: PreGestion\nIngredient rows:\n  - Betaine Hydrochloride (non-nutrient/non-botanical; group: Betaine Hydrochloride)\nOther ingredients: Vegetarian Capsule, Microcrystalline Cellulose, L-Leucine, Silicon Dioxide\nClaims:\n  - P: supplies a supplemental source of hydrochloric acid\n  - R: should only be taken by people who have reduced levels of stomach acid\n  - R: children and pregnant or lactating women should consult their healthcare professional prior to use\nActive ingredient: Betaine Hydrochloride (group: Betaine Hydrochloride)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:207408",
+   "dsld_id": 207408,
+   "body": "Product name: TheraCran HP\nIngredient rows:\n  - Cranberry (Vaccinium macrocarpoon, fruit) extract (botanical; group: cranberry)\n    - Proanthocyanidins (non-nutrient/non-botanical; group: Proanthocyanidin (unspecified))\nOther ingredients: Tricalcium Phosphate, Gelatin, Rice Flour, Calcium Silicate, Magnesium Stearate, Silicon Dioxide\nClaims:\n  - P: support and maintain urinary tract health\n  - P: maintain normal urinary health\n  - P: promotes urinary tract health\nActive ingredient: Cranberry (Vaccinium macrocarpoon, fruit) extract (group: cranberry)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:183229",
+   "dsld_id": 183229,
+   "body": "Product name: Apothe-Cherry\nIngredient rows:\n  - Calories [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n  - Sodium [Nutrition Facts line]\n  - Total Carbohydrates [Nutrition Facts line]\n    - Sugar [Nutrition Facts line]\n  - Protein [Nutrition Facts line]\n  - Iron (mineral; group: Iron)\nOther ingredients: sour/tart Cherry juice concentrate\nClaims:\n  - P: nature s most nutrient dense food\n  - P: high orac oxygen radical absorbance capacity value\n  - P: wide variety of antioxidants and phyto chemicals\n  - R: best taken prior to bedtime\nActive ingredient: Iron (group: Iron)",
+   "set": "full_notyes",
+   "qwen": "not yes",
+   "claude": "no",
+   "claude_note": "tart cherry juice; Iron is incidental"
+  },
+  {
+   "case_id": "label:31715",
+   "dsld_id": 31715,
+   "body": "Product name: Dream & Lean\nIngredient rows:\n  - Collagen (protein; group: Collagen)\nOther ingredients: Gelatin, Magnesium Stearate, Calcium Carbonate, Ingredients\nClaims:\n  - P: night time weight management\n  - R: pregnant or nursing mothers children under 18 and individuals with a known medical condition should consult a physician before using this or any\nActive ingredient: Collagen (group: Collagen)",
+   "set": "full_notyes",
+   "qwen": "not yes",
+   "claude": "yes",
+   "claude_note": "brand name, collagen is the only row"
+  },
+  {
+   "case_id": "label:41687",
+   "dsld_id": 41687,
+   "body": "Product name: Whey HD Banana Marshmallow\nIngredient rows:\n  - Calories [Nutrition Facts line]\n    - Calories from Fat [Nutrition Facts line]\n    - Saturated Fat [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n  - Cholesterol [Nutrition Facts line]\n  - Total Carbohydrates [Nutrition Facts line]\n    - Dietary Fiber [Nutrition Facts line]\n    - Sugar [Nutrition Facts line]\n  - Protein [Nutrition Facts line]\n  - Calcium (mineral; group: Calcium)\n  - Sodium [Nutrition Facts line]\nOther ingredients: Muscle Building Protein Blend, Natural and Artificial flavor, Cellulose Gum, Xanthan Gum, Carrageenan, Silicon Dioxide, Lecithin, Sucralose, Acesulfame Potassium, FD&C Yellow No. 5, Glycerol Monostearate, ProHydrolase(R)\nClaims:\n  - P: promote recovery\n  - P: help build strong muscles\n  - R: always consult with a physician prior to beginning a training regimen\nActive ingredient: Calcium (group: Calcium)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "no",
+   "claude_note": "whey protein shake; Calcium is a panel line"
+  },
+  {
+   "case_id": "label:193342",
+   "dsld_id": 193342,
+   "body": "Product name: GlucoFit\nIngredient rows:\n  - GlucoHelp (botanical; group: banaba)\nOther ingredients: Rice Bran Oil, Gelatin, Glycerin, purified Water, Carob extract, Silicon Dioxide, yellow Beeswax, Zinc Oxide\nClaims:\n  - R: individuals using insulin should consult a healthcare practitioner before use\nActive ingredient: GlucoHelp (group: banaba)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:202450",
+   "dsld_id": 202450,
+   "body": "Product name: Clinical OPC 300 mg\nIngredient rows:\n  - French Grape (Vitis vinifera) seed extract (botanical; group: Grape )\nOther ingredients: Hydroxypropyl Methylcellulose, Cellulose powder, Silica, Vegetable Source Magnesium Stearate\nClaims:\n  - P: superior absorption for full benefit\n  - P: health promoting nutrients\n  - P: super antioxidant power\n  - R: if pregnant or nursing consult a healthcare practitioner before use\nActive ingredient: French Grape (Vitis vinifera) seed extract (group: Grape )",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:193293",
+   "dsld_id": 193293,
+   "body": "Product name: 100% Casein Chocolate\nIngredient rows:\n  - Calories [Nutrition Facts line]\n    - Calories from Fat [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n    - Saturated Fat [Nutrition Facts line]\n    - Trans Fat [Nutrition Facts line]\n  - Cholesterol [Nutrition Facts line]\n  - Total Carbohydrates [Nutrition Facts line]\n    - Dietary Fiber [Nutrition Facts line]\n    - Sugar [Nutrition Facts line]\n  - Protein [Nutrition Facts line]\n  - Sodium [Nutrition Facts line]\n  - Potassium (mineral; group: Potassium)\nOther ingredients: Micellar Casein, Milk Protein concentrate, Nondairy Creamer, Cocoa powder, Natural and Artificial flavors, Polydextrose, Sucralose, Silicon Dioxide\nClaims:\n  - P: get a steady flow of amino acids and protein to tired muscle tissues long after you leave the gym\n  - P: repair around the clock when you aren t training especially between meals or before bed\n  - R: do not use as a sole source of nutrition\n  - R: before using this product consult with your physician if you are using any prescription or over the counter medication if you have any pre existing medical condition or if you are planning a medical procedure\nActive ingredient: Potassium (group: Potassium)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "no",
+   "claude_note": "casein protein; Potassium is a panel line"
+  },
+  {
+   "case_id": "label:63456",
+   "dsld_id": 63456,
+   "body": "Product name: Chewable Probiotic Acidophilus With Lactis Natural Strawberry Flavor\nIngredient rows:\n  - Total Carbohydrates [Nutrition Facts line]\n    - Sugar [Nutrition Facts line]\n  - Lactobacillus Blend (bacteria; group: Lactobacillus (various species))\nOther ingredients: Sucrose, Fructose, Cellulose, Stearic Acid, Contains <2% of:\nClaims:\n  - P: supports a healthy digestive system\n  - P: helps support healthy functioning of the intestinal system\n  - P: maintains a favorable balance of intestinal bacteria\n  - R: if you are pregnant nursing taking any medications or have any medical condition consult your doctor before use\nActive ingredient: Lactobacillus Blend (group: Lactobacillus (various species))",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:232587",
+   "dsld_id": 232587,
+   "body": "Product name: E-400\nIngredient rows:\n  - Vitamin E (vitamin; group: Vitamin E)\nOther ingredients: Gelatin, Glycerin, Soybean Oil, Water, Caramel color\nClaims:\n  - R: if you are pregnant nursing have any health condition or taking any medication consult your health professional before using this product\nActive ingredient: Vitamin E (group: Vitamin E)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:209294",
+   "dsld_id": 209294,
+   "body": "Product name: E-Gems Plus 400 IU (268 mg)\nIngredient rows:\n  - Vitamin E (vitamin; group: Vitamin E)\n  - Total Mixed Tocopherols (vitamin; group: Vitamin E)\n    - Gamma-Tocopherol (vitamin; group: Vitamin E)\n    - Beta and Delta Tocopherols (vitamin; group: Vitamin E (mixed tocopherols))\n      - Beta-Tocopherol (vitamin; group: Vitamin E)\n      - Delta Tocopherol (vitamin; group: Vitamin E (delta tocopherol))\nOther ingredients: Soft Gel Shell\nClaims:\n  - P: supports a healthy heart\nActive ingredient: Vitamin E, Total Mixed Tocopherols (group: Vitamin E)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:267869",
+   "dsld_id": 267869,
+   "body": "Product name: OmegaGenics EPA-DHA 300 Natural Lemon-Lime Flavor\nIngredient rows:\n  - Calories [Nutrition Facts line]\n    - Calories from Fat (other; group: Header)\n  - Total Fat [Nutrition Facts line]\n  - Cholesterol [Nutrition Facts line]\n  - Omega-3 Fatty Acids (fatty acid; group: Omega-3)\n    - Eicosapentaenoic Acid (fatty acid; group: EPA (Eicosapentaenoic Acid))\n    - Docosahexaenoic Acid (fatty acid; group: DHA (Docosahexaenoic Acid))\n    - other Omega-3 Fatty Acid Triglycerides (fatty acid; group: Omega-3)\nOther ingredients: Marine Lipid concentrate, Softgel Shell, Contains 2 Percent or Less of\nClaims:\n  - P: helps support cardiovascular health\n  - R: consult your healthcare practitioner if pregnant nursing or taking other nutritional supplements or medications\nActive ingredient: Omega-3 Fatty Acids (group: Omega-3)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:274240",
+   "dsld_id": 274240,
+   "body": "Product name: MagTech\nIngredient rows:\n  - Magnesium (mineral; group: Magnesium)\n    - Magtein (non-nutrient/non-botanical; group: Magnesium)\n    - Magnesium Glycinate (non-nutrient/non-botanical; group: Magnesium)\n    - Magnesium Taurate (non-nutrient/non-botanical; group: Magnesium)\nOther ingredients: Hypromellose, Silica, Microcrystaline Cellulose, Ascorbyl Palmitate\nClaims:\n  - P: supply more magnesium to the brain\n  - P: relaxation\n  - P: brain health\n  - R: if you are pregnant nursing or taking any medications consult a healthcare practitioner before use\nActive ingredient: Magnesium (group: Magnesium)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:11376",
+   "dsld_id": 11376,
+   "body": "Product name: Gummi Yummi Smart Kids Omega-3\nIngredient rows:\n  - Calories [Nutrition Facts line]\n  - Total Carbohydrates [Nutrition Facts line]\n  - Sugar [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n  - Cholesterol [Nutrition Facts line]\n  - Fish Oil (fat; group: Fish Oil)\n    - Docosahexaenoic Acid (fatty acid; group: DHA (Docosahexaenoic Acid))\n    - Eicosapentaenoic Acid (fatty acid; group: EPA (Eicosapentaenoic Acid))\nOther ingredients: Corn Syrup, Sugar, Gelatin, purified Water, Fish Oil, Citric Acid, Natural Flavors, Natural Colors, Vegetable Oil, Carnauba Wax, Whey\nClaims:\n  - P: provide your child with the essential brain nutrient dha\nActive ingredient: Fish Oil (group: Fish Oil)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:268580",
+   "dsld_id": 268580,
+   "body": "Product name: Dissolvable Protein Scoops 100% Whey Isolate Chocolate\nIngredient rows:\n  - Calories (other; group: Header)\n  - Total Fat [Nutrition Facts line]\n  - Cholesterol [Nutrition Facts line]\n  - Total Carbohydrate [Nutrition Facts line]\n    - Total Sugars [Nutrition Facts line]\n      - Added Sugars [Nutrition Facts line]\n  - Protein [Nutrition Facts line]\n  - Sodium [Nutrition Facts line]\n  - Potassium (mineral; group: Potassium)\nOther ingredients: Whey Protein Isolate, Cocoa, Natural and Artificial flavor, Salt, Xanthan Gum, Sucralose, Soy Lecithin, Sunflower Lecithin, Polyvinyl Alcohol, Propylene Glycol, Cellulose Gum, Glycerin, Water, Xylitol, Sorbitol, Polysorbate 80\nClaims:\n  - P: full range of amino acids needed to build muscle bcaas\n  - P: great for post workout recovery and building lean muscle\n  - P: fast release\n  - R: do not eat ingest or swallow whole for risk of choking\n  - R: consuming this product can expose you to chemicals lead which is known to the state of california to cause cancer and birth defects or other reproductive harm\nActive ingredient: Potassium (group: Potassium)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "no",
+   "claude_note": "whey protein shake; Potassium is a panel line"
+  },
+  {
+   "case_id": "label:19325",
+   "dsld_id": 19325,
+   "body": "Product name: E-Gems Plus\nIngredient rows:\n  - Vitamin E (vitamin; group: Vitamin E)\n  - Total Mixed Tocopherols (vitamin; group: Vitamin E)\n    - Gamma-Tocopherol (vitamin; group: Vitamin E)\n    - Beta and Delta Tocopherols (vitamin; group: Vitamin E (mixed tocopherols))\nOther ingredients: Soft Gel Shell\nClaims:\n  - P: promotes a healthy heart and cardiovascular system\n  - P: help maintain your good health\nActive ingredient: Vitamin E, Total Mixed Tocopherols (group: Vitamin E)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:264744",
+   "dsld_id": 264744,
+   "body": "Product name: EPA-DHA Balance\nIngredient rows:\n  - Calories [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n  - Fish Oil concentrate (fat; group: Fish Oil)\n    - Omega-3 Fatty Acids (fatty acid; group: Omega-3)\n      - Eicosapentaenoic Acid (fatty acid; group: EPA (Eicosapentaenoic Acid))\n      - Docosahexaenoic Acid (fatty acid; group: DHA (Docosahexaenoic Acid))\nOther ingredients: Softgel, Natural flavor, natural Mixed Tocopherols\nClaims:\n  - P: consumption of epa and dha omega 3 fatty acids may reduce the risk of coronary heart disease\n  - P: consuming epa and dha combined may help lower blood pressure in the general population and reduce the risk of hypertension\n  - P: epa and dha support brain and joint health\n  - R: consult a healthcare professional before using this product if you are trying to conceive pregnant or lactating under the age of 18 or have a medical condition especially seafood allergies or bleeding disorder or if taking blood thinning anticoagulant medication or facing surgery\n  - R: if adverse reactions occur discontinue use\nActive ingredient: Fish Oil concentrate (group: Fish Oil)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:250160",
+   "dsld_id": 250160,
+   "body": "Product name: Organic CBD Oil 30 mg Orange Bliss\nIngredient rows:\n  - Calories [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n    - Saturated Fat [Nutrition Facts line]\n  - organic Hemp extract (botanical; group: Hemp)\n    - Cannabidiol (non-nutrient/non-botanical; group: Cannabidiol)\nOther ingredients: organic MCT Oil, organic Orange Essential Oil\nClaims:\n  - R: consult your healthcare provider if you are nursing pregnant or taking medication\n  - R: if adverse reactions occur discontinue use and consult with your physician\nActive ingredient: organic Hemp extract (group: Hemp)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:18992",
+   "dsld_id": 18992,
+   "body": "Product name: Collagen Type 1, 2, & 3\nIngredient rows:\n  - Calories [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n  - Cholesterol [Nutrition Facts line]\n  - Sodium [Nutrition Facts line]\n  - Total Carbohydrates [Nutrition Facts line]\n  - Vitamin C (vitamin; group: Vitamin C)\n  - Protein [Nutrition Facts line]\nOther ingredients: Collagen 1, 2 & 3, Calcium Ascorbate, Magnesium Stearate\nClaims:\n  - P: involved in creating strong and healthy nails hair tendons bones muscle and keeping our skin smooth\n  - P: helps prevent wrinkles from forming\n  - P: gives skin elasticity\n  - R: if you are pregnant nursing or have a medical condition consult your physician before use\nActive ingredient: Vitamin C (group: Vitamin C)",
+   "set": "full_notyes",
+   "qwen": "not yes",
+   "claude": "no",
+   "claude_note": "collagen product; Vitamin C row, collagen is an other ingredient"
+  },
+  {
+   "case_id": "label:242872",
+   "dsld_id": 242872,
+   "body": "Product name: Organic CBD Oil 45 mg Orange Bliss\nIngredient rows:\n  - Calories [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n    - Saturated Fat [Nutrition Facts line]\n  - organic Hemp extract (botanical; group: Hemp)\n    - Cannabidiol (non-nutrient/non-botanical; group: Cannabidiol)\nOther ingredients: organic MCT Oil, organic Orange Essential Oil\nClaims:\n  - R: consult your healthcare provider if you are nursing pregnant or taking medication\n  - R: if adverse reactions occur discontinue use and consult with your physician\nActive ingredient: organic Hemp extract (group: Hemp)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:13539",
+   "dsld_id": 13539,
+   "body": "Product name: Ultra Maximum Potency Isoflavone 100\nIngredient rows:\n  - Isoplex (protein; group: Whey Protein)\n    - Isoflavones (non-nutrient/non-botanical; group: isoflavone (unspecified))\n      - Puerarin (non-nutrient/non-botanical; group: Puerarin)\n      - Daidzin (non-nutrient/non-botanical; group: Daidzein)\n      - Daidzein (non-nutrient/non-botanical; group: Daidzein)\n      - Glycitin (non-nutrient/non-botanical; group: Glycitein)\n      - Genistin (non-nutrient/non-botanical; group: Genistein)\n      - Glycitein (non-nutrient/non-botanical; group: Glycitein)\n      - Genistein (non-nutrient/non-botanical; group: Genistein)\nOther ingredients: Di-Calcium Phosphate, Microcrystalline Cellulose, Stearic Acid, Silica, Magnesium Stearate, Pharmaceutical Glaze\nClaims:\n  - P: nutritional support for general well being\nActive ingredient: Isoplex (group: Whey Protein)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "yes",
+   "claude_note": "Isoplex grouped Whey Protein: DSLD grouping error, right row"
+  },
+  {
+   "case_id": "label:79025",
+   "dsld_id": 79025,
+   "body": "Product name: Premium Black Seed\nIngredient rows:\n  - Calories [Nutrition Facts line]\n    - Fat Calories [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n    - Saturated Fat [Nutrition Facts line]\n  - Black Cumin (seed) oil (fat; group: Black Seed Oil)\n    - Omega-3 Fatty Acids (fatty acid; group: Omega-3)\n    - Omega-6 Fatty Acids (fatty acid; group: Omega-6)\n    - Omega-9 Fatty Acids (fatty acid; group: Omega-9)\nOther ingredients: Gelatin, Glycerin, purified Water\nClaims:\n  - P: healthy immune system\n  - P: inflammatory response\n  - P: help combat age related disorders\nActive ingredient: Black Cumin (seed) oil (group: Black Seed Oil)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:271441",
+   "dsld_id": 271441,
+   "body": "Product name: C 500 mg\nIngredient rows:\n  - Calories [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n  - Total Carbohydrates [Nutrition Facts line]\n  - Vitamin C (vitamin; group: Vitamin C)\nOther ingredients: Soybean Oil, Gelatin, Glycerin, Water, Rapeseed Lecithin, Colors added, yellow Beeswax\nClaims:\n  - P: helps support the immune system\n  - P: antioxidant support\n  - R: if you are taking any medication consult with your physician before use\nActive ingredient: Vitamin C (group: Vitamin C)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:304106",
+   "dsld_id": 304106,
+   "body": "Product name: Herbal Slimming Tea Peach-Apricot\nIngredient rows:\n  - Senna (botanical; group: Alexandrian senna)\nOther ingredients: Natural & Artificial Flavors, Licorice, Malva verticillata, Eleuthero\nClaims:\n  - P: support weight loss activities\n  - P: cleansing of the system\n  - P: help to support both cleansing and thermogenic activity within the body\n  - R: do not exceed recommended usage\n  - R: do not use if product appears to be tampered with\nActive ingredient: Senna (group: Alexandrian senna)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "unsure",
+   "claude_note": "slimming tea: senna plus licorice, eleuthero as other ingredients"
+  },
+  {
+   "case_id": "label:232258",
+   "dsld_id": 232258,
+   "body": "Product name: Opti-Zinc 30\nIngredient rows:\n  - Olive leaf extract (botanical; group: Olive )\nOther ingredients: Microcrystalline Cellulose, Hydroxypropyl Methylcellulose, Vegetable Stearate\nClaims:\n  - R: if you are pregnant nursing have any health condition or taking any medication consult your health professional before using this product\nActive ingredient: Olive leaf extract (group: Olive )",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "no",
+   "claude_note": "name says zinc, only row is olive leaf"
+  },
+  {
+   "case_id": "label:199632",
+   "dsld_id": 199632,
+   "body": "Product name: 100% Casein Vanilla\nIngredient rows:\n  - Calories [Nutrition Facts line]\n    - Calories from Fat [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n    - Saturated Fat [Nutrition Facts line]\n    - Trans Fat [Nutrition Facts line]\n  - Cholesterol [Nutrition Facts line]\n  - Total Carbohydrates [Nutrition Facts line]\n    - Dietary Fiber [Nutrition Facts line]\n    - Sugar [Nutrition Facts line]\n  - Protein [Nutrition Facts line]\n  - Sodium [Nutrition Facts line]\n  - Potassium (mineral; group: Potassium)\nOther ingredients: Micellar Casein, Milk Protein concentrate, Nondairy Creamer, Natural and Artificial flavors, Polydextrose, Cellulose Gum, Sucralose, Silicon Dioxide\nClaims:\n  - P: get a steady flow of amino acids and protein to tired muscle tissues long after you leave the gym\n  - P: repair around the clock when you aren t training especially between meals or before bed\n  - R: do not use as a sole source of nutrition\n  - R: before using this product consult with your physician if you are using any prescription or over the counter medication if you have any pre existing medical condition or if you are planning a medical procedure\nActive ingredient: Potassium (group: Potassium)",
+   "set": "full_notyes",
+   "qwen": "not yes",
+   "claude": "no",
+   "claude_note": "casein shake; Potassium is a panel line"
+  },
+  {
+   "case_id": "label:264560",
+   "dsld_id": 264560,
+   "body": "Product name: Bi-Carb Formula\nIngredient rows:\n  - Sodium [Nutrition Facts line]\n  - Potassium (mineral; group: Potassium)\nOther ingredients: Vegetarian Capsule, Microcrystalline Cellulose, Ascorbyl Palmitate\nClaims:\n  - R: if you are pregnant nursing have a medical condition or taking prescription drugs consult your physician before using this product\nActive ingredient: Potassium (group: Potassium)",
+   "set": "round2",
+   "qwen": "yes",
+   "claude": "unsure",
+   "claude_note": "Bi-Carb Formula: sodium dropped as Nutrition Facts, potassium row left"
+  },
+  {
+   "case_id": "label:1251",
+   "dsld_id": 1251,
+   "body": "Product name: Best Hyaluronic Acid with Chondroitin Sulfate\nIngredient rows:\n  - BioCell Collagen II (protein; group: Collagen)\n    - Hyaluronic Acid (non-nutrient/non-botanical; group: Hyaluronic acid)\n    - Chondroitin Sulfate (non-nutrient/non-botanical; group: Chondroitin Sulfate)\n    - Hydrolyzed Collagen Type II (protein; group: Collagen)\nOther ingredients: Rice powder, Gelatin, Magnesium Stearate\nClaims:\n  - P: provides bioavailable low molecular weight hyaluronic acid\n  - P: help support healthy skin and joint function\n  - P: supports healthy joints\n  - R: take daily or as directed by a health care practitioner\nActive ingredient: BioCell Collagen II (group: Collagen)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:294112",
+   "dsld_id": 294112,
+   "body": "Product name: Oolong Tea Raspberry Flavor\nIngredient rows:\n  - Senna (botanical; group: Alexandrian senna)\nOther ingredients: Oolong Tea, Gynostemma pentaphyllum, Lycii Berry\nClaims:\n  - P: weight loss solution\n  - R: it is important not to have more than one cup in a hour period\n  - R: not for children under 12 years old\nActive ingredient: Senna (group: Alexandrian senna)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "no",
+   "claude_note": "oolong tea; senna is the only row"
+  },
+  {
+   "case_id": "label:211074",
+   "dsld_id": 211074,
+   "body": "Product name: P-5-P 25 mg\nIngredient rows:\n  - Vitamin B6 (vitamin; group: Vitamin B6 (unspecified))\nOther ingredients: Microcrystalline Cellulose, HPMC, Ascorbyl Palmitate, Silica\nClaims:\n  - R: children and pregnant or lactating women should consult their healthcare professional prior to use\nActive ingredient: Vitamin B6 (group: Vitamin B6 (unspecified))",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:258061",
+   "dsld_id": 258061,
+   "body": "Product name: CLA 1250\nIngredient rows:\n  - Calories [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n  - Safflower Oil (fat; group: Safflower Oil)\n    - Conjugated Linoleic Acid (fatty acid; group: Conjugated Linoleic Acid)\nOther ingredients: Veggie Softgel Capsule\nClaims:\n  - R: consult with a qualified healthcare professional prior to using this product especially if you are pregnant nursing have diagnosed medical conditions or are taking prescriptions medications\nActive ingredient: Safflower Oil (group: Safflower Oil)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:265925",
+   "dsld_id": 265925,
+   "body": "Product name: Niacinamide 500 mg\nIngredient rows:\n  - Niacin (vitamin; group: Niacin)\nOther ingredients: k-Gelatin, Vegetable Cellulose, Vegetable Magnesium Stearate\nClaims:\n  - P: niacin helps maintain cholesterol levels that are already within normal range\n  - R: if you are pregnant or nursing do not take this product\nActive ingredient: Niacin (group: Niacin)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:242628",
+   "dsld_id": 242628,
+   "body": "Product name: Omega 3-6-9\nIngredient rows:\n  - Calories [Nutrition Facts line]\n    - Calories from Fat [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n    - Polyunsaturated Fat [Nutrition Facts line]\n  - organic Flaxseed Oil (fat; group: Flaxseed Oil)\n    - Alpha-Linolenic Acid (fatty acid; group: Alpha-Linolenic Acid)\n    - Linoleic Acid (fatty acid; group: Linoleic Acid)\n    - Oleic Acid (fatty acid; group: Oleic Acid)\n    - Other Fatty Acids (fatty acid; group: Fatty acids)\nOther ingredients: Gelatin, Glycerin, Caramel color, purified Water\nClaims:\n  - R: consult your physician or health specialist before taking this product if you are pregnant lactating or have a previous medical condition\nActive ingredient: organic Flaxseed Oil (group: Flaxseed Oil)",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:38952",
+   "dsld_id": 38952,
+   "body": "Product name: Hyaluronic Acid\nIngredient rows:\n  - BioCell Collagen Hydrolyzed Chicken Collagen Type II (protein; group: Collagen)\n    - Chondroitin Sulfate (non-nutrient/non-botanical; group: Chondroitin Sulfate)\n    - Hyaluronic Acid (non-nutrient/non-botanical; group: Hyaluronic acid)\nOther ingredients: Rice Flour, Gelatin, Cellulose, Ascorbyl Palmitate, Silicon Dioxide\nClaims:\n  - P: joint health\n  - P: skin health\n  - R: if you are pregnant or nursing have a medical condition or are taking medication consult your healthcare professional before using this or any other nutritional supplement\n  - R: discontinue use if allergic reaction occurs\nActive ingredient: BioCell Collagen Hydrolyzed Chicken Collagen Type II (group: Collagen)",
+   "set": "full_cluster",
+   "qwen": "not yes",
+   "claude": "yes",
+   "claude_note": "BioCell Collagen is a hyaluronic acid source"
+  },
+  {
+   "case_id": "label:324358",
+   "dsld_id": 324358,
+   "body": "Product name: Lu Lu Tong Alcohol Free\nIngredient rows:\n  - Liquidambar formosana Fruit Extract, Dry (botanical; group: Liquidamber taiwaniana)\nOther ingredients: Glycerin, Water\nClaims:\n  - R: consult a physician before giving to children under 18 before using during pregnancy if nursing or if you are on any medications\nActive ingredient: Liquidambar formosana Fruit Extract, Dry (group: Liquidamber taiwaniana)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:60425",
+   "dsld_id": 60425,
+   "body": "Product name: Chewable Acidophilus And Bifidum Natural Assorted Fruit Flavors\nIngredient rows:\n  - Total Carbohydrates [Nutrition Facts line]\n    - Sugar [Nutrition Facts line]\n  - Lactobacillus Blend (bacteria; group: Lactobacillus (mixed))\n    - Lactobacillus acidophilus (bacteria; group: Lactobacillus acidophilus)\n    - Bifidobacterium bifidum (bacteria; group: Bifidobacterium bifidum)\nOther ingredients: Sucrose, Vegetable Cellulose, Stearic Acid, Silica, Natural flavors, Beet root color, Banana, Citric Acid, Vegetable Magnesium Stearate, Fructose\nClaims:\n  - P: maintain your daily digestive health\n  - P: optimal intestinal balance\n  - P: supports the growth of beneficial bacteria in the intestinal tract\n  - R: if you are pregnant nursing taking any medications or have any medical condition consult your doctor before use\nActive ingredient: Lactobacillus Blend (group: Lactobacillus (mixed))",
+   "set": "round2",
+   "qwen": "yes",
+   "claude": "unsure",
+   "claude_note": "blend of Lactobacillus and Bifidobacterium under a Lactobacillus (mixed) group"
+  },
+  {
+   "case_id": "label:325550",
+   "dsld_id": 325550,
+   "body": "Product name: Yu Xing Cao\nIngredient rows:\n  - Houttuynia cordata Herb Extract, Dry (botanical; group: Houttuynia)\nOther ingredients: Alcohol, Water, Glycerin\nClaims:\n  - R: consult a physician before giving to children under 18\n  - R: before using during pregnancy\n  - R: if nursing\n  - R: if you are on any medications\nActive ingredient: Houttuynia cordata Herb Extract, Dry (group: Houttuynia)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:212876",
+   "dsld_id": 212876,
+   "body": "Product name: Premium Liquid Coconut Oil\nIngredient rows:\n  - Calories [Nutrition Facts line]\n  - Total Fat [Nutrition Facts line]\n    - Saturated Fat [Nutrition Facts line]\n    - Trans Fat [Nutrition Facts line]\n    - Polyunsaturated Fat [Nutrition Facts line]\n    - Monounsaturated Fat [Nutrition Facts line]\n  - Cholesterol [Nutrition Facts line]\n  - Medium Chain Triglycerides (fat; group: Medium chain triglycerides (MCT))\n    - Caprylic Acid (fatty acid; group: Caprylic Acid)\n    - Capric Acid (fatty acid; group: Capric Acid)\n    - Lauric Acid (fatty acid; group: Lauric acid)\nOther ingredients: Coconut Oil\nClaims:\n  - P: enhances the flavor of your favorite foods\n  - R: do not use if inner freshness seal under bottle cap is broken or missing\nActive ingredient: Medium Chain Triglycerides (group: Medium chain triglycerides (MCT))",
+   "set": "round2",
+   "qwen": "no",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:332665",
+   "dsld_id": 332665,
+   "body": "Product name: Crominex 3+\nIngredient rows:\n  - Chromium (mineral; group: Chromium)\n    - Crominex 3+ Chromium (mineral; group: Chromium)\n      - Capros (botanical; group: Indian Gooseberry)\n      - PrimaVie Shilajit (other; group: Shilajit)\nOther ingredients: Hypromellose, Acacia Gum, White Rice Flour\nClaims:\n  - R: consult a healthcare provider before using this product if pregnant breastfeeding or having health concerns\nActive ingredient: Chromium (group: Chromium)",
+   "set": "full_notyes",
+   "qwen": "not yes",
+   "claude": "unsure",
+   "claude_note": "Crominex 3+ chromium with Capros and Shilajit nested"
+  },
+  {
+   "case_id": "label:183390",
+   "dsld_id": 183390,
+   "body": "Product name: Folic Acid 800 mcg\nIngredient rows:\n  - Folate (vitamin; group: Folate)\n    - Folic Acid (vitamin; group: Folate)\nOther ingredients: Rice Flour, Gelatin, Magnesium Stearate\nClaims:\n  - P: prenatal support fetal development\n  - R: consult your healthcare provider prior to use if you are pregnant nursing taking any medication or have any medical conditions\nActive ingredient: Folate (group: Folate)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  },
+  {
+   "case_id": "label:214999",
+   "dsld_id": 214999,
+   "body": "Product name: Fit Capsules\nIngredient rows:\n  - full spectrum Hemp extract (botanical; group: Hemp)\n    - Cannabidiol (non-nutrient/non-botanical; group: Cannabidiol)\nOther ingredients: organic virgin Hemp seed oil, Vegetable Cellulose, Vitamin E, Silicon Dioxide\nClaims:\n  - P: supports the endocannabinoid system\n  - R: cannabidiol use while pregnant or breastfeeding may be harmful\n  - R: do not use this product if you are taking any prescription medications or if you have or suspect you may have any medical condition\n  - R: consult a qualified healthcare professional before taking this product\n  - R: immediately discontinue use and consult a healthcare professional if you experience any adverse reactions\nActive ingredient: full spectrum Hemp extract (group: Hemp)",
+   "set": "full_yes",
+   "qwen": "yes",
+   "claude": "yes",
+   "claude_note": ""
+  }
+ ]
+}

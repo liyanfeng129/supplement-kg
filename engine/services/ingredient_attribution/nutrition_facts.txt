@@ -1,0 +1,20 @@
+# DSLD ingredientGroup values that are a Nutrition Facts line, not an active (spec 0009, rule 1).
+# One group per line, compared exactly. Sodium: spec 0009 Q-B.
+Calories
+Carbohydrate
+Carbohydrate (unspecified)
+Fat (unspecified)
+Saturated fat
+Trans fat
+Trans fat (unspecified)
+Polyunsaturated Fat
+Monounsaturated Fat
+Unsaturated Fat
+Cholesterol
+Sugar
+Sugar (unspecified)
+Sugar Alcohol
+Fiber (unspecified)
+Protein
+Protein (unspecified)
+Sodium

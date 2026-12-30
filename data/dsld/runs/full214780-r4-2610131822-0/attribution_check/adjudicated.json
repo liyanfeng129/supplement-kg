@@ -1,0 +1,266 @@
+{
+ "by": "Claude in conversation, 2026-12-07, reading each case against Claude's (judge) answer",
+ "rule": "reference = this answer where Qwen and Claude disagreed (round-2 check set, round-3 holdout), Claude's answer elsewhere",
+ "cases": {
+  "q2:239042:purpose:1": {
+   "answer": "ingredient",
+   "note": ""
+  },
+  "q2:81179:risk:5": {
+   "answer": "ingredient",
+   "note": ""
+  },
+  "q2:252920:purpose:2": {
+   "answer": "other",
+   "note": "the claim is about the fulvic acid excipient"
+  },
+  "q2:58001:purpose:0": {
+   "answer": "other",
+   "note": ""
+  },
+  "q2:295825:risk:0": {
+   "answer": "unsure",
+   "note": ""
+  },
+  "q2:296839:risk:0": {
+   "answer": "other",
+   "note": ""
+  },
+  "q2:214351:risk:0": {
+   "answer": "ingredient",
+   "note": "an instruction for taking the product"
+  },
+  "q2:318917:purpose:3": {
+   "answer": "ingredient",
+   "note": "biotin is sold for blood sugar support"
+  },
+  "q2:60896:risk:1": {
+   "answer": "other",
+   "note": ""
+  },
+  "q2:296840:risk:0": {
+   "answer": "unsure",
+   "note": ""
+  },
+  "q2:297187:risk:0": {
+   "answer": "unsure",
+   "note": ""
+  },
+  "q2:210480:purpose:0": {
+   "answer": "unsure",
+   "note": ""
+  },
+  "q1:246324": {
+   "answer": "yes",
+   "note": "CBD is the cannabidiol under the hemp row"
+  },
+  "q1:249978": {
+   "answer": "yes",
+   "note": "sole row, claims fit cinnamon"
+  },
+  "q1:16066": {
+   "answer": "no",
+   "note": ""
+  },
+  "q1:202316": {
+   "answer": "yes",
+   "note": "AnxioCalm is an Echinacea angustifolia product"
+  },
+  "q1:11332": {
+   "answer": "yes",
+   "note": "the compound is the row"
+  },
+  "q1:22644": {
+   "answer": "yes",
+   "note": "Foresterol is a plant sterol brand"
+  },
+  "q1:335234": {
+   "answer": "no",
+   "note": "the product is chlorophyllin; Copper is only its metal"
+  },
+  "q1:64023": {
+   "answer": "yes",
+   "note": "SF722 is an undecylenic acid product"
+  },
+  "q1:24879": {
+   "answer": "unsure",
+   "note": ""
+  },
+  "q1:305525": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:231191": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:250661": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:220037": {
+   "answer": "yes",
+   "note": "EQ is the row's steroid"
+  },
+  "q1:264560": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:269752": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:320957": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:267119": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:260735": {
+   "answer": "no",
+   "note": ""
+  },
+  "q1:202280": {
+   "answer": "unsure",
+   "note": ""
+  },
+  "q1:211451": {
+   "answer": "yes",
+   "note": "TR3N is trenavar"
+  },
+  "q1:259730": {
+   "answer": "no",
+   "note": "an enzyme blend, not DPP-IV alone"
+  },
+  "q1:286889": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:25337": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:16051": {
+   "answer": "yes",
+   "note": "SF722 is an undecylenic acid product"
+  },
+  "q1:303416": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:303464": {
+   "answer": "yes",
+   "note": "Pascoflair is passionflower"
+  },
+  "q1:304106": {
+   "answer": "no",
+   "note": ""
+  },
+  "q1:47074": {
+   "answer": "yes",
+   "note": "Provinal omega-7 is sold for HDL and CRP"
+  },
+  "q1:266306": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:268039": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:18864": {
+   "answer": "yes",
+   "note": "Bioforte is a resveratrol (Polygonum) product"
+  },
+  "q1:244580": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:53367": {
+   "answer": "yes",
+   "note": "MariPlex-GLM is green-lipped mussel, a joint ingredient"
+  },
+  "q1:268032": {
+   "answer": "yes",
+   "note": ""
+  },
+  "q1:323422": {
+   "answer": "no",
+   "note": ""
+  },
+  "q1:333611": {
+   "answer": "unsure",
+   "note": ""
+  },
+  "q1:69664": {
+   "answer": "yes",
+   "note": "sole active; L-carnitine is sold as a fatty-acid metabolizer"
+  },
+  "q1:74957": {
+   "answer": "yes",
+   "note": "a vitamin C product; the bioflavonoids are other ingredients that support it (by name the rule misses 'C 500 mg')"
+  },
+  "q1:54550": {
+   "answer": "yes",
+   "note": "Amlamax is an Indian gooseberry extract sold for cholesterol"
+  },
+  "q1:176849": {
+   "answer": "yes",
+   "note": "a tapioca-fiber gummy; the claim is fiber for regularity"
+  },
+  "q1:320963": {
+   "answer": "yes",
+   "note": "CBD oil: cannabidiol nested under the hemp row"
+  },
+  "q1:324261": {
+   "answer": "yes",
+   "note": "Hou Tou Gu is Hericium (lion's mane)"
+  },
+  "q1:302321": {
+   "answer": "yes",
+   "note": "a bentonite clay detox product, sole active"
+  },
+  "q1:56409": {
+   "answer": "yes",
+   "note": "phosphatidylserine is the constituent nested under the soy lecithin row"
+  },
+  "q1:38346": {
+   "answer": "yes",
+   "note": "ResistAid is a larch arabinogalactan brand"
+  },
+  "q1:221050": {
+   "answer": "yes",
+   "note": "CBD oil: cannabidiol nested under the hemp row"
+  },
+  "q1:250183": {
+   "answer": "yes",
+   "note": "CBD oil: cannabidiol nested under the hemp row"
+  },
+  "q1:271490": {
+   "answer": "yes",
+   "note": "sole active; brain claims fit blue-green algae products"
+  },
+  "q1:74348": {
+   "answer": "yes",
+   "note": "sole active Lactobacillus GG, probiotic claims"
+  },
+  "q1:318257": {
+   "answer": "yes",
+   "note": "sole active lavender oil, stress claim"
+  },
+  "q1:30944": {
+   "answer": "yes",
+   "note": "Dophilus = acidophilus; the active row is a Lactobacillus blend"
+  },
+  "q1:54323": {
+   "answer": "yes",
+   "note": "FibroBoost is an Ecklonia cava product"
+  },
+  "q1:283461": {
+   "answer": "yes",
+   "note": "yes by the rule only (sole active, only a general caution); brand not known to me"
+  }
+ }
+}

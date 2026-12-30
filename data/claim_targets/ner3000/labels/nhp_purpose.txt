@@ -1,0 +1,600 @@
+000 F blood pressure levels
+001 -
+002 F alertness|wakefulness
+003 C general debility
+004 C aches|pains of muscles and joints|arthritis|backaches
+005 F appetite|digestion
+006 -
+007 C nervousness
+008 C infection
+009 C menstrual pain
+010 C acne
+011 F biological functions
+012 F metabolize carbohydrates, fats and proteins
+013 -
+014 C sore muscles
+015 F plasma glutamine levels;C physical stress
+016 -
+017 C ostheoarthitic pain
+018 F absorption and use of phosphorus
+019 C constipation|irregularity
+020 C muscle aches|pains|bruises|swelling|sprains|muscle strains
+021 -
+022 C recurrent urinary tract infections
+023 -
+024 F lean muscle
+025 F absorption an use of calcium and phosphorous
+026 -
+027 C Pain|Osteoarthritis of the knee and hip
+028 F physical performance;C mental fatigue|stress
+029 C stress|mental fatigue|sensation of weakness
+030 F cell division
+031 C acne
+032 F gut flora
+033 -
+034 C tartar build-up
+035 F nerves
+036 -
+037 C phlegm|coughing
+038 -
+039 F bones|teeth|tissue formation|muscle function
+040 F sweating;C fever|common colds|flus
+041 C poor appetite|loose stools|cough|lassitude
+042 C swelling;F spleen
+043 F satiété
+044 C pain|sensitive teeth
+045 -
+046 F nose blowing;C dry mucus
+047 F biological functions
+048 F cholesterol
+049 F liver
+050 F DNA synthesis|acid-base metabolism
+051 C skin cancer|early skin aging
+052 F glucose levels
+053 -
+054 C pain associated with menstruation
+055 C herpes simplex virus (HSV) infection|cold sores
+056 F testosterone production;P men
+057 F re-growth of hair
+058 F SYNTHÉSE DES PROTÉINES MUSCULAIRES
+059 F connective tissue formation
+060 F emotional aspects of sexual health
+061 F liver function
+062 C Acne
+063 F protein synthesis
+064 -
+065 C motion sickness|nausea|vomiting
+066 -
+067 C Vitamin E|Iron|Pantothenic acid|Thiamine|Riboflavin|Copper|Vitamin A|Biotin|Chromium|Vitamin B12|Vitamin B6
+068 -
+069 C plaque;F gum health
+070 F tissue formation
+071 C diarrhea
+072 F red blood cells;C pernicious anemia
+073 C cold soreness in the low back and knees|puffy swelling of the limbs|inhibited urination|frequent urination|phlegm-fluid retention|cough|panting|wasting - thirst
+074 F immune function
+075 F metabolize proteins|red blood cells
+076 -
+077 -
+078 C symptoms associated with menopause|hot flushes
+079 F sleep
+080 C aches|pains of muscles and joints|backache|lumbago|strains|sprains|arthritis
+081 -
+082 C joint pain|osteoarthritis|fever|common cold|headache pain
+083 C pain|stiffness|osteoarthritis
+084 F muscle recovery|tissue formation|muscle function|physical performance;C muscle tissue damage
+085 C fever|common cold|influenza
+086 -
+087 F metabolize carbohydrates, fats and proteins
+088 F bile excretion|contraction of the gallbladder
+089 C iron deficiency anaemia
+090 C insomnia
+091 -
+092 F time it take to fall asleep|sleep onset latency|sleep quality;C delayed sleep phase syndrome
+093 F fatigue resistance
+094 F Blood Pressure levels
+095 C nervous tension|nervousness|restlessness
+096 C stress|mental fatigue|sensation of weakness
+097 C pain|sensitive teeth
+098 F eye health;C cataracts|age related macular degeneration
+099 -
+100 -
+101 C elevated total cholesterol
+102 C chronic venous insufficiency|CVI|sensation of swelling|heaviness|tingling of the legs
+103 F metabolism of carbohydrates, fats, proteins|growth anddevelopment
+104 F bones|teeth
+105 C osteoporosis
+106 -
+107 F development of the brain|eyes|nerves;P children up to 12 years of age
+108 -
+109 -
+110 F liver function
+111 -
+112 C premenstrual syndrome|PMS
+113 C digestive upset|disturbances|lack of appetite|nausea|digestive spasms|indigestion|dyspepsia|flatuent colic
+114 C exposed dentine
+115 F bacteria on the skin
+116 C backache|dribbling of urine after micturition|seminal emission|diarrhea;F eyesight|liver|kidney
+117 C peripheral neuropathic pain
+118 F eyesight|bone growth|skin
+119 F blood glucose levels
+120 F growth anddevelopment
+121 F liver
+122 -
+123 F emotional aspects of sexual health
+124 C digestive disturbances|dyspepsia|flatulence|bloating|belching
+125 C osteoarthritic|joint pain
+126 F metabolize carbohydrates, fats and proteins
+127 -
+128 F cognitive health|brain function
+129 F heart function
+130 F stamina
+131 F eyesight|skin|membranes|muscle|immune function
+132 F sleep;C restlessness|insomnia|mental stress|digestive disturbances|dyspepsia
+133 -
+134 F function of the liver|detoxification
+135 C pain of menstruation
+136 C chronic venous insufficiency|CVI|sensation of swelling|heaviness|tingling of legs
+137 C douleurs osteoarthritiques
+138 F protein synthesis
+139 F lean muscle tissue
+140 C premature aging of the skin
+141 C perturbation|angrypnia|neurasthenia
+142 -
+143 F cognitive function;P adults
+144 C Ulcerative Colitis
+145 C pain at hypochondriac regions|dizziness
+146 C fullness and constriction in the chest|abdominal distension|retention of undigested food|belching|casting up of gastric acid
+147 -
+148 F digestive;C upset stomach
+149 C pellicules
+150 F cell division|specialisation
+151 -
+152 F muscle function
+153 -
+154 F cardiovascular health
+155 F formulation of connective tissue
+156 F cholesterol levels
+157 -
+158 C sensitive teeth|sensitivity
+159 -
+160 F skin
+161 C skin conditions|eczema|minor wounds|chapped skin|colds|flu|coughs
+162 F cartilage|teeth|gums|connective tissue formation|wound healing
+163 F sleep|sleep-wake cycle
+164 C acne
+165 F hair growth
+166 C phlegm|cough;F lung
+167 C muscle|joint pain|backache|strains|bruises|sprains|arthritic pain|pain of tendons and ligaments
+168 F weight management
+169 F function of the thyroid gland
+170 -
+171 C skin conditions
+172 F function of the kidney|circulation
+173 C minor urinary tract inflammations
+174 C Acne
+175 C painful menstruation
+176 -
+177 -
+178 -
+179 C damage to telomeres;F telomere support|telomere maintenance
+180 C mental fatigue|mental stress
+181 C pain|swelling of the joints
+182 F spleen|kidney
+183 C menopausal symptoms|night sweats|sleeping disorders|nervousness|lack of concentration|vaginal dryness
+184 F wound healing
+185 C lowered resistance
+186 F kidney
+187 -
+188 F immune function|wound healing
+189 -
+190 C joint pain|osteoarthritis
+191 C fever|diarrhea
+192 F cognitive function;C mental fatigue|mental stress
+193 F sexual interest;P men
+194 -
+195 C minor burns|sunburn
+196 F sleep;C restlessness|insomnia|mental stress
+197 F sleep
+198 -
+199 F glucose metabolism
+200 C gastrointestinal disturbances|sluggish digestion|upset stomach|cructation|flatulence
+201 C joint pain|osteoarthritis
+202 C Acne
+203 C pain
+204 F mood
+205 F strength|power|performance
+206 C cyclical mastalgia|recurrent breast pain
+207 C acne|breakouts
+208 C fatigue|mental stress
+209 F cardiovascular growth
+210 C intestinal worms|ringworm|Tinea corporis
+211 C weakness after sickness|lassitude|loss of appetite;F spleen
+212 C menstrual pain|symptoms associated with menopause|premenstrual syndrome|PMS
+213 C colic|menstrual pain
+214 C minor skin wounds|burns|bruises|irritations|local inflammations
+215 C joint pain
+216 F eyesight
+217 F cognitive function;C mental fatigue|mental stress
+218 C pain|inflammation in muscles and joints|sprains|bruises|joint pain
+219 -
+220 F immune system
+221 C coughs
+222 F bowel movement;C ringworm|Tinea corporis
+223 -
+224 C tinnitus|impairment of hearing|dizziness|blurred vision
+225 -
+226 F connective tissue formation|wound healing
+227 C skin cancer|early skin again
+228 F gastrointestinal health
+229 -
+230 F physical capacity|performance;C physical stress
+231 F santé cognitive|fonctions cérébrales
+232 F nasal passages
+233 F cholesterol|cholesterol absorption
+234 F hair|skin|nails
+235 C nausea|vomiting|motion sickness|seasickness
+236 C cold sores
+237 F skin
+238 C caries|cavity
+239 F connective tissue formation
+240 F Calmness;C Stress
+241 -
+242 C stress|sleeplessness|fatigue
+243 C chills|fever|feeling of fullness|discomfort in the chest and hypochondrium
+244 F acid/base metabolism
+245 C Brittle nails|falling hair|flaky scalp
+246 C bronchial coughs
+247 -
+248 F total sleep time|sleep quality;C sleep restrictions|altered sleep schedule|shift-work|jet lag
+249 F muscle protein synthesis
+250 C cough
+251 C general debility
+252 F eyesight|skin membranes|immune function
+253 F skin
+254 -
+255 -
+256 C pain|osteoarthritis
+257 F bones|teeth
+258 -
+259 -
+260 -
+261 C neural tube defects;P prior to becoming pregnant|early pregnancy
+262 -
+263 F peau;C fissures|secheresse
+264 P infant
+265 C wounds|boils|furunculosis|impetigo
+266 C flatulent dyspepsia
+267 C migraine
+268 C swelling|sore throat
+269 C pain
+270 F cognitive function;P adults
+271 F wound healing|connective tissue
+272 C cataracts
+273 -
+274 F integrity of cells within the brain
+275 F red blood cells
+276 F exercise capacity;C cardiovascular diseases
+277 -
+278 F red blood cells
+279 -
+280 F weight gain
+281 F functional ability|joint range of motion|postural stability;C osteoarthritis
+282 C nervousness
+283 F metabolism of iron
+284 F biological functions
+285 F testosterone
+286 F immune system
+287 F muscle recovery;C muscle tissue damage
+288 C fatigue
+289 C bleeding|swelling|pain
+290 F glucose metabolism
+291 F night vision
+292 F blood total (and LDL) cholesterol
+293 C discomfort in hypochondria
+294 F sleep-wake cycle|circadium rhythm
+295 -
+296 -
+297 F cardiovascular health;C migraine headaches|nausea|vomiting
+298 F physical aspects of sexual health
+299 C premenstrual symptoms|menstrual cycle irregularities|symptoms associated with menopause|hot flushes
+300 C insomnia|forgetfulness|fatigue|listlessness|poor appetite;F Heart
+301 F brain function
+302 C pain|sensitive teeth|sensitivity
+303 C foot discomfort|tired, sweaty feet
+304 F croissance|développement
+305 F skin|membrane
+306 -
+307 F cardiovascular health;P adults
+308 C Calcium|Magnesium|Zinc deficiency
+309 F serum riglycerides|triacylglycerols
+310 F eyesight|skin membranes|immune functions
+311 C insomnia|nervous stress
+312 F mental|physical performance
+313 -
+314 C occasional constipation
+315 F structure and function of cartilage
+316 F urine volume|flow|urinary tract
+317 -
+318 -
+319 F function of the thyroid gland|wound healing|growth|development
+320 F Tissue Formation
+321 F metabolism
+322 C blackheads|acne
+323 F lean muscle
+324 C Vitamin D deficiency;P adults under 50 years of age
+325 F digestive system health|muscle tissue repair;C physical stress
+326 C restlessness;F sleep
+327 -
+328 C nervous dyspepsia|nervousness|stress;F digestion
+329 -
+330 F cardiovascular health;P adults
+331 C muscle aches|arthritic pain|backache
+332 P adults
+333 F physical capacity|performance;C physical stress
+334 F Stomach
+335 F digest proteins
+336 F tendons|bones
+337 C tooth decay|cavity
+338 F cartilage|joint health;C deterioration of cartilage
+339 C bronchitis|coughs|colds
+340 C elevated blood lipid levels|hyperlipidaemia;P adults
+341 F bowel movement
+342 F sleep
+343 C joint stiffness|pain|rheumatism
+344 C cellulite|tissue congestion|localized inflammation of the skin
+345 C offensive mouth odours
+346 F sleep
+347 -
+348 C vitamin A|E|B6|B12|biotin|thiamine|riboflavin|pantothenic acid|niacin|zinc deficiencies
+349 -
+350 C minor urinary tract infections|burning sensation|frequent urination
+351 C recurrent urinary tract infections|UTIs;P women
+352 C bone|joint pain|osteoarthritis
+353 F Hormone
+354 F strength|power|performance|levels
+355 C sensitivity
+356 C constipation|irregularity
+357 -
+358 F nose|sinus drainage;C stuffy and congested nose|allergies|colds|upper respiratory tract infections
+359 F cells|tissues
+360 P pregnant|breastfeeding women
+361 F perspiration;C night sweats
+362 C dental caries
+363 C sore throat|pharyngitis
+364 C upper respiratory tract infections|common colds;P adults
+365 -
+366 -
+367 C heartburn|acid indigestion
+368 F cognitive health|brain function
+369 C acne
+370 C pain
+371 F skin membranes|skin
+372 C mild urinary tract infections
+373 F spleen|lung;C thirst
+374 F liver function
+375 -
+376 F digestive|intestinal health
+377 -
+378 C stomach complaints|nausea|cramping|flatulence
+379 C sciatica|neuralgia
+380 -
+381 C fatigue;F endurance|motor performance
+382 F relaxation
+383 -
+384 -
+385 -
+386 F tissue formation|muscle function|metabolizing carbohydrates, fats and proteins
+387 C minor skin wounds
+388 C dry eyes
+389 F bones|teeth
+390 -
+391 C swelling|itching
+392 C dermatological conditions
+393 F bowel movements;C occasional constipation
+394 F digestion;C nervousness|stress
+395 -
+396 F collagen formation|bones|cartilage|teeth|gums
+397 F alertness|wakefulness|cognitive performance
+398 C stress;F relaxation|sleep
+399 F bile flow
+400 C déficiences alimentaires|TDA|TDAH
+401 C spasmodic cough|bronchitis
+402 F spleen|lung|kidney|production of body fluid|nerves
+403 C pain associated with menstruation
+404 C lower abdominal distention|pain
+405 F testosterone production
+406 F cardiovascular health|cognitice health|brain function
+407 F bones|teeth
+408 C diarrhea
+409 -
+410 F spleen|stomach
+411 C occasional constipation
+412 C muscle fatigue;F carnosine levels
+413 -
+414 F stop smoking
+415 C vitamin B1|vitamin B6 deficiencies
+416 F nerve
+417 -
+418 F eyesight|skin|membranes|immune function|night vision|bones|teeth
+419 C heartburn|upset stomach
+420 C muscle damage;F muscle recovery
+421 -
+422 F cartilage
+423 F intestinal|gastrointestinal health
+424 C bleeding|vitamin K deficiency
+425 F protein synthesis
+426 F bones|cartilage|teeth|gum|absorption and use of calcium and phosphorus
+427 F immune system|glucose levels;C nervouseness
+428 F digestion|circulation
+429 C dizziness|insomnia|asthenic cough
+430 F metabolize fats, carbohydrates, and protein
+431 C flu|colds|coughs
+432 C digestive disturbances|flatulent dyspepsia
+433 C chest complaints|catarrhs|coughs|bronchitis|inflammatory conditions of the gastrointestinal tract|gastritis
+434 -
+435 F protein synthesis
+436 F cardiovascular health|connective tissue formation
+437 F liver
+438 C nervous conditions of the digestive tract|nervous diarrhoea|indigestion|gas
+439 F intestinal|gastrointestinal health
+440 F eyesight|night vision
+441 F muscle function
+442 -
+443 F digestion|appetite
+444 C spontaneous sweating
+445 -
+446 C pain|itching|minor skin irritations
+447 -
+448 F lungs;C frequent colds
+449 C pain|teething;P children
+450 C pain|inflammation|minor wounds|cuts|burns|minor skin irritations
+451 -
+452 F metabolize nutrients|energy metabolism
+453 F teeth
+454 F tometabolize fats
+455 C vitamin B3 deficiency
+456 -
+457 F metabolize fats and proteins|bones|cartilage|teeth|gums|connective tissue formation|wound healing
+458 C fatigue;F endurance|motor performance
+459 F bones
+460 C chest complaints|excess mucous|catarrhs|coughs|bronchitis
+461 F energy production
+462 F bones|teeth|absorption and use of phosphorus
+463 C vitamin D deficiency;P adults aged 19-70
+464 F functioning of the thyroid gland
+465 C occasional constipation;F bowel movement
+466 P adults
+467 -
+468 F mood balance
+469 F cognitive function|memory|peripheral circulation;P adults
+470 C itch
+471 F urination;C itching of the skin
+472 F cognitive function|physical capacity|performance;C mental fatigue|mental stress|physical stress
+473 C joint pain|stiffness
+474 -
+475 F stomach|secretion of body fluids;C dryness
+476 -
+477 F brain
+478 F bowel movement
+479 -
+480 F digestive
+481 F blood circulation;C pain
+482 -
+483 F cognitive health|brain function|cardiovascular health|serum triglycerides|triacylglycerols
+484 C intestinal worms
+485 -
+486 P pregnancy
+487 C excessive perspiration of feet and palms|plantar and palmar hyperhydrosis
+488 C withdrawal symptoms;F smoking cessation
+489 C tartar
+490 -
+491 C joint discomfort|osteoarthritis of the knee
+492 F connective tissue formation|wounds healing
+493 -
+494 F Liver Health|Liver
+495 C pain|inflammation|minor wounds|cuts|burns|minor skin irritation
+496 -
+497 -
+498 F sleep
+499 F enamel protection
+500 C acne pimples
+501 F eyesight|skin|membranes|immune function
+502 -
+503 -
+504 F serum triglycerides|triacylglycerols
+505 C gastrointestinal symptoms|abdominal pain|bloating|diarrhea|flatulence|heartburn|nausea
+506 -
+507 -
+508 F development of the brain|eyes|nerves;P children up to 12 years of age
+509 F Digestive
+510 -
+511 C Irritable Bowel Syndrome|IBS|abdominal discomfort|gas|bloating
+512 F digestive function
+513 F digestion
+514 -
+515 -
+516 -
+517 C chronic cutaneous diseases|eczema|psoriasis|pruritus
+518 C difficulty in urination|benign prostatic hyperplasia
+519 F alertness|wakefulness|cognitive performance
+520 C elevated blood lipid levels|hyperlipidemia
+521 C pricking pain in the epigastrium|abdominal pain|dysmenorrhea
+522 F physical stamina
+523 C dandruff
+524 C cough with expectoration of yellow phlegm|constriction and distending pain in the chest|common cold|sore throat|bronchitis
+525 F skin|hair|nail
+526 C headache|dizziness|palpitations|restlessness|insomnia|forgetfulness
+527 C respiratory tract inflammation|bronchitis|throat inflammation
+528 C fatigue;F endurance|motor performance
+529 F circulation
+530 C cavities
+531 -
+532 C fever
+533 F tissue formation|wound healing
+534 C venous insufficiency
+535 C symptoms associated with menopause
+536 F absorption and use of calcium and phosphorus
+537 C vitamin C|vitamin E|vitamin D|vitamin B6|vitamin B12|thiamine|riboflavin|niacin|folate|biotin|pantothenic acid|iodine|zinc|selenium|copper|chromium|molybdenum deficiencies
+538 C fatigue;F endurance
+539 F liver function
+540 C fatigue;F alertness|wakefulness
+541 -
+542 F skin moisture
+543 C bronchial illness|coughs|colds
+544 F digestion
+545 -
+546 C soreness|ache of the leg and knee
+547 -
+548 F eye health
+549 C exercise-induced muscle breakdown
+550 C postoperative cheek swelling|pain
+551 F bones|teeth;C osteoporosis
+552 C hot flashes|flushes;P post-menopausal women
+553 F tissu formation
+554 C weakness|aching in lower back and knees|night sweat|seminal emission
+555 C headache pain
+556 -
+557 F sinew|bone
+558 F flore intestinale
+559 F bones|cartilage|teeth
+560 C diarrhea
+561 -
+562 F strength|performance
+563 F cognitive health|brain
+564 F plasma glutamine levels|immune system health|digestive system health;C physical stress
+565 C constipation|irregularity
+566 F total sleep time|sleep quality|sleep-wake cycle|circadian rhythm|time it takes to fall asleep|sleep onset latency;C sleep restriction|altered sleep schedule|shift-work|jet lag|daytime fatigue|sleep disturbance|delayed sleep phase disorder
+567 C sunburn
+568 C Dry, Itchy Skin|Minor Skin Irritation|Diaper Rash|Chafing
+569 F immune
+570 F relaxation|cognitive function|memory|peripheral circulation|mental focus|mental stamina|alertness|wakefulness|cognitive performance;C stress|mental fatigue|sensation of weakness;P adults
+571 C dysmenorrhea
+572 F bones|teeth
+573 C acne blemishes
+574 F metabolize fats, carbs, and proteins|alertness|wakefulness|cognitive performance
+575 F bone mineral density
+576 C fever|cough;F strength
+577 C allergic rhinitis|hayfever
+578 C painful menstruation;F heart
+579 F glucose metabolism|metabolize carbohydrates and fats
+580 F appetite|digestion
+581 F protein synthesis|muscle protein synthesis
+582 F cartilage|joint health
+583 F body tissues|muscle protein synthesis
+584 F metabolize carbohydrates, fats and proteins
+585 F red blood cells
+586 C heartburn|indigestion|hyperacidity|dyspepsia
+587 -
+588 F digestive
+589 C sore throat
+590 C lack of appetite|fatigue|diarrhea;F spleen|lungs
+591 -
+592 F post-exercise recovery
+593 -
+594 -
+595 C irritable bowel symptoms
+596 C démangeaisons|irritations mineures cutanées
+597 C constipation|irregularit
+598 F heart function
+599 C weak urine flow|incomplete voiding|dripping|pain|frequent daytime and night time urination

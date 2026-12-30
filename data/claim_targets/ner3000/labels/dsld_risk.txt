@@ -1,0 +1,600 @@
+000 -
+001 P pregnant|lactating;C bowel|bile duct obstruction|gallstones|liver|gall bladder disorders
+002 -
+003 S caff eine
+004 C hair loss|heart disease|kidney disease|prostate enlargement|medical condition
+005 C fatal poisoning;P children under 6
+006 S thyroid medications
+007 P pregnant|planning to become pregnant|nursing;S medications;C peptic ulcers
+008 -
+009 C difficulty in swallowing
+010 P pregnant|nursing|under 18
+011 S antiepileptic drugs|aed|phenytoin|carbamazepine|primidone|valproic acid|fosphenytoin|valproate|phenobarbital|lamotrigine;F folate absorption|metabolism of circulating folate
+012 -
+013 S blood thinning|medications
+014 C high blood pressure|heart|kidney|thyroid|psychiatric disease|anxiety|depression|seizure disorders|strokes|medical condition
+015 -
+016 S caffeine|stimulants
+017 P nursing|pregnant|considering pregnancy
+018 C digestive irritation
+019 C bleeding|clotting disorders;S anticoagulants
+020 P pregnant|breast feeding
+021 C inherited or acquired bleeding predispositions;S anticoagulants
+022 -
+023 P pregnant|nursing
+024 C intestinal|bile duct blockage|inflammation of the gallbladder
+025 C breast cancer|prostate cancer|prostate enlargement|heart disease|low good cholesterol hdl;S dietary supplements|prescription drug|over the counter drug
+026 -
+027 C medical condition;S prescription|over the counter drug
+028 P pregnant|nursing mothers|children under the age of 18;C known medical condition
+029 C disease
+030 P pregnant|nursing;C health condition;S medication
+031 S caffeine|stimulants
+032 C prostate cancer|prostate enlargement|heart disease|low good cholesterol hdl;S prescription drug|over the counter drug
+033 -
+034 -
+035 C medical condition;S medication;P pregnant|nursing
+036 C medical condition;S prescription medication|blood thinning medication
+037 P pregnant|nursing|under 18 years of age
+038 S medications
+039 -
+040 C medical condition|diabetes|anxiety disorders|seizure disorders|glaucoma|cardiovascular conditions|hypertension|detrusor instability|osteoporosis|kidney disorders|iron deficiency;S lithium|diuretic medications|anticonvulsive medications|blood glucose modifiers|prescription|over the counter medication
+041 P pregnant|nursing mothers|children under age of 18;C known medical condition
+042 -
+043 P pregnancy
+044 -
+045 C bleeding|dizziness|constipation|hemorrhoids|mood swing
+046 -
+047 S anti depressant medication
+048 S acid reducers
+049 -
+050 -
+051 C gi discomfort
+052 S quinolones|tetracycline
+053 -
+054 P children under the age of 18|nursing|pregnant
+055 S nitrates|erecile dysfunction medication;C chest pain
+056 S interferon therapy|medications|medications that depress the central nervous system|sedatives|antihistamines|antidepressants|anti anxiety|antipsychotic agents|blood thinning medications;C blood clotting disorders|thyroid conditions|grave s disease|glaucoma|nocturnal asthma|depression|neuropsychiatric conditions|schizophrenia|parkinson s disease
+057 S anticonvulsant drugs|carbamazepine|fosphenytoin|phenytoin|phenobarbitol|valproic acid
+058 C medical condition|heart|liver|kidney|thyroid disease|psychiatric|epileptic disorders|difficulty urinating|diabetes|high blood pressure|cardiac arrhythmia|recurrent heartaches|enlarged prostate|glaucoma;S medications|maoi inhibitors|antidepressants|aspirin|non steroidal anti inflammatory drugs|phenylephrine|ephedrine|pseudoephedrine|over the counter products|dietary supplements
+059 S blood thinning medication;P pregnant|nursing
+060 S medication|maoi inhibitors|antidepressants|aspirin|blood thinning medications|nonsteroidal anti inflammatory drugs|phylephrine|ephedrine|pseudoepherine|stimulants
+061 S caffeine products;C nervousness|irritability|sleeplessness|rapid heartbeat
+062 P pregnant|nursing women;S medication;C health condition
+063 -
+064 -
+065 -
+066 S medications;C health issues
+067 S alcohol|drugs|natural health products with sedative properties
+068 C birth defects|reproductive harm
+069 -
+070 P pregnant|nursing;S medication
+071 C birth defects
+072 P pregnant|nursing;C medical condition
+073 C acne|hair loss|hair growth on the face|agressiveness|irritability|increased levels of estrogen;P women
+074 C illness;S medication
+075 S medications;C medical condition
+076 P children under the age of 2
+077 -
+078 -
+079 P pregnant|breastfeeding;C liver disease|elevated liver enzymes
+080 C health condition|per existing health condition
+081 S hormone therapy
+082 P pregnant women|children
+083 C kidney disorder|hypercalcemia|hypercalciuria;S medications;P pregnant|nursing
+084 -
+085 P pregnant|nursing;S medications;C medical conditions
+086 -
+087 P pregnant|nursing;C medical condition;S medication
+088 P infants
+089 C medical conditions;S prescription medications
+090 C bleeding disorders|bleeding;S anti coagulant|anti platelet therapy
+091 -
+092 P pregnant|nursing
+093 P pregnant|nursing mothers|children under the age of 18
+094 -
+095 -
+096 S anticoagulants;P pregnant|nursing;C medical conditions
+097 -
+098 -
+099 -
+100 P pregnant|nursing mothers|children under 18 years of age;C known medical condition|diabetes
+101 -
+102 C allergic reactions
+103 -
+104 -
+105 C galactosemics
+106 P healthy adults|persons under the age of 18 years
+107 C medical conditions;S medications
+108 S synephrine|ephedrine
+109 P pregnant|nursing;S medications
+110 P children over 8 years
+111 P pregnant|breastfeeding
+112 -
+113 -
+114 C high blood pressure|edema
+115 P pregnant|planning to become pregnant|breastfeeding;S prescription medications;C medical condition
+116 C estrogen dependent tumors
+117 C health condition
+118 -
+119 C allergic reaction
+120 C medical condition
+121 S alcoholic beverages
+122 P those under the age of 18|pregnant|trying to get pregnant|nursing
+123 P pregnant|nursing mothers|children under 18;S prescription medication|anti depressant
+124 P below 18 yrs in age|pregnant|attempting to become pregnant|nursing;C long term sleep difficulties|medical condition|chronic diseases;S medication|sedatives|tranquilizers|sleep aid
+125 P pregnant|nursing;S medication|cyclosporine|blood pressure medications|warfarin;C medical condition
+126 S medication;C medical condition
+127 P pregnant|breastfeeding;C autoimmune|immune system disorder|liver|gallbladder disease;S immunosuppressants
+128 -
+129 P pregnant|considering becoming pregnant|lactating
+130 -
+131 C high blood pressure|fluid retention|kidney disorder
+132 -
+133 P healthy men
+134 P pregnant|breast feeding;C medical condition;S medication
+135 C breast cancer|uterine|ovarian cancer;S oral contraceptive medication
+136 -
+137 C sudden change in bowel habits|rectal bleeding|failure to move bowels|serious condition
+138 -
+139 P nursing|pregnant|considering pregnancy;S birth control pills;C severe or excessive uterine bleeding
+140 S prescription medications;C medical condition
+141 C flushing of the skin
+142 P pregnant|lactating;S medications
+143 C kidney stones
+144 -
+145 C herpes;S blood pressure|erectile dysfunction medication
+146 -
+147 -
+148 P people under the age of 18
+149 P pregnant|nursing mothers|children under 18 years of age;C known medical conditions
+150 -
+151 S prescription drugs
+152 S anticoagulants|warfarin|coumadin;P pregnant|breastfeeding
+153 F absorption of zinc
+154 S mao inhibitors
+155 P men|pregnant|lactating
+156 S medications;C medical condition
+157 P woman|under the age of 40;C prostate cancer|prostate enlargement|breast|ovarian cancer|hormone sensitive disorder|heart disease|low good cholesterol hdl|high blood pressure|diabetes|liver disease|kidney disease|thyroid disorder|psychiatric problems|pernicious anemia|nervousness|anxiety|seizure disorder|stroke;S prescription drug|mao inhibitors|anti seizure medication|over the counter drug
+158 P pregnant|breastfeeding;S blood thinning medication
+159 -
+160 S calcium|aluminum|magnesium hydroxide
+161 C birth defects|reproductive harm
+162 C diarrhea|loose stools|abdominal pain
+163 -
+164 -
+165 C auto immune conditions|depressive disorders;S sedatives|corticosteroid drugs;P pregnant|lactating women
+166 P less that 40 years old
+167 -
+168 S anti depressant drugs|mao inhibitors|bicyclic|tricyclic|fluoxetine
+169 -
+170 P adults
+171 P pregnant|lactating
+172 -
+173 -
+174 -
+175 C restlessness|insomnia|gastrointestinal disorders|heart attack|stroke
+176 -
+177 -
+178 P pregnant|lactating
+179 S pharmaceuticals|nutraceuticals|over the counter medications
+180 P under the age of 18|pregnant|nursing a baby;C known or suspected medical conditions;S prescription drug|otc medication
+181 P pregnant|lactating women
+182 P pregnant|nursing;S medication
+183 P pregnant|nursing mothers|children under the age of 18;S prescription drugs
+184 -
+185 F alertness|focus|energy
+186 P pregnant|nursing
+187 P pregnancy;C inflammatory kidney disease
+188 C autoimmune conditions|depressive disorders;P pregnant|lactating women
+189 P pregnant|nursing;S medication;C heart|liver|kidney|thyroid disease|psychiatric|epileptic disorders|difficulty urinating|diabetes|high blood pressure|cardiac arrhythmia|recurrent headaches|enlarged prostate|glaucoma
+190 S levodopa
+191 P pregnant|lactating;C health condition|immunocompromised;S medication
+192 F sleep
+193 P adults
+194 C liver problems
+195 -
+196 S medication|maoi inhibitors|antidepressants|aspirin|non steroidal anti inflammatory drugs|phenylephrine|ephedrine|pseudoephedrine|stimulants
+197 C rectal bleeding|failure to have a bowel movement|serious condition|known medical condition;S medication
+198 P pregnant|nursing;C illness;S anticoagulants|medications
+199 C liver trouble|abdominal pain|dark urine|jaundice
+200 C prostate cancer|prostate enlargement|heart disease|low good cholesterol hdl|health or medical condition;P women under the age of 40;S prescription drug|over the counter drug medications
+201 C diabetes
+202 S blood thinners
+203 P healthy adults over the age of 18 years old
+204 S medication
+205 -
+206 -
+207 -
+208 -
+209 S medications
+210 -
+211 S medications
+212 S anti coagulant medications|prescription drugs
+213 C pre existing medical conditions;S medications;P those under the age of 18|contemplating pregnancy|pregnant|nursing
+214 P pregnant|nursing;C medical condition;S medications
+215 C myocardial infarction
+216 C blood clotting disorder
+217 C high blood pressure|diabetes|liver disorders|kidney disorders|gastrointestinal disorders|hypokalemia
+218 C kidney|urologic disease|gastrointestinal disorders
+219 S alcohol|prescription drugs|medications|tyramine containing foods|beer|red wine|fermented or aged foods|yeast|cheese|soy
+220 -
+221 -
+222 S anti coagulant drugs|warfarin|coumadin|heparin;P pregnant|lactating
+223 C gallstones;S prescription drugs
+224 P pregnant|lactating
+225 C loose stools|abdominal pain
+226 S ephedrine alkaloids
+227 -
+228 C cancer
+229 C medical conditions|disease|hypotension|hypertension|heart|liver|thyroid disease|diabetes|psychiatric disease|asthma|pernicious anemia|anxiety|depression|seizure disorder|cardiac arrhythmia|stroke|prostate enlargement;S prescription drug
+230 S medications|mao inhibitors|ssr inhibitors|antidepressants|anti inflammatory drugs|aspirin|caffeine|synephrine|phenylephrine|ephedrine|pseudoephedrine|stimulants
+231 F uptake transport or delivery of oxygen|oxygen uptake;P athlete|competitive athletes
+232 F insulin
+233 P pregnant|nursing|trying to conceive;S medication;C medical condition
+234 P pregnant|nursing;S medication;C medical condition
+235 -
+236 C pernicious anemia
+237 S prescription medication
+238 -
+239 S diabetes medication
+240 -
+241 -
+242 -
+243 P pregnant
+244 -
+245 C pre existing medical condition|high or low blood pressure|cardiac arrhythmia|anxiety|depression|stroke|heart|liver|kidney|thyroid disease|seizure disorder|psychiatric disease|diabetes|prostate cancer|prostate enlargement|low good cholesterol hdl|medical condition;S prescription drug|over the counter drug
+246 -
+247 P pregnant|nursing mothers|children under the age of 18;S mao inhibiting drugs;C known medical condition
+248 P pregnant|nursing;S medications;C impaired kidney function|gastrointestinal distress
+249 -
+250 C serious medical condition;P pregnant|lactating women
+251 C medical condition
+252 -
+253 -
+254 C fatal poisoning;P children under 6
+255 P children|pregnant|lactating women
+256 C choking;P children under 4 years
+257 S medications|supplements
+258 P persons under 18 years of age
+259 C rapid heart beat|dizziness|severe headache|shortness of breath
+260 -
+261 P children|pregnant|breastfeeding;S cholesterol reducing medication
+262 -
+263 F weight reduction
+264 P may be pregnant|pregnant|nursing
+265 -
+266 P adult|children
+267 P under 2 years of age
+268 -
+269 -
+270 P pregnant|nursing;S medication|maoi|antidepressants|aspirin|nonsteroidal anti inflammatory drugs|phenylephrine|ephedrine|pseudoephedrine|stimulants;C medical condition|heart|liver|kidney|thyroid disease|psychiatric|epileptic disorders|difficulty urinating|diabetes|high blood pressure|cardiac arrhythmia|recurrent headaches|enlarged prostate|glaucoma
+271 -
+272 C frequent diarrhea|medical condition;S medication;P pregnant|nursing
+273 P healthy adults 18 50 years of age
+274 -
+275 -
+276 C allergic response
+277 S antibiotic medications
+278 P pregnant|nursing mothers|children under 18;C known medical condition
+279 -
+280 P pregnancy;F hormones
+281 C tingling sensation
+282 C cancer|birth defects|reproductive harm
+283 P anyone under 18 years of age|pregnant|nursing women
+284 P nursing|pregnant;S medication;C medical condition
+285 -
+286 S medications
+287 P pregnant|breastfeeding;C liver|gall bladder disorders|bowel obstruction
+288 S prescription medicine;C medical condition
+289 P pregnant|breastfeeding
+290 C sudden change in bowel habits|rectal bleeding|failure to have a bowel movement|serious condition
+291 S anticoagulant|antihypertensive medications|chemotherapy agents
+292 C pain|swelling|breathing difficulties
+293 -
+294 P pregnant|nursing;C health conditions;S medications
+295 C severe increase in blood pressure;S maois
+296 -
+297 -
+298 P pregnant|may become pregnant|breastfeeding;S immunosupressive therapies
+299 -
+300 S prescription drugs;P children|pregnant|nursing
+301 C fatal poisoning;P children under 6
+302 -
+303 -
+304 -
+305 C gi upset|abdominal cramping|nausea|diarrhea
+306 C thyroid condition
+307 -
+308 P those under the age of 18|pregnant|nursing
+309 C hypoglycemia
+310 P pregnant|nursing
+311 P children under 12 years old
+312 C bi polar syndrome|depressive states
+313 -
+314 C gout;P pregnant
+315 -
+316 C rapid heartbeat|dizziness|blurred vision
+317 P pregnant|nursing|trying to conceive;S medications|blood thinners|anticoagulants|immunosuppressants|photosensitizing medications;C sensitivity to sunlight|coagulopathy|liver|kidney condition|known medical condition
+318 C medical condition
+319 C known medical condition|high blood pressure|diabetes|cardiovascular disorder|heart disease|hypothyroidism
+320 -
+321 P pregnant|nursing;C medical condition;S medications|supplements
+322 -
+323 -
+324 P pregnant|nursing;S medication
+325 -
+326 -
+327 -
+328 P expectant women
+329 -
+330 P pregnant|nursing;S medications|caffeine|stimulants|synephrine|phenylephrine|maoi inhibitors
+331 P pregnant|wishing to become pregnant|breastfeeding|children|adolescents
+332 P nursing|pregnant mothers
+333 C nervousness|irritability|sleeplessness|rapid heart beat
+334 -
+335 -
+336 -
+337 S prescription drug|over the counter medication;C existing medical condition
+338 -
+339 -
+340 P children under the age of 12 years|adult
+341 -
+342 P pregnant|nursing;S medications;C kidney stones|high or low blood pressure|edema|fever|painful urination|spasms|blood in the urine|medical condition
+343 P pregnant|nursing women;C pre existing health condition
+344 P child;S medication;C medical condition
+345 P pregnant|may become pregnant|breastfeeding;S anticoagulant drugs|warfarin
+346 C ulcers;F stomach acid production
+347 -
+348 C underlying health conditions;S medications
+349 P children under 18|pregnant|lactating
+350 P pregnant|breast feeding women|children|elderly people;C serious illness
+351 P pregnant|nursing;S medications;C medical condition
+352 -
+353 -
+354 C cold sores
+355 -
+356 S medications|nitroglycerin;C medical condition
+357 S medications|blood thinners;C medical condition
+358 -
+359 C nervousness|light headedness|irritability|sleeplessness|rapid heartbeat
+360 -
+361 C stomach upset
+362 -
+363 -
+364 -
+365 S blood therapy|thinners
+366 C allergic reactions
+367 S caffeine
+368 F vitamin d levels
+369 S medication
+370 P pregnant|nursing|under the age of 18;C known medial condition;S medications
+371 P pregnant|nursing;C fibrocystic breast disease|high blood pressure;S maoi|ssri drugs|antihypertensive medications
+372 P pregnant|nursing;S medications;C medical condition
+373 P adult
+374 -
+375 -
+376 -
+377 -
+378 C calcium oxalate kidney stones
+379 -
+380 S chemotherapy drugs
+381 C liver problems|unexplained fatigue|abdominal pain|loss of appetite|fever|vomiting|dark urine|pale stools|yellow eyes or skin
+382 -
+383 C niacin skin flush|warm tingling reddening of the skin|niacin flush|passing chill|rash
+384 S medications|drugs|supplements that can induce sleep or drowsiness|melatonin
+385 -
+386 P pregnant|nursing;S medication|blood thinning medication;C medical condition
+387 S food supplements
+388 S prescription medication;C serious medical condition;P pregnant|breastfeeding
+389 F insulin;C diabetics
+390 F weight reduction
+391 S sulfasalazine;F absorption and metabolism of folic acid
+392 S antidepressant medications|medications;P pregnant|nursing
+393 -
+394 S prescription antidepressants|maoi s|ssri s
+395 C loose stools|flatulence|diarrhea|abdominal discomfort
+396 C diabetic;P pregnant|lactating
+397 S medication;C medical condition|autoimmune condition|depressive disorder;P pregnant|lactating
+398 C pre existing condition
+399 C toxic to the liver
+400 P adolescents
+401 C anxiety|sleep disturbance
+402 S anticoagulant drugs
+403 -
+404 -
+405 -
+406 P men|women;C prostate condition|prostate disease;S birth control pills
+407 S medication;C medical condition;P pregnant|nursing
+408 -
+409 F weight management
+410 C lose stools|gas|bloating
+411 S medication;C medical condition
+412 -
+413 -
+414 -
+415 -
+416 C fatal poisoning;P children under 6
+417 F serum ethinylestradiol concentrations;P women;S oral contraceptives
+418 S prescription drug|over the counter medication;C medical condition
+419 C gall bladder condition|irritable bowel disorder|recurrent diarrhea
+420 C underlying health conditions;S medications
+421 F cholesterol levels;P adults 20 years of age or older
+422 P pregnant|nursing a baby;S medication
+423 S supplements|medications
+424 C nauseous|dizzy
+425 -
+426 F absorption of some drugs and nutrients;S mineral dietary supplements|medications
+427 -
+428 -
+429 P pregnant|nursing;C medical condition;S medicines
+430 -
+431 -
+432 P pregnant|nursing;S medications
+433 C sleeplessness
+434 P pregnant|nursing;S medication;C medical condition
+435 C gallstones|bile duct occlusions
+436 C cramping|diarrhea|laxative effect
+437 -
+438 P pregnant|lactating;C health condition
+439 -
+440 P under the age of 18
+441 S dietary supplements containing vitamin d
+442 C medical condition|uncontrolled high blood pressure
+443 P child;S medications|fluoride
+444 C medical condition
+445 C dark green stools
+446 C nervousness|tremor|irritability|dizziness
+447 -
+448 P children
+449 S anti coagulant medications
+450 -
+451 -
+452 -
+453 C stomach upset|laxative effect|itching|headache
+454 -
+455 -
+456 -
+457 C known medical condition|high blood pressure|diabetes|cardiovascular|heart disease|hyperthyroidism;S anti depressant medications
+458 -
+459 C niacin skin flush
+460 -
+461 P pregnant|nursing;C bi polar
+462 S medication|blood thinners
+463 P pregnant|nursing;S medication
+464 -
+465 P pregnancy
+466 C allergic reaction
+467 P pregnant|nursing;C medical condition;S prescription drugs
+468 S medication
+469 -
+470 -
+471 P men|premenopausal women
+472 C gi disturbances
+473 -
+474 -
+475 -
+476 P pregnant|nursing
+477 -
+478 -
+479 C renal|cardiovascular disease;S diuretics|ace inhibitors
+480 P under age 18
+481 C high blood pressure|heart disease;S monoamine oxidase inhibitor|maoi
+482 P pregnant|nursing|child;C medical condition;S medication|blood thinners|anticoagulants|nsaids
+483 -
+484 -
+485 C stomach pain|ulcers
+486 C psychological disorder|frequent anxiety|depression
+487 -
+488 P children under 12 years of age|nursing mothers;C medical condition
+489 -
+490 -
+491 P pregnant|nursing;S medications;C kidney dysfunction
+492 C rectal bleeding|failure to have a bowel movement|serious condition
+493 S ssri medications|mao inhibitors
+494 C allergic reac tions
+495 P pregnant|breastfeeding;S otc|prescriptions medications;C health condition
+496 C tingling|numbness
+497 C adrenal depletion
+498 S digoxin|cardiac glycoside;C hypercalcemia
+499 P healthy adults
+500 C long term sleep difficulties;S medication
+501 S sedatives|medication;C medical condition
+502 S caffeine|tea|coffee|cola beverages
+503 -
+504 P contemplating pregnancy|pregnant|nursing;C medical condition;S medications
+505 -
+506 C medical condition;P lactating
+507 C diarrhea|loose stools|abdominal pain|frequent diarrhea
+508 P children under four;C choking
+509 S laxative;C sudden change in bowel habits
+510 S prescription|non prescription drugs|oral contraceptives|antibiotics|antidepressants|anticoagulants|antihistamines|immunosuppressants|corticosterioids|diabetes drugs|antiviral|antiseizure|anticancer|cardiovascular drugs
+511 P pregnant|may become pregnant|breastfeeding;S immunosuppressant drugs
+512 P pregnant|breast feeding;C blood coagulation condition;S anti coagulants|warfarin|coumadin|high dose aspirin
+513 C medical condition|disease
+514 P under the age of 18|pregnant|lactating
+515 C burning sensation
+516 P adults 18 years of age or older
+517 C nausea
+518 F cleansing
+519 C seizure
+520 C difficulty swallowing
+521 -
+522 -
+523 P pregnant|may become pregnant|breastfeeding;C epilepsy
+524 S antidepressant medications
+525 P pregnant|nursing|trying to conceive;S medication|blood thinners|antidepressants;C medical condition|high blood pressure
+526 -
+527 S alcoholic beverages
+528 P pregnant|nursing women|trying to conceive
+529 P pregnant|lactating women
+530 S antihypertensive medications|sildenafil|nitrates
+531 C medical condition
+532 P children|pregnant women|nursing mothers
+533 C residual drowsiness
+534 -
+535 -
+536 P pregnant|lactating|trying to conceive
+537 C health problem;S medications
+538 -
+539 -
+540 -
+541 -
+542 C heart|kidney|thyroid|psychiatric disease|high blood pressure|stroke|depression|anxiety|seizure disorders
+543 C red coloration of urine or stool
+544 P under age 18|pregnant|nursing mothers|trying to get pregnant;S prescription medications;C known medical condition
+545 P pregnant|nursing;S medications|anticoagulants
+546 -
+547 -
+548 P pregnant|nursing;C medical conditions;S medications
+549 C breast cancer|breast tumors
+550 -
+551 P children under the age of 12|pregnant|lactating women
+552 -
+553 P pregnant
+554 -
+555 P pregnant|lactating mothers
+556 -
+557 P pregnant|planning to become pregnant
+558 -
+559 S alcohol
+560 -
+561 C change in urine color odor
+562 -
+563 S mao inhibitors|antidepressants
+564 S medications for diabetes high blood pressure or seizures
+565 P athletes
+566 C difficulty sleeping
+567 C medical condition;S prescription drugs;P pregnant|lactating
+568 S over the counter|prescription medications
+569 P pregnant|nursing;S blood thinners
+570 S prescription|over the counter medication;C pre existing medical condition|high or low blood pressure|cardiac arrhythmia|stroke|heart|liver|kidney|thyroid disease
+571 F weight reduction;C serious illness|death
+572 P pregnant|nursing;C blood coagulation disorder;S anticoagulant|blood thinning medication|vitamin k
+573 C health condition;S medications|otc medication
+574 -
+575 -
+576 S blood thinners|medications
+577 -
+578 P child;C medical condition;S medication
+579 C erection last longer
+580 P healthy adults over the age of 18
+581 -
+582 C kidney stones|seizures;S medication
+583 C serious medical conditions
+584 -
+585 P pregnant|nursing;C blood clotting disorder;S prescription drugs
+586 C biotin deficient
+587 C tinging
+588 -
+589 C immunocompromised
+590 C blood clotting issue
+591 C diabetics|hypoglycemics
+592 S dietary supplements|medications
+593 P pregnant|nursing mothers|children under the age of 18;C known medical condition
+594 P children|teenagers|nursing women;C auto immune disease|diabetic|depressive disorder|thyroid condition|epilepsy|leukemia|lymphoproliferative disorder;S mao inhibitor drugs|corticosteroids
+595 P pregnant|lactating
+596 C fatal poisoning;P children under 6
+597 -
+598 C rapid heartbeat|dizziness|blurred vision
+599 C heart condition;S mao inhibitors;P pregnant

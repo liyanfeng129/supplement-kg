@@ -1,0 +1,806 @@
+{
+ "by": "Claude in conversation 2026-12-08, reading each case blind to any model answer",
+ "rule": "yes: the product is a supplement of that ingredient (by any name, form, source, brand), so every claim is about it; no: the row is incidental or the product is about something else",
+ "cases": {
+  "label:232415": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:318662": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:11978": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:245902": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:216493": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:214364": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:336580": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:304412": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:288578": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:253568": {
+   "answer": "no",
+   "note": "Alfalfa product; Vitamin C row is incidental"
+  },
+  "label:75257": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:232258": {
+   "answer": "no",
+   "note": "name says zinc, only row is olive leaf"
+  },
+  "label:294821": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:269350": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:300927": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:39980": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:199749": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:245014": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:244030": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:60425": {
+   "answer": "unsure",
+   "note": "blend of Lactobacillus and Bifidobacterium under a Lactobacillus (mixed) group"
+  },
+  "label:216922": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:304106": {
+   "answer": "unsure",
+   "note": "slimming tea: senna plus licorice, eleuthero as other ingredients"
+  },
+  "label:301621": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:54915": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:300874": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:225800": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:230127": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:45743": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:264005": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:80736": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:300814": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:201958": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:182529": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:184197": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:262706": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:242628": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:324811": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:313984": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:231305": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:294737": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:285385": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:180514": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:242869": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:243475": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:179076": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:178637": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:300871": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:326199": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:321017": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:210452": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:19642": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:214442": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:268580": {
+   "answer": "no",
+   "note": "whey protein shake; Potassium is a panel line"
+  },
+  "label:69500": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:229715": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:63905": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:70136": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:309752": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:231791": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:303772": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:73565": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:205582": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:229161": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:60115": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:271694": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:258001": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:219310": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:330393": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:252309": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:187530": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:75260": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:1056": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:260650": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:209964": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:285244": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:57556": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:250461": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:5512": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:183395": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:73252": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:46417": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:231557": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:53848": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:16335": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:204880": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:45378": {
+   "answer": "no",
+   "note": "protein shake; Calcium is a panel line"
+  },
+  "label:55406": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:301867": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:255873": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:56680": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:319017": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:307646": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:303784": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:54122": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:272968": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:308010": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:266305": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:6375": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:267110": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:261647": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:303811": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:265609": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:29787": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:231760": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:316581": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:240652": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:305756": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:324398": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:302527": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:244120": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:32533": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:271490": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:313092": {
+   "answer": "no",
+   "note": "chlorophyll liquid; spearmint oil is flavour"
+  },
+  "label:6131": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:79930": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:266302": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:179234": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:284978": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:65064": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:13539": {
+   "answer": "yes",
+   "note": "Isoplex grouped Whey Protein: DSLD grouping error, right row"
+  },
+  "label:334975": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:249105": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:331806": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:298173": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:247065": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:223368": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:281210": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:21519": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:333918": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:52850": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:193293": {
+   "answer": "no",
+   "note": "casein protein; Potassium is a panel line"
+  },
+  "label:231895": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:304416": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:326921": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:76729": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:70200": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:5496": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:329696": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:55197": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:53445": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:32406": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:244865": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:7438": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:301445": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:69228": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:8441": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:241573": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:316711": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:212830": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:178793": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:81120": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:19571": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:266294": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:214222": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:325551": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:309301": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:46321": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:6376": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:250870": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:298513": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:300751": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:40051": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:337592": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:219726": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:55509": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:209051": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:258616": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:204573": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:174782": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:268175": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:244967": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:259104": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:340560": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:240505": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:269222": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:9394": {
+   "answer": "yes",
+   "note": "amino acids are the lactalbumin hydrolysate's profile"
+  },
+  "label:283511": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:267214": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:265789": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:229588": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:44334": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:207467": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:46401": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:72578": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:301240": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:285242": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:171965": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:324290": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:178221": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:276912": {
+   "answer": "yes",
+   "note": "black seed = black cumin, DSLD groups it Cumin"
+  },
+  "label:335390": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:231298": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:46661": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:27279": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:49216": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:233099": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:295359": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:47351": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:248390": {
+   "answer": "yes",
+   "note": ""
+  },
+  "label:29194": {
+   "answer": "yes",
+   "note": ""
+  }
+ }
+}

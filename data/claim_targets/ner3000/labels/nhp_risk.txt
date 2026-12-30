@@ -1,0 +1,600 @@
+000 S antiplatelet medication|blood thinners
+001 S diurétiques thiazidiques|corticostéroïdes|racine de réglisse|médicament;C déséquilibre des niveaux d'électrolytes
+002 S anti platelet medication|blood thinners
+003 C Hypersensitivity|allergy|diuretic effect
+004 -
+005 C Nausea|vomiting|diarrhoea|abdominal pain|epigastric pain|heartburn
+006 C rash|irritation
+007 S alcohol|medications
+008 -
+009 C sleeplessness|chronic insomnia;P pregnant|breastfeeding;S alcohol|medications|natural health products with sedative properties
+010 -
+011 C spasms
+012 S natural health products|bitter orange extract|synephrine|octopamine|ephedra|drugs|ephedrin|caffeine-containing products|medications|coffee|tea|colas|cocoa|guarana|maté;F blood pressure
+013 C infectious or inflammatory gastrointestinal conditions|acute gallbladder inflammation|bile duct obstruction|intestinal blockage
+014 C vomiting
+015 C liver|kidney disease|seizure disorder
+016 C stomach ulcers|inflammation|high blood pressure|glaucoma|overactive bladder syndrome
+017 -
+018 -
+019 C flushing of the skin
+020 P pregnant|breastfeeding;C diabetes|gastrointestinal lesions|ulcers|pancreatitis|pancreatic exocrine insufficiency|cystic fibrosis;S anticoagulant|blood thinner agents|anti-inflammatory agents|antibiotics
+021 S anti-psychotic medication|phenothiazines
+022 S hormonal therapies|diuretics|potassium depleting agents|MAO inhibitors
+023 C nausea|vomiting|diarrhea|stomach upset|tachycardia|cardiac arrhythmias|irritation and inflammation of urinary tract mucous membranes|insomnia|convulsion|seizures|irritability|motor restlessness|cyanosis|headaches|tinnitus|shortness of breath
+024 C Headaches|nausea|vomiting|diarrhoea|heartburn|bloating|hypersensitivity
+025 -
+026 P infants|children|elderly|smokers
+027 C acute infection|hormonal disorder|diabetes|liver|kidney disease|cerebral palsy|seizure disorders|migraine|depression;S sedative|hypnotic medications
+028 C bleeding|bruising;S Warfarin|Clopidogrel|Aspirin|garlic|fish, oil|tumeric
+029 -
+030 C diabetes;S prescription medication|herbs|medication
+031 C chronic insomnia
+032 C irritation|infection|rectal bleeding|pain|burning itching|blistering
+033 C flushing|burning|tingling|itching sensation
+034 C amino acid metabolic disorder
+035 -
+036 S medication|hydroxymethylglutaryl (HMG) CoA reductase lipid-lowering drugs|statins|cyclosporine|anti-diabetic drugs|blood thinners
+037 S prescription cholesterol-lowering medication|cyclosporine
+038 S blood thinners|anti-psycholtics
+039 -
+040 C Rashes|burning discomfort
+041 C gastrointestinal lesions|ulcers;S anticoagulant agents|blood thinners|anti-inflammatory agents|antibiotics
+042 C Allergic reactions
+043 P pregnant|breastfeeding;C redness|swelling|warmth of joints
+044 C anxiety|tachycardia|rapid heart rate|palpitations|insomnia|restlessness|nervousness|tremor|headache
+045 C mild rash|headache|dizziness
+046 S medications|natural health products
+047 S prescription medications|immunosuppresive drugs;C autoimmune disorder|lung problems
+048 S chemotherapy
+049 -
+050 C alcohol abuse
+051 C hypoglycaemia|anxiety|dizziness|tremor|sweating|nausea|headache
+052 C Hypersensitivitym|allergy
+053 C discharge|skin at the base of the nostrils becomes raw or crusted
+054 C constipation|diarrhea|vomiting
+055 -
+056 S corticosteroids|cyclosporine
+057 P grossesse|allaitement;C inflammation|ulcères d'estomac
+058 C loose stools|coughs
+059 -
+060 C rash|irritation
+061 C gastrointestinal distress|puritis
+062 -
+063 C heart block;F serum potassium
+064 C Nausea|constipation|insomnia|restlessness|agitation|headache|dizziness
+065 C aluminum systemic toxicity|pseudo-fever reaction
+066 -
+067 C mouth sore
+068 S medications|anticoagulant|anticonvulsant|blood pressure medications|steroids
+069 C digestive upset|diarrhoea|abdominal pain|nausea|fever|vomiting
+070 -
+071 C skin lesions
+072 C flank pain
+073 -
+074 C Mild diarrhea|abdominal pain
+075 -
+076 P Pregnant|breastfeeding women
+077 C skin irritation
+078 C irritation|burn
+079 S medications
+080 C diarrhea|dysentery|colitis
+081 S L-tryptophan|S-adenosylmethionine|SAMe|St. John's wort|antidepressants|pain killers|over the counter cough and cold medication|dextromethorphan|anti- nausea medication|anti-migraine medication
+082 C diabetes|gallstones|heart disease|oedema|kidney|cardiovascular disorder
+083 -
+084 S hormone replacement therapy|HRT|birth control pills
+085 P pregnant
+086 P pregnant|breastfeeding
+087 C nausea|fever|vomitting|bloody diarrhea|severe abdominal pain
+088 C Hypersensitivity|allergy
+089 -
+090 C abnormal constrictions of the gastrointestinal tract|intestinal blockage|atonic bowel|appendicitis|inflammatory colon disease|Crohn's disease|ulcerative colitis|abdominal pain|undiagnosed rectal bleeding|severe dehydration|hemorrhoids|diarrhoea
+091 C Hypersensitivity|allergy
+092 C exacerbation of symptoms
+093 F bowl movement
+094 S medications|anticoagulant|anticonvulsant|blood pressure medications|immunosuppressive medications|sedative|hypnotic|psychotropic medications|steroids
+095 -
+096 -
+097 C kidney disease|oliguria|congestive heart failure|hypertension|peripheral|pulmonary edema|kidney stones;S medications|antacids|calcium supplements
+098 P pregnant|breastfeeding|trying to conceive
+099 S anticoagulants|acetylsalicylic acid|ASA|salycilates
+100 P pregnant|breastfeeding
+101 -
+102 -
+103 C chest pain|vomiting|difficulty in swallowing or breathing
+104 C kidney disorder|faecal impaction|abdominal pain|nausea|vomiting|fever|cramps|spasms|diarrhea
+105 C bleeding disorder
+106 C diabetes|hypertension|liver disorders|severe kidney insufficiency|hypokalemia
+107 -
+108 -
+109 C serious illness
+110 C iron deficiency|liver disorder|liver trouble|abdominal pain|dark urine|jaundice
+111 C irritation
+112 C serious or major conditions;S prescription medications
+113 C chemical lymphangitis|extreme, painful blistering|axillary lesions;S salicylic acid
+114 -
+115 -
+116 C mort
+117 -
+118 C nausea
+119 -
+120 C irritation
+121 -
+122 C nausea
+123 -
+124 C kidney disease;S sedative drugs|barbiturates
+125 S Oral salicylates|topical salicylates;C viral illness|Reye's syndrome
+126 S prenatal supplement|iron|folate
+127 -
+128 C liver disorder|liver trouble|abdominal pain|dark urine|jaundice|iron deficiency
+129 C urinary tract condition
+130 C tardive dyinesia
+131 S blood thinners
+132 P pregnant|breastfeeding
+133 S drugs
+134 S thiazide diuretics|cardiac glycosides|corticosteroids|stimulant laxatives|medications;C electrolyte imbalance|hypokalemia
+135 C vitiligo|diabetes|active cold sores|poor blood circulation|infection
+136 C gastrointestinal lesions|ulcers
+137 C heart disease|high or low blood pressure|diabetes|edema|swelling of the hand, face and feet;S diuretics
+138 C douleurs aiguës à l'abdomen|occlusion intestinale
+139 -
+140 -
+141 C anxiety
+142 C FAECAL IMPACTION|ABDOMINAL PAIN|NAUSEA|VOMITING|FEVER
+143 -
+144 C diabetes|bleeding disorders
+145 P PREGNENT|BREASFEEDING;C LIVER|KIDNEY DISEASE
+146 C autoimmune disorder|progressive systemic disease|tuberculosis|collagenosis|multiple sclerosis|AIDS|HIV infection;S immunosuppresants
+147 -
+148 C kidney disorder|diabetes
+149 P Adolescent 14-18
+150 C gastrointestinal disturbances|bloating|abdominal cramps
+151 -
+152 -
+153 C high blood pressure
+154 C allergies|asthma|atopy|dermatitis
+155 C gastrointestinal pain|bowel movement disturbances
+156 -
+157 C headache|irritability|restlessness|edema|swelling of the face and extremities|epistaxis|decreased volume of urine|yellow, greasy tongue coat|thread, rapid pulse
+158 C diabetes|acute infection
+159 -
+160 C liver disorder|liver-related symptoms|abdominal pain|jaundice|dark urine
+161 C diabète
+162 -
+163 C high blood pressure
+164 P children under 2 years
+165 C blood clotting disorder|haemophilia|severe liver disease|von Willebrand's disease|thrombocytopenia
+166 C diabetes mellitus|sudden change in bowel habits|failure to defecate;S laxative
+167 -
+168 -
+169 C dermatitis|gastrointestinal irritation|spasms|diarrhea|vomiting|nausea|digitalis-like poisoning|paralysis
+170 C bronchial asthma
+171 C hormonal disease|breast cancer|benign prostate hyperplasia|prostate cancer
+172 C intestinal obstruction|gastrointestinal lesions|ulcers
+173 C Disturbance of electrolyte balance|potassium deficiency|albuminuria|hematuria
+174 C glaucoma
+175 C progressive systemic disease|tuberculosis|leucosis|collagenosis|multiple sclerosis;S immunosuppressants
+176 S antidepressants|blood thinners|digoxin
+177 C low blood pressure|diabetes|edema|swelling of hands, face and feet;S diuretics
+178 C heartburn|acid reflux
+179 P pregnant|breastfeeding;C kidney disorder
+180 S topical acne medication
+181 C Irritated skin|diarrhea
+182 C slight pruritus
+183 C impaired liver function|gallstones;S anti-coagulants|warafin|anti-platelet drugs|acetylsalicylic acid|ASA
+184 P pregnant|breastfeeding;C pancreatitis|pancreatic exocrine insufficiency|cystic fibrosis|diabetes
+185 P pregnant|breastfeeding;C diabetes|galactosemia
+186 P pregnant|breastfeeding
+187 P breast feeding
+188 C abdominal pain|nausea|fever|vomiting|chronic gastrointestinal disorder
+189 C cardiovascular|high blood pressure|gastrointestinal conditions|edema|sodium/potassium imbalance
+190 P pregnant|nursing
+191 C estrogen-dependent cancer|liver disorder
+192 S stimulant laxatives|diuretics|medications;C electrolyte imbalance
+193 S anti-coagulants|warfarin|anti-platelet drugs|acetylsalicylic acid|ASA
+194 C excessive skin irritation|skin burn
+195 P children under two years of age
+196 C irritation
+197 P pregnant|breastfeeding;C renal|kidney disease|cardiovascular disease;S medication for cardiovascular disease, erectile dysfunction|blood thinners
+198 -
+199 -
+200 C poor appetite|diarrhea
+201 -
+202 C hypokalemia|high blood pressure|kidney|cardiovascular disorder
+203 -
+204 S blood thinners
+205 -
+206 C severe allergic reactions
+207 C gastrointestinal discomfort|transient joint pain
+208 -
+209 C hyperkalemia|kidney disease
+210 C bleeding disorder|asthma|constipation|gastro-intestinal disorders|ulcers|iron deficient anemia
+211 C allergy
+212 S medications|natural health products
+213 P pregnant|breastfeeding;C overstimulation|high blood pressure|bipolar disorder|bipolar spectrum disorder
+214 C thiamine deficiency;P pregnant|breastfeeding
+215 C allergy
+216 C liver|gallbladder diseases|gallstones|bile duct obstruction|stomach ulcers|diabetes|liver disorder|liver trouble|gastrointestinal lesion|ulcer|inflammation|iron deficiency|autoimmune disorder|intestinal obstruction|high blood pressure|glaucoma|detrusor instability;S protease inhibitors|anticoagulant|blood thinner|anti-inflammatory|lithium|digoxin|immunosuppressants|carbidopa|drugs/supplements with serotonergic activity
+217 P pregnant|breastfeeding;C liver disease
+218 C actue infection
+219 C liver-related symptoms|low estrogen
+220 -
+221 -
+222 P pregnant|trying to conceive|breastfeeding
+223 C high fever|cold|rapid pulse
+224 S laxative
+225 C major illness|disease;S special medications
+226 C kidney disorder
+227 C insomnia
+228 C high blood pressure;S prescribed medication
+229 -
+230 C bleeding disorder
+231 C abdominal pain|nausea|vomiting|fever
+232 -
+233 C weakness|confusion|headache|difficulty breathing|pale, gray or blue coloured skin
+234 C Hypersensitivity|allergy
+235 C diabetes|liver disorder|liver trouble|abdominal pain|dark urine|jaundice|iron deficiency|acute infection|gastrointestinal disease|intestinal bleeding;S digoxin|medications for diabetes or seizures|antidepressant medications
+236 C heart condition|liver disorder|liver trouble
+237 C gastrointestinal lesion|ulcer;S anticoagulant|blood thinner|anti-inflammatory
+238 -
+239 C asthma|cardiovascular disease|chronic kidney disease|depression|diabetes|hypoglycaemia|hormonal disorder|immune system disease|liver disease|migraine|seizure disorders|sleep restriction|altered sleep schedule|delayed sleep phase disorder
+240 C irritation;S topical medication
+241 P pregnant|nursing;C gastric|duodenal ulcers
+242 C diabetes;S blood thinners
+243 P children|breastfeeding women
+244 P pregnant;C acute stomach irritation|inflammation|stomach|duodenal ulcers
+245 S astringent herb|medicine that have sedative properties|anaesthetics|antitussives|blood thinners
+246 C mild temporary skin level flushing|itching
+247 C weakness|confusion|headache|difficulty breathing|pale, gray or blue coloured skin|methemoglobinemia
+248 S medications;C indigestion|diarrhea
+249 -
+250 -
+251 -
+252 -
+253 C severe allergic reactions|anaphylaxis|asthma|hives|pruritus;S pancreatic enzyme products
+254 C gastric mucosal irritation|diarrhea|kidney irritation
+255 -
+256 S drugs
+257 -
+258 S Warfarin
+259 S blood thinners|prescription medication|medications
+260 S cardiac medication|Digoxin
+261 S immunosuppressants|heart medicines|diuretics|licorice root|health products|hypoglycemic therapy;C electrolyte imbalance|anemia|liver disease|gallstones|gall bladder disorder|bowel obstruction|stomach ulcers|inflammation|diabetes|progressive systematic disease|tuberculosis|leucosis|collagenosis|multiple sclerosis|AIDS|HIV infection|autoimmune disorder
+262 C blood loss
+263 S angiogenic medications;C impaired cardiac or neural function
+264 C Headaches|heartburn|bloating|hypersensitivity|allergy
+265 C Hypersensitivity|allergy|flushing|hot sensations of the face|difficulty swallowing|numbness in the chest|restlessness
+266 P pregnant|breastfeeding
+267 P children under 2 years old
+268 C insomnia|nervousness|restlessness|gastric irritation|nausea|vomiting|tachycardia|quickenedrespiration|tremors|delirium|convulsions
+269 C fullness in the abdomen
+270 C dry mouth|fatigue|irritability|insomnia
+271 -
+272 C peptic ulcers
+273 C Hypersensitivity|allergy
+274 C medical condition;S prescription|antidepressant medication|hormone replacement therapy|HRT|birth control pills
+275 S cigarettes|liquor
+276 P pregnant|nursing
+277 S antibiotics
+278 -
+279 P pregnant
+280 C irritated skin|nausea|diarrhea
+281 C digestive upset
+282 P pregnant|breastfeeding;C cold|flu|fever|menstrual abnormality
+283 C Allergic reactions
+284 C rectal bleeding
+285 C nausea|vomiting|diarrhoea|cramps
+286 S alcohol|stimulant drugs|supplements
+287 P pregnant|breastfeeding;S blood pressure medication
+288 S antidepressant medications
+289 P allaitez
+290 C Neoplastic diseases
+291 C immune-compromised condition|aids|lymphoma;S corticosteroid
+292 C feminine itching|vulvar itching|vaginal discharge
+293 S medicine
+294 C fever|vomiting|bloody diarrhoea|severe abdominal pain|digestive upset|diarrhea
+295 C menstruation is delayed or absent|increased menstrual bleeding time
+296 P pregnancy
+297 C overstimulation|sleeplessness
+298 S blood thinners
+299 C depression|Parkinson's disease|Phenylketonuria|Schizophrenia
+300 C sore throat
+301 C gastrointestinal blockage|liver disorders
+302 P pregnant|breastfeeding;S prescription medications;C kidney stones|blood pressure disorder
+303 C Headaches|heartburn|bloating|hypersensitivity|allergy
+304 C gastrointestinal lesions|ulcers|diabetes;S anticoagulant agents|anti-inflammatory|enzyme products
+305 S anitarrhythmic medication|blood thinners
+306 S liquor
+307 S medicines
+308 P pregnant|breastfeeding;S blood pressure medication;C low blood pressure|liver disorder|liver trouble|abdominal pain|dark urine|jaundice|iron deficiency
+309 C multiple sclerosis|systemic lupus|autoimmune disorders
+310 C insomnia|anxiety
+311 S nitroglycerin|antibiotics
+312 -
+313 -
+314 S L-tryptophan|S-adenosylmethionine|SAMe|St. John's wort|antidepressants|pain killers|over the counter cough and cold medication|dextromethorphan|anti-nausea medication|anti-migraine medication;C weakness|oral ulcers|abdominal pain|severe muscle pain|skin changes
+315 C serious or major conditions|acute infection
+316 -
+317 C gallbladder disease
+318 C irritation
+319 S health products;C electrolyte imbalance|dehydrated
+320 -
+321 S Warfarin
+322 C liver disorder
+323 C irritation
+324 C liver disorder|liver-related symptoms;S blood thinners
+325 C high blood pressure;S blood thinners|antidepressants
+326 P pregnant|breastfeeding
+327 -
+328 C Mild gastrointestinal problem|loose stools|flatulence
+329 C coagulation disorders|bleeding
+330 S prescription medication|medications
+331 C Flatulence
+332 C Hypersensitivity|allergy
+333 -
+334 C bleeding|coagulation problems|rashes|abnormal blood cell counts|nausea|vomiting|diarrhea|digestive disturbances
+335 C Hypersensitivity|allergy
+336 C liver disorder|liver-related symptoms|abdominal pain|jaundice|dark urine
+337 C blood coagulation disorder|peptic ulcers
+338 C kidney disorders
+339 C gallstones|obstruction of a bile duct|stomach ulcer|excess of stomach acid|kidney|liver disorder
+340 C mild gastrointestinal disturbances|diarrhoea|abdominal pain|heartburn|nausea|vomiting
+341 P children below 12 years of age
+342 P children under six years of age
+343 S levothyroxine|thyroid hormone replacement therapy
+344 P pregnant|attempting to conceive
+345 -
+346 P pregnant|breastfeeding;C cold|fever
+347 C liver disorder
+348 C kidney stones;S blood thinners
+349 S acetylsalicylic acid|ASA|salicylates|prescription medications;C asthma|peptic ulcer disease|stomach inflammation|cardiovascular disease|diabetes|prostate disorders|gastrointestinal irritation|urinary tract disorder|kidney disease|liver disease|seizure disorder|high blood pressure|glaucoma|detrusor instability|overactive bladder syndrome
+350 C rheumatoid arthritis|liver disorder|liver trouble
+351 P pregnant|breastfeeding;C gastric|duodenal ulcer
+352 C skin conditions
+353 S protease inhibitors
+354 F calcium absorption
+355 P pregnant|under 12 years of age
+356 S medications
+357 P enceinte
+358 S natural health products|bitter orange extract|octopamine|drugs|ephedrine|caffeine-containing products;F blood pressure
+359 -
+360 -
+361 C Pain|diarrhoea|enuresis
+362 C diabetes|bleeding disorders;S immune-suppressants
+363 C hypermenorrhea|profuse menses
+364 C diabetes;F blood sugar
+365 C taste disturbances|gastrointestinal disturbances|nausea|vomiting|flatulence|constipation|confusion|decreased muscle strength|decreased sensation|weakness|dizziness|fatigue|increased or decreased blood sugar levels|hypercalcemia|low blood pressure|elevated liver enzymes|liver damage
+366 -
+367 C nausea|vomiting|diarrhea|abdominal cramps
+368 C flooding|spotting
+369 -
+370 C gastrointestinal discomfort|insomnia|anxiety|headaches
+371 S alcohol|medications|natural health products with sedative properties
+372 C spermatorrhea
+373 C irritation
+374 C kidney disorder|cardiac disorder|thyroid disorder
+375 C allergenic response
+376 C gas|flatulence|bloating|loose stools|diarrhea|abdominal discomfort
+377 C high fever|irritability
+378 -
+379 C diabetes|prostate cancer
+380 -
+381 -
+382 C fever|diarrhea|vomiting
+383 P pregnant|breastfeeding|attempting to conceive;C bipolar (spectrum) disorder
+384 P pregnant|breastfeeding;S nitroglycerin|antibiotics;C cystinuria
+385 P children (6 months of age and older)
+386 C immune system disorder;S immunosuppresants
+387 C skin irritation|contact dermatitis|hypersensitivity|allergic reaction
+388 -
+389 C bleeding disorder|vitamin K deficiency
+390 C iron deficiency
+391 P pregnant|breastfeeding;S health products that affect blood coagulation|blood thinners|clotting factor replacements|acetylsalicylic acid|ibuprofen|fish oils|thiazide diuretics|cardiac glycosides|corticosteroids|stimulant laxatives|medications;C spontaneous bleeding|electrolyte imbalance|liver trouble|hypokalemia|high blood pressure|kidney|cardiovascular disease|edema|systemic lupus erythematosus
+392 S antidepressant drugs|MAOIs|SSRIs|anti-pyschotic medications
+393 C rash
+394 C abdominal pain|nausea|vomiting|fever|constrictions of the gastrointestinal tract|disease of the oesophagus|intestinal blockage|paralysis of the intestine|megacolon|faecal impaction|inflamed bowel|appendicitis
+395 P children
+396 P pregnant|lactating women
+397 S astringent herb|medicines that have sedative properties|anaesthetics|antitussives
+398 P attempting to conceive
+399 C choking|blockage of the throat, esophagus or intestine
+400 S medications
+401 S blood-thinning medications;C bleeding disorders
+402 S L-tryptophan|s-adenosylmethionine|SAMe|St. John's wort|antidepressants|anti-nausea medication|anti-migraine medication
+403 P pregnant|breastfeeding;C abnormal constrictions of the gastrointestinaltract|intestinal blockage|atonic bowel|appendicitis|inflammatory colon disease|Crohn'sdisease|ulcerative colitis|unknown abdominal pain|undiagnosed rectal bleeding|severedehydration
+404 C heart|kidney diseases
+405 -
+406 C immune-compromised condition
+407 C bleeding disorder|stroke
+408 C rheumatoid arthritis|progressive systemic disease|tuberculosis|leukosis|collagenosis|multiple sclerosis|AIDS|HIV infection|auto-immune disorders;S immunosuppressants
+409 S antidepressant medication|lithium|hormone replacement therapy|HRT|birth control pills;C diabetes|liver disease|kidney disease|high blood pressure|glaucoma|detrusor instability|seizure disorder|stomach ulcers|inflammation
+410 C nausea|vomiting
+411 -
+412 C Diuretic effect
+413 -
+414 S heart medications|diaretics|adrenocorticosteroids|licorice root|health products;C electrolyte imbalance;P pregnant|breastfeeding
+415 -
+416 P pregnant|breastfeeding;S blood thinners;C kidney stones
+417 C persistent swelling|major trauma
+418 -
+419 C non-melanoma skin cancer|diabetes|kidney|urinary tract disorder|cardiovascular disease;S blood thinners
+420 C dizziness|confusion|muscle weakness|pain|abnormalheart beat|difficulty breathing
+421 -
+422 -
+423 P enceinte|allaitez;C constrictions anormales du tractus gastro-intestinal|occlusion intestinale|intestin paresseux|appendicite|maladie inflammatoire du côlon|maladie de Crohn|colite ulcéreuse|douleur abdominale|saignements rectaux non diagnostiqués|déshydratation sévère|hémorroïdes|diarrhée|désordres de l'iléus ou rénaux
+424 -
+425 S hormone replacement therapy|HRT|birth control pills|antidepressant medications|Selective serotonin reuptake inhibitors|SSR Is
+426 C liver disease|alcoholism;S ancetaminophen
+427 C hyperfunction of the thyroid gland|hyperthyroidism
+428 -
+429 C hypothyroidism|thyroid enlargement
+430 P pregnant|breastfeeding|planning to conceive a child
+431 S medication
+432 S medications
+433 P pregnant|likely to become pregnant
+434 C low blood pressure|weak and irregular pulse|difficulty breathing|extreme tiredness|circulatory collapse|general convulsions
+435 C oedema|kidney|cardiovascular|liver disorder|renal failure
+436 -
+437 C medical condition|kidney disorder;S prescription|over-the-counter drug|blood thinners
+438 C cancer
+439 P pregnant|breastfeeding;S immunosuppressive drugs
+440 S medication;C medical condition
+441 S antidepressant medications|prescription medications|blood thinners|digoxin
+442 -
+443 -
+444 C gastrointestinal disturbances|bloating|adbominal cramps
+445 -
+446 C mild to moderate gastrointestinal discomfort
+447 C vomiting
+448 S anticoagulant|antihypertensive medication
+449 C hypersensibility|allergy
+450 C Hypersensitivity|allergy
+451 C hypersensitivity reaction
+452 C nausea|vomiting|loss of appetite|itching|yellowing of the skins or eyes|dark urine
+453 -
+454 C Hypersensitivity|allergy
+455 S medications
+456 S anaesthetics|antacids|anticoagulants|antidiabetic|blood thinner|anti-inflammatory agents
+457 P pregnant|breast-feeding
+458 C severe abdominal pain
+459 C diabetes|hypokalemia;S medication|hormonal therapies|diuretics|potassium depleting agents|MAO inhibitors
+460 C digestive upset|diarrhoea|hypoglycemia|anxiety|dizziness|tremor|sweating|nausea|headache
+461 C abdominal pain|cramps|spasms|diarrhoea
+462 P adult
+463 C cardiovascular condition;S medication for a cardiovascular condition
+464 C acidic urine
+465 S medications for diabetes, high blood pressure, or seizures;C iron deficiency
+466 C slow heart rate
+467 -
+468 C asthma|peptic ulcer disease
+469 C abdominal pain|nausea|fever|vomiting|hemorrhoids|chronic gastrointestinal disorder
+470 -
+471 C hormone sensitive conditions|breast|uterine|ovarian cancer
+472 C infections of the scalp
+473 C diarrhea|abdominal fullness
+474 C peptic ulcer|regional enteritis|ulcerative colitis
+475 C cold
+476 -
+477 S immunosuppressants;F immune system
+478 S medications
+479 P breastfeeding;C kidney stones
+480 P pregnant|breastfeeding;C Gilbert's syndrome|Crigler-Najjar syndrome|gallbladder|liver disorder|bile duct obstruction|intestinal blockage|pancreatic cancer|haemolytic anemia|intestinal spasms|impaired kidney functions|high blood pressure|heart disease|hypokalemia|kidney|cardiovascular disorder|electrolyte imbalance|decreased libido;S thiazide diuretics|cardiac glycosides|corticosteriods|stimulant laxatives|medications
+481 C Severe sore throat|sore throat|high fever|headache|nausea|vomiting
+482 C abnormal uterine bleeding|spotting|recurence of menstruation;P postmenopausal women
+483 S produits de santé naturels|extrait d?orangeamère|synéphrine|octopamine|éphédra|médicaments|éphédrine;F tension artérielle
+484 C frequent bowel movement
+485 C progressive systemic disease|tuberculosis|leucosis|collagenosis|multiple sclerosis|AIDS|HIV infection
+486 C depression
+487 S antiplatelet medication|blood thinner
+488 C Severe or persistent sore throat|sore throat|high fever|nausea|headache|vomiting
+489 C medical condition|alcohol related disease|liver disease|epilepsy|diabetes|hypertension;S prescription|hormone-containing medications|progesterone preparations|oral contraceptives|hormone replacement therapy|cardiac glycosides|digitalis|digoxin|blood pressure medication
+490 -
+491 S natural health products|drugs|ephedrine;F blood pressure
+492 S thiazide diuretics|corticosteriods|licorice root|medications;C electrolyte imbalance|diabetes mellitus;F blood sugar
+493 P pregnant|breastfeeding
+494 C progressive systemic disease|tuberculosis|leukosis|collagenosis|multiple sclerosis;S immunosuppressants
+495 C discoloration of the urine, feces and the tongue
+496 C bile duct obstruction|bipolar disorder|bipolar spectrum disorder
+497 C hormone sensitive conditions|endometriosis|uterine fibroids|breast cancer|uterine cancer|ovarian cancer
+498 P pregnant|breastfeeding;C cardiovascular condition|renal|kidney disease|cardiovascular disease|auto-immune disorder|diabetes;S medications for cardiovascular diseases, erectile dysfunction|blood thinners|antidepressant medications|digoxin|lithium
+499 -
+500 P pregnant|breasfeeding;S interferon
+501 P pregnant|breastfeeding;C digestive disorders
+502 -
+503 -
+504 C liver disorder|liver trouble|abdominal pain|dark urine|jaundice|progressive systemic disease|tuberculosis|leucosis|collagenosis|multiple sclerosis|AIDS|HIV infection|autoimmune disorder;S inmunosuppressants;P pregnant|breastfeeding
+505 P Breast-feeding women
+506 C fever|vomiting|bloody diarrhea|severe abdominal pain
+507 -
+508 C abdominal pain|distention|nausea|vomiting|gastrointestinal bleeding
+509 P attempting to conceive;C pre-existing medication condition;S prescription medications
+510 -
+511 C diabetes|iron deficiency|liver disorder|liver trouble|abdominal pain|dark urine|jaundice|gastrointestinal lesion|ulcer;S anti-inflammatory|antibiotic
+512 S prescription drugs|nutritional|herbal supplements
+513 P pregnant|breastfeeding;C impaired kidney or liver functions|high blood pressure|heart disease
+514 S conventional medication|contraceptives|HIV-1 protease inhibitors|non-nucleoside reverse transcriptase inhibitors|immunosuppressants|anticoagulant|digoxin|theophylline|serotonergic antidepressants|migraine therapies|SSRIs|anti-epilepsy drugs
+515 C nausea|vomiting|GI distress
+516 C excessive skin irritation|skin burn
+517 F hydration
+518 C autoimmune disorder|immune system disorder|Crohn's disease|myasthenia gravis|multiple sclerosis|rheumatoid arthritis|systemic lupus erythematosus|HIV|AIDS;S immunosuppressants
+519 -
+520 -
+521 S medication|medications
+522 -
+523 -
+524 C diabetic|medical condition;S medication
+525 S laxatives
+526 C psychological disorder|frequent anxiety|depression
+527 C cold
+528 C liver|kidney disease
+529 S blood pressure medications|blood thinners;C estrogen-dependent cancer
+530 C renal|kidney disease
+531 P children less that six months of age
+532 -
+533 P pregnant|breastfeeding;C gall bladder inflammation|bile duct obstruction|intestinal blockage|bile duct cancer|pancreatic cancer|haemolytic anemia|intestinal spasm|liver cancer|liver disease|Gilbert's syndrome|Crigler-Najjar syndrome
+534 -
+535 P breastfeeding;S prescription medication
+536 C Celiac disease|gluten intolerance;P pregnant|breastfeeding
+537 P pregnant|breastfeeding
+538 P pregnant|breastfeeding;C liver disease|kidney disease|seizure disorder
+539 P first trimester of pregnancy
+540 C Sleep restriction|altered sleep schedule|delayed sleep phase disorder|chronic insomnia
+541 C diabetes mellitus|abdomingal constrictions of the gastrointestingal tract|intestinal blockage|atonic bowel|appendicitis|inflammatory colon disease|Crohn's disease|ulcerative colitis|abdominal pain|undiagnosed rectal bleeding|severe dehydration|diarrhoea;F blood sugar
+542 C prostate cancer|liver disorder|liver trouble|abdominal pain|dark urine|jaundice|iron deficiency|non-melanoma skin cancer
+543 S Acetylsalicylic acid|ibuprofen|fish oils|Vitamin E|clotting factor replacements;C spontaneous bleeding
+544 -
+545 C Hypersensitivity|allergy|mild gastrointestinal disturbances|diarrhoea|abdominal pain|heartburn|nausea|vomiting
+546 C stomach pain|loose stool
+547 C breast pain|discomfort|tenderness|recurrence of menstruation|uterine spotting
+548 -
+549 C diarrhoea|vomiting
+550 P pregnant|breastfeeding
+551 S blood thinners|immunosuppressants|blood pressure medication|seizure medication
+552 -
+553 C gastrointestinal upset|diarrhea
+554 C digestive upset|diarrhoea|liver trouble
+555 C low blood pressure;S medications for high blood pressure
+556 C Hypersensitivity|allergy
+557 P pregnant|breastfeeding;C abnormal constrictions of the gastrointestinal tract|intestinal blockage|undiagnosed rectal bleeding
+558 C asthma
+559 C Nausea|vomiting|diarrhea
+560 C Dyspnea|asthmatic
+561 C diarrhea|hemorrhagic diseases
+562 C sore throat|difficult breathing
+563 C diabetes|liver|renal|kidney disease|gastrointestinal lesion|ulcer
+564 C autoimmune disorder;S immunosupressants
+565 -
+566 P breastfeeding
+567 C mild diarrhea
+568 C hypercalcemia|Chronic Kidney disease
+569 C disorders of the eye|CVI|diarrhea
+570 C nausea|fever|comiting|bloody diarrhea|severe abdominal pain|immune-compromised condition|AIDS|lymphoma;S corticosteroid
+571 C dizziness|giddiness|nausea|ingestion|diarrhea
+572 C Renal impairment|oliguria|azotemia
+573 C chronic diarrhea
+574 P PREGNANT|BREASTFEEDING
+575 C cardiovascular condition|renal|kidney disease|cardiovascular disease;S medication for cardiovascular diseases, erectile dysfunction|blood pressure medication|blood thinners
+576 S antidepressants
+577 S hormone replacement therapy|birth control pills
+578 S digoxin|antidepressants|medication for diabetes, high blood pressure, seizures, cardiovascular diseases and/or erectile dysfunction
+579 P pregnant|breastfeeding
+580 S medicines
+581 C constipation|diarrhoea|vomiting
+582 C nervousness|chest pain|tremors|sleeplessness|loss of appetite|nausea|heart palpitations
+583 C chest pain|vomiting|difficulty swallowing or breathing
+584 C Skin irritation
+585 C immune-compromised condition|AIDS|Lymphoma;S corticosteroid
+586 C thyroid|coagulation disorders;S beta-blockers|calcium channel blockers|anticoagulant|antiplatelet medications
+587 C impaired kidney function|oedema|kidney|cardiovascular disorder|electrolyte imbalance|dehydrated;S health products;P pregnant|breastfeeding
+588 C gastrointestinal upset|diarrhea
+589 -
+590 -
+591 S blood thinning medications
+592 -
+593 C cardiovascular condition
+594 S medications which inhibit peristaltic movement|opioids|loperamide
+595 C acute, severe blood loss|severe weakness|laboured breathing
+596 C abdominal cramps|spasms|diarrhoea|pain
+597 C liver|kidney disorder|epilepsy|detrusor instability|overactive bladder syndrome
+598 C dermatitis herpetiformis
+599 S decongestant-containing cold preparations|phenylephrine|pseudoephedrine|ephedra|ephedrine|natural health products|bitter orange extract|octopamine|medications;F blood pressure
